@@ -1,0 +1,13 @@
+// jpackage org.allbinary.game.layer.pickup
+// jinterface PickupBehaviorInterface
+// jabstract PickupBehaviorInterface doPickup_1
+// jabstract PickupBehaviorInterface doPickupLayer_1
+long PickupBehaviorInterface__sinit = 0;
+fn long PickupBehaviorInterface__clinit() {
+	if ((PickupBehaviorInterface__sinit != 0)) {
+		return 0;
+	}
+	PickupBehaviorInterface__sinit = 1;
+	return 0;
+}
+

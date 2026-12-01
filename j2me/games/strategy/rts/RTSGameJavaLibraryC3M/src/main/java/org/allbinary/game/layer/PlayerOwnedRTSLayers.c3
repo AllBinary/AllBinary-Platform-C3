@@ -1,0 +1,51 @@
+// jpackage org.allbinary.game.layer
+// jclass PlayerOwnedRTSLayers extends Object
+// jfield PlayerOwnedRTSLayers rtsLayerList
+long PlayerOwnedRTSLayers__sinit = 0;
+fn long PlayerOwnedRTSLayers__clinit() {
+	if ((PlayerOwnedRTSLayers__sinit != 0)) {
+		return 0;
+	}
+	PlayerOwnedRTSLayers__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long PlayerOwnedRTSLayers__initFields(long this) {
+	PlayerOwnedRTSLayers__uset_rtsLayerList(this, BasicArrayListD__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long PlayerOwnedRTSLayers__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return PlayerOwnedRTSLayers__initFields(this);
+}
+fn long PlayerOwnedRTSLayers__new_0() {
+	PlayerOwnedRTSLayers__clinit();
+	long this = jnew(jcid_PlayerOwnedRTSLayers, jsize_PlayerOwnedRTSLayers);
+	PlayerOwnedRTSLayers__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long PlayerOwnedRTSLayers__m_toString_0(long this) {
+	long l_stringBuffer = StringMaker__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_stringBuffer, jr_str("All: "));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_appendint_1__hI(l_stringBuffer, jm_size_0(PlayerOwnedRTSLayers__uget_rtsLayerList(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return jm_toString_0(l_stringBuffer);
+}
+

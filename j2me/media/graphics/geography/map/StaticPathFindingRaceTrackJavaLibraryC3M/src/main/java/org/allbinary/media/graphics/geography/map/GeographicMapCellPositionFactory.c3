@@ -1,0 +1,88 @@
+// jpackage org.allbinary.media.graphics.geography.map
+// jclass GeographicMapCellPositionFactory extends GeographicMapCellPositionBaseFactory
+// jfield GeographicMapCellPositionFactory logUtil
+long GeographicMapCellPositionFactory__sinit = 0;
+long GeographicMapCellPositionFactory__sv_hashtable = 0;
+fn long GeographicMapCellPositionFactory__sget_hashtable() {
+	GeographicMapCellPositionFactory__clinit();
+	return GeographicMapCellPositionFactory__sv_hashtable;
+}
+fn long GeographicMapCellPositionFactory__sset_hashtable(long v) {
+	GeographicMapCellPositionFactory__clinit();
+	GeographicMapCellPositionFactory__sv_hashtable = v;
+	return v;
+}
+fn long GeographicMapCellPositionFactory__clinit() {
+	if ((GeographicMapCellPositionFactory__sinit != 0)) {
+		return 0;
+	}
+	GeographicMapCellPositionFactory__sinit = 1;
+	GeographicMapCellPositionBaseFactory__clinit();
+	GeographicMapCellPositionFactory__sv_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0());
+	return 0;
+}
+fn long GeographicMapCellPositionFactory__initFields(long this) {
+	GeographicMapCellPositionFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long GeographicMapCellPositionFactory__init_0(long this) {
+	GeographicMapCellPositionBaseFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return GeographicMapCellPositionFactory__initFields(this);
+}
+fn long GeographicMapCellPositionFactory__new_0() {
+	GeographicMapCellPositionFactory__clinit();
+	long this = jnew(jcid_GeographicMapCellPositionFactory, jsize_GeographicMapCellPositionFactory);
+	GeographicMapCellPositionFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long GeographicMapCellPositionFactory__m_getInstance_1__pO(long this, long p_geographicMapInterface) {
+	long l_geographicMapInterface = p_geographicMapInterface;
+	long l_commonStrings = CommonStrings__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_allBinaryTiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_geographicMapCellPositionFactoryCanBeNull = jm_get_1__hU(GeographicMapCellPositionFactory__sget_hashtable(), jm_getDataId_0(l_allBinaryTiledLayer));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	if (jt(jb((l_geographicMapCellPositionFactoryCanBeNull == 0)))) {
+		jm_putF_3__hSOS(GeographicMapCellPositionFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Creating GeographicMapCellPositionFactory for TileLayer: ")), jm_intValue_0(jm_getDataId_0(l_allBinaryTiledLayer)))), this, jgetf_GET_INSTANCE(l_commonStrings));
+		if ((jexc != 0)) {
+			return 0;
+		}
+		l_geographicMapCellPositionFactoryCanBeNull = BasicGeographicMapCellPositionFactory__new_1(l_geographicMapInterface);
+		if ((jexc != 0)) {
+			return 0;
+		}
+		jm_put_2__hUO(GeographicMapCellPositionFactory__sget_hashtable(), jm_getDataId_0(l_allBinaryTiledLayer), l_geographicMapCellPositionFactoryCanBeNull);
+		if ((jexc != 0)) {
+			return 0;
+		}
+		return l_geographicMapCellPositionFactoryCanBeNull;
+	} else {
+		jm_putF_3__hSOS(GeographicMapCellPositionFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Reusing GeographicMapCellPositionFactory for TileLayer: ")), jm_intValue_0(jm_getDataId_0(l_allBinaryTiledLayer)))), this, jgetf_GET_INSTANCE(l_commonStrings));
+		if ((jexc != 0)) {
+			return 0;
+		}
+		return l_geographicMapCellPositionFactoryCanBeNull;
+	}
+	return 0;
+}
+fn long GeographicMapCellPositionFactory__s_getHashtable_0() {
+	GeographicMapCellPositionFactory__clinit();
+	return GeographicMapCellPositionFactory__sget_hashtable();
+}
+

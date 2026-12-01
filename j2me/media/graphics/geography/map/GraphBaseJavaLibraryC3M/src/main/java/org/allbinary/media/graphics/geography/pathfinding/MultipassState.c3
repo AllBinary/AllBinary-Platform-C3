@@ -1,0 +1,32 @@
+// jpackage org.allbinary.media.graphics.geography.pathfinding
+// jclass MultipassState extends Object
+// jfield MultipassState step iteration iteration2
+long MultipassState__sinit = 0;
+fn long MultipassState__clinit() {
+	if ((MultipassState__sinit != 0)) {
+		return 0;
+	}
+	MultipassState__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long MultipassState__initFields(long this) {
+	return 0;
+}
+fn long MultipassState__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return MultipassState__initFields(this);
+}
+fn long MultipassState__new_0() {
+	MultipassState__clinit();
+	long this = jnew(jcid_MultipassState, jsize_MultipassState);
+	MultipassState__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+

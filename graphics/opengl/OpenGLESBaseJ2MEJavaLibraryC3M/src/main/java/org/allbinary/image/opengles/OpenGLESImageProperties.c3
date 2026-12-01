@@ -1,0 +1,64 @@
+// jpackage org.allbinary.image.opengles
+// jclass OpenGLESImageProperties extends Object
+// jfield OpenGLESImageProperties textureID scaleX scaleY scaleX2 scaleY2 angle redf greenf bluef alphaf
+long OpenGLESImageProperties__sinit = 0;
+fn long OpenGLESImageProperties__clinit() {
+	if ((OpenGLESImageProperties__sinit != 0)) {
+		return 0;
+	}
+	OpenGLESImageProperties__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long OpenGLESImageProperties__initFields(long this) {
+	OpenGLESImageProperties__uset_textureID(this, ((-1)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	OpenGLESImageProperties__uset_scaleX(this, jd(1.0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	OpenGLESImageProperties__uset_scaleY(this, jd(1.0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	OpenGLESImageProperties__uset_scaleX2(this, jd(1.0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	OpenGLESImageProperties__uset_scaleY2(this, jd(1.0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	OpenGLESImageProperties__uset_redf(this, jd(1.0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	OpenGLESImageProperties__uset_greenf(this, jd(1.0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	OpenGLESImageProperties__uset_bluef(this, jd(1.0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long OpenGLESImageProperties__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return OpenGLESImageProperties__initFields(this);
+}
+fn long OpenGLESImageProperties__new_0() {
+	OpenGLESImageProperties__clinit();
+	long this = jnew(jcid_OpenGLESImageProperties, jsize_OpenGLESImageProperties);
+	OpenGLESImageProperties__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+

@@ -1,0 +1,90 @@
+// jpackage org.allbinary.input.motion.button
+// jclass BuildingScrollTouchButtonsBuilder extends BaseTouchInput
+// jfield BuildingScrollTouchButtonsBuilder logUtil
+long BuildingScrollTouchButtonsBuilder__sinit = 0;
+fn long BuildingScrollTouchButtonsBuilder__clinit() {
+	if ((BuildingScrollTouchButtonsBuilder__sinit != 0)) {
+		return 0;
+	}
+	BuildingScrollTouchButtonsBuilder__sinit = 1;
+	BaseTouchInput__clinit();
+	return 0;
+}
+fn long BuildingScrollTouchButtonsBuilder__initFields(long this) {
+	BuildingScrollTouchButtonsBuilder__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long BuildingScrollTouchButtonsBuilder__init_0(long this) {
+	BaseTouchInput__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return BuildingScrollTouchButtonsBuilder__initFields(this);
+}
+fn long BuildingScrollTouchButtonsBuilder__new_0() {
+	BuildingScrollTouchButtonsBuilder__clinit();
+	long this = jnew(jcid_BuildingScrollTouchButtonsBuilder, jsize_BuildingScrollTouchButtonsBuilder);
+	BuildingScrollTouchButtonsBuilder__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long BuildingScrollTouchButtonsBuilder__m_getList_0(long this) {
+	while (true) {
+		jm_putF_3__hSOS(BuildingScrollTouchButtonsBuilder__uget_logUtil(this), jgetf_START(BuildingScrollTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BuildingScrollTouchButtonsBuilder__uget_commonStrings(this)));
+		if ((jexc != 0)) {
+			break;
+		}
+		long l_list = BasicArrayListD__new_0();
+		if ((jexc != 0)) {
+			break;
+		}
+		long l_touchButtonLocationHelper = TouchButtonLocationHelper__new_0();
+		if ((jexc != 0)) {
+			break;
+		}
+		long l_commonButtons = CommonButtons__s_getInstance_0();
+		if ((jexc != 0)) {
+			break;
+		}
+		long l_basicTouchButtonCellPositionFactory = BasicTouchButtonCellPositionFactory__new_0();
+		if ((jexc != 0)) {
+			break;
+		}
+		long l_LEFT = TouchButton__s_createButton_6__hUUUUII(jgetf_LEFT(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStrafeLeftResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_TOP_LEFT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+		if ((jexc != 0)) {
+			break;
+		}
+		long l_RIGHT = TouchButton__s_createButton_6__hUUUUII(jgetf_RIGHT(BasicTouchInputFactory__s_getInstance_0()), TouchButtonStrafeRightResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_TOP_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+		if ((jexc != 0)) {
+			break;
+		}
+		jm_add_1__hO(l_list, l_LEFT);
+		if ((jexc != 0)) {
+			break;
+		}
+		jm_add_1__hO(l_list, l_RIGHT);
+		if ((jexc != 0)) {
+			break;
+		}
+		return l_list;
+	}
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		long l_e = jexc;
+		jexc = 0;
+		jm_put_4__hSOSU(BuildingScrollTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(BuildingScrollTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BuildingScrollTouchButtonsBuilder__uget_commonStrings(this)), l_e);
+		if ((jexc != 0)) {
+			return 0;
+		}
+		return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

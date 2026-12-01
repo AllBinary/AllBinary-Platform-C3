@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPC3</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPC3</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryC3P</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryC3M</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryC3M</module>        
+
+        <module>../data/DataTableInterfacesC3M</module>
+        
+        <module>../QueueJavaLibraryC3M</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryC3M</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryC3M</module>
+
+        <module>../JavaUtilLibraryC3M</module>
+        <module>../NullInitInfoJavaLibraryC3M</module>        
+        <module>../InitInfoJavaLibraryC3M</module>
+        <module>../PreLoaderHttpJavaLibraryC3M</module>
+        
+        <module>../TagsBaseJavaLibraryC3M</module>
+        <module>../CustomLoaderJavaLibraryC3M</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryC3M</module>
+        <module>../logic/data/file/FileJavaLibraryC3M</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryC3M</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryC3M</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryC3M</module>
+
+        <module>../VisualStyleJavaLibraryC3M</module>
+
+        <module>../ConfigurationJavaLibraryC3M</module>
+
+        <module>../VisualTransformBaseJavaLibraryC3M</module>
+
+        <module>../CategoryBaseJavaLibraryC3M</module>
+        <module>../CategoryJavaLibraryC3M</module>
+
+        <module>../UserJavaLibraryC3M</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryC3M</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryC3M</module>
+        <module>../PaymentGatewayJavaLibraryC3M</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryC3M</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryC3M</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryC3M</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryC3M</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryC3M</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryC3M</module>
+        <module>../data/EntityOrderHistoryJavaLibraryC3M</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryC3M</module>
+        <module>../data/EntityVisualTransformJavaLibraryC3M</module>
+        <module>../data/EntityUserJavaLibraryC3M</module>
+        <module>../data/EntityWorkflowJavaLibraryC3M</module>
+
+        <module>../SMTPConfigurationJavaLibraryC3M</module>
+        <module>../SMTPBaseJavaLibraryC3M</module>
+
+        <module>../VisualTransformJavaLibraryC3M</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryC3M</module>
+        <module>../GatewayJavaLibraryC3M</module>
+        
+        <module>../WorkflowBaseJavaLibraryC3M</module>
+        <module>../WorkflowJavaLibraryC3M</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryC3M</module>
+        <module>../BlisketPreVOJavaLibraryC3M</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryC3M</module>
+
+        <module>../UserCommerceJavaLibraryC3M</module>
+
+        <module>../CustomizerValidatorsJavaLibraryC3M</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryC3M</module>
+        <module>../BlisketBaseJavaLibraryC3M</module>
+
+        <module>../logging/LoggingGAEAllC3M</module>
+        <module>../BlisketJavaLibraryC3M</module>
+        
+    </modules>
+
+</project>
+

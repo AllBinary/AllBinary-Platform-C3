@@ -1,0 +1,279 @@
+// jpackage org.allbinary.game.layer
+// jclass AllBinaryTiledLayer extends Layer implements NamedInterface PaintableInterface
+// jfield AllBinaryTiledLayer cellWidth cellHeight halfWidth halfHeight halfCellWidth halfCellHeight dataId
+long AllBinaryTiledLayer__sinit = 0;
+fn long AllBinaryTiledLayer__clinit() {
+	if ((AllBinaryTiledLayer__sinit != 0)) {
+		return 0;
+	}
+	AllBinaryTiledLayer__sinit = 1;
+	Layer__clinit();
+	return 0;
+}
+fn long AllBinaryTiledLayer__initFields(long this) {
+	return 0;
+}
+fn long AllBinaryTiledLayer__init_5(long this, long p_dataId, long p_width, long p_height, long p_cellWidth, long p_cellHeight) {
+	long l_dataId = p_dataId;
+	long l_width = p_width;
+	long l_height = p_height;
+	long l_cellWidth = p_cellWidth;
+	long l_cellHeight = p_cellHeight;
+	Layer__init_2(this, 0, 0);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	AllBinaryTiledLayer__initFields(this);
+	AllBinaryTiledLayer__uset_dataId(this, l_dataId);
+	jm_setLayerWidth_1__hI(this, l_width);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_setLayerHeight_1__hI(this, l_height);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	Layer__m_setPosition_3__hIII(this, 0, 0, 0);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	AllBinaryTiledLayer__uset_cellWidth(this, l_cellWidth);
+	AllBinaryTiledLayer__uset_cellHeight(this, l_cellHeight);
+	AllBinaryTiledLayer__uset_halfWidth(this, (jishr(jm_getWidth_0(this), 1)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	AllBinaryTiledLayer__uset_halfHeight(this, (jishr(jm_getHeight_0(this), 1)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	AllBinaryTiledLayer__uset_halfCellWidth(this, (jishr(l_cellWidth, 1)));
+	AllBinaryTiledLayer__uset_halfCellHeight(this, (jishr(l_cellHeight, 1)));
+	return 0;
+}
+fn long AllBinaryTiledLayer__new_5(long p_dataId, long p_width, long p_height, long p_cellWidth, long p_cellHeight) {
+	AllBinaryTiledLayer__clinit();
+	long this = jnew(jcid_AllBinaryTiledLayer, jsize_AllBinaryTiledLayer);
+	AllBinaryTiledLayer__init_5(this, p_dataId, p_width, p_height, p_cellWidth, p_cellHeight);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long AllBinaryTiledLayer__m_setCells_1__pA(long this, long p_mapTwoDArray) {
+	long l_mapTwoDArray = p_mapTwoDArray;
+	long l_stringBuffer = StringMaker__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_stringBuffer, jr_str("Start: r: "));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_appendint_1__hI(l_stringBuffer, jr_alen(l_mapTwoDArray));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_stringBuffer, jr_str(" c: "));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_appendint_1__hI(l_stringBuffer, jr_alen(jr_aget(l_mapTwoDArray, 0)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_stringBuffer, jr_str(" rows: "));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_appendint_1__hI(l_stringBuffer, jm_getRows_0(this));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_stringBuffer, jr_str(" columns: "));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_appendint_1__hI(l_stringBuffer, jm_getColumns_0(this));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_putF_3__hSOS(AllBinaryTiledLayer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("setCells"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_rows = jm_getRows_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_columns = jm_getColumns_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	{
+		long l_col = 0;
+		bool jfirst_N70274 = true;
+		while (true) {
+			if ((!jfirst_N70274)) {
+				l_col = ji((l_col + 1));
+			}
+			jfirst_N70274 = false;
+			if ((!jt(jb((l_col < l_columns))))) {
+				break;
+			}
+			{
+				long l_row = 0;
+				bool jfirst_N70282 = true;
+				while (true) {
+					if ((!jfirst_N70282)) {
+						l_row = ji((l_row + 1));
+					}
+					jfirst_N70282 = false;
+					if ((!jt(jb((l_row < l_rows))))) {
+						break;
+					}
+					jm_setCell_3__hIIU(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col));
+					if ((jexc != 0)) {
+						break;
+					}
+				}
+			}
+			if ((jexc != 0)) {
+				break;
+			}
+		}
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long AllBinaryTiledLayer__m_updateCells_3__pAII(long this, long p_mapTwoDArray, long p_fromTileId, long p_toTileId) {
+	long l_mapTwoDArray = p_mapTwoDArray;
+	long l_fromTileId = p_fromTileId;
+	long l_toTileId = p_toTileId;
+	long l_rows = jm_getRows_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_columns = jm_getColumns_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	{
+		long l_col = 0;
+		bool jfirst_N70632 = true;
+		while (true) {
+			if ((!jfirst_N70632)) {
+				l_col = ji((l_col + 1));
+			}
+			jfirst_N70632 = false;
+			if ((!jt(jb((l_col < l_columns))))) {
+				break;
+			}
+			{
+				long l_row = 0;
+				bool jfirst_N70640 = true;
+				while (true) {
+					if ((!jfirst_N70640)) {
+						l_row = ji((l_row + 1));
+					}
+					jfirst_N70640 = false;
+					if ((!jt(jb((l_row < l_rows))))) {
+						break;
+					}
+					if (jt(jb((l_fromTileId == jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))))) {
+						jr_aset(jr_aget(l_mapTwoDArray, l_row), l_col, l_toTileId);
+						if ((jexc != 0)) {
+							break;
+						}
+						jm_setCell_3__hIIU(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col));
+						if ((jexc != 0)) {
+							break;
+						}
+					}
+				}
+			}
+			if ((jexc != 0)) {
+				break;
+			}
+		}
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long AllBinaryTiledLayer__m_getName_0(long this) {
+	return jr_classNameOf(this);
+}
+fn long AllBinaryTiledLayer__m_paint_1__pO(long this, long p_graphics) {
+	long l_graphics = p_graphics;
+	return 0;
+}
+fn long AllBinaryTiledLayer__m_paintThreed_1__pO(long this, long p_graphics) {
+	long l_graphics = p_graphics;
+	return 0;
+}
+fn long AllBinaryTiledLayer__m_getX2_0(long this) {
+	return ji((AllBinaryTiledLayer__uget_x(this) + jm_getWidth_0(this)));
+}
+fn long AllBinaryTiledLayer__m_getY2_0(long this) {
+	return ji((AllBinaryTiledLayer__uget_y(this) + jm_getHeight_0(this)));
+}
+fn long AllBinaryTiledLayer__m_getZ2_0(long this) {
+	return ji((jladd(AllBinaryTiledLayer__uget_z(this), jm_getDepth_0(this))));
+}
+fn long AllBinaryTiledLayer__m_getCellWidth_0(long this) {
+	return AllBinaryTiledLayer__uget_cellWidth(this);
+}
+fn long AllBinaryTiledLayer__m_getCellHeight_0(long this) {
+	return AllBinaryTiledLayer__uget_cellHeight(this);
+}
+fn long AllBinaryTiledLayer__m_getCell_2__pII(long this, long p_col, long p_row) {
+	long l_col = p_col;
+	long l_row = p_row;
+	return ((-1));
+}
+fn long AllBinaryTiledLayer__m_getColumns_0(long this) {
+	return ((-1));
+}
+fn long AllBinaryTiledLayer__m_getRows_0(long this) {
+	return ((-1));
+}
+fn long AllBinaryTiledLayer__m_setCell_3__pIII(long this, long p_col, long p_row, long p_tileIndex) {
+	long l_col = p_col;
+	long l_row = p_row;
+	long l_tileIndex = p_tileIndex;
+	return 0;
+}
+fn long AllBinaryTiledLayer__m_getHalfWidth_0(long this) {
+	return AllBinaryTiledLayer__uget_halfWidth(this);
+}
+fn long AllBinaryTiledLayer__m_getHalfHeight_0(long this) {
+	return AllBinaryTiledLayer__uget_halfHeight(this);
+}
+fn long AllBinaryTiledLayer__m_getDataId_0(long this) {
+	return AllBinaryTiledLayer__uget_dataId(this);
+}
+fn long AllBinaryTiledLayer__m_getHalfCellWidth_0(long this) {
+	return AllBinaryTiledLayer__uget_halfCellWidth(this);
+}
+fn long AllBinaryTiledLayer__m_getHalfCellHeight_0(long this) {
+	return AllBinaryTiledLayer__uget_halfCellHeight(this);
+}
+fn long AllBinaryTiledLayer__m_isOnTileLayer_2__pII(long this, long p_column, long p_row) {
+	long l_column = p_column;
+	long l_row = p_row;
+	if (jt(jb((jt(jb((jt(jb((jt(jb((jm_getColumns_0(this) > l_column))) && jt(jb((jm_getRows_0(this) > l_row)))))) && jt(jb((l_row >= 0)))))) && jt(jb((l_column >= 0))))))) {
+		return 1;
+	} else {
+		return 0;
+	}
+	return 0;
+}
+fn long AllBinaryTiledLayer__m_getAnimatedTile_1__pI(long this, long p_animationTileIndex) {
+	long l_animationTileIndex = p_animationTileIndex;
+	return l_animationTileIndex;
+}
+

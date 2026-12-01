@@ -1,0 +1,57 @@
+// jpackage org.allbinary.game.midlet
+// jclass GameMidletEventHandler extends BasicEventHandler
+long GameMidletEventHandler__sinit = 0;
+long GameMidletEventHandler__sv_gameKeyEventHandler = 0;
+fn long GameMidletEventHandler__sget_gameKeyEventHandler() {
+	GameMidletEventHandler__clinit();
+	return GameMidletEventHandler__sv_gameKeyEventHandler;
+}
+fn long GameMidletEventHandler__sset_gameKeyEventHandler(long v) {
+	GameMidletEventHandler__clinit();
+	GameMidletEventHandler__sv_gameKeyEventHandler = v;
+	return v;
+}
+fn long GameMidletEventHandler__clinit() {
+	if ((GameMidletEventHandler__sinit != 0)) {
+		return 0;
+	}
+	GameMidletEventHandler__sinit = 1;
+	BasicEventHandler__clinit();
+	GameMidletEventHandler__sv_gameKeyEventHandler = GameMidletEventHandler__new_0();
+	return 0;
+}
+fn long GameMidletEventHandler__initFields(long this) {
+	return 0;
+}
+fn long GameMidletEventHandler__init_0(long this) {
+	BasicEventHandler__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GameMidletEventHandler__initFields(this);
+	return 0;
+}
+fn long GameMidletEventHandler__new_0() {
+	GameMidletEventHandler__clinit();
+	long this = jnew(jcid_GameMidletEventHandler, jsize_GameMidletEventHandler);
+	GameMidletEventHandler__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long GameMidletEventHandler__s_getInstance_0() {
+	GameMidletEventHandler__clinit();
+	return GameMidletEventHandler__sget_gameKeyEventHandler();
+}
+fn long GameMidletEventHandler__m_process_2__pOO(long this, long p_eventObject, long p_eventListenerInterface) {
+	long l_eventObject = p_eventObject;
+	long l_eventListenerInterface = p_eventListenerInterface;
+	long l_gameMidletEventListener = l_eventListenerInterface;
+	jm_onGameEnd_1__hO(l_gameMidletEventListener, l_eventObject);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

@@ -1,0 +1,61 @@
+// jpackage org.allbinary.media.graphics.geography.map
+// jclass GeographicMapCellHistoryProgressBase extends Object
+long GeographicMapCellHistoryProgressBase__sinit = 0;
+long GeographicMapCellHistoryProgressBase__sv_instance = 0;
+fn long GeographicMapCellHistoryProgressBase__sget_instance() {
+	GeographicMapCellHistoryProgressBase__clinit();
+	return GeographicMapCellHistoryProgressBase__sv_instance;
+}
+fn long GeographicMapCellHistoryProgressBase__sset_instance(long v) {
+	GeographicMapCellHistoryProgressBase__clinit();
+	GeographicMapCellHistoryProgressBase__sv_instance = v;
+	return v;
+}
+fn long GeographicMapCellHistoryProgressBase__clinit() {
+	if ((GeographicMapCellHistoryProgressBase__sinit != 0)) {
+		return 0;
+	}
+	GeographicMapCellHistoryProgressBase__sinit = 1;
+	Object__clinit();
+	GeographicMapCellHistoryProgressBase__sv_instance = GeographicMapCellHistoryProgressBase__new_0();
+	return 0;
+}
+fn long GeographicMapCellHistoryProgressBase__initFields(long this) {
+	return 0;
+}
+fn long GeographicMapCellHistoryProgressBase__s_getInstance_0() {
+	GeographicMapCellHistoryProgressBase__clinit();
+	return GeographicMapCellHistoryProgressBase__sget_instance();
+}
+fn long GeographicMapCellHistoryProgressBase__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GeographicMapCellHistoryProgressBase__initFields(this);
+	return 0;
+}
+fn long GeographicMapCellHistoryProgressBase__new_0() {
+	GeographicMapCellHistoryProgressBase__clinit();
+	long this = jnew(jcid_GeographicMapCellHistoryProgressBase, jsize_GeographicMapCellHistoryProgressBase);
+	GeographicMapCellHistoryProgressBase__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long GeographicMapCellHistoryProgressBase__m_init_0(long this) {
+	jthrow(RuntimeException__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long GeographicMapCellHistoryProgressBase__m_isAnyProgress_0(long this) {
+	jthrow(RuntimeException__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

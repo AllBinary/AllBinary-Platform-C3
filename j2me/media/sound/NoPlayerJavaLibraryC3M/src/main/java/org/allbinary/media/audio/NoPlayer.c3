@@ -1,0 +1,56 @@
+// jpackage org.allbinary.media.audio
+// jclass NoPlayer extends BasicPlayer
+long NoPlayer__sinit = 0;
+long NoPlayer__sv_NO_PLAYER = 0;
+fn long NoPlayer__sget_NO_PLAYER() {
+	NoPlayer__clinit();
+	return NoPlayer__sv_NO_PLAYER;
+}
+fn long NoPlayer__sset_NO_PLAYER(long v) {
+	NoPlayer__clinit();
+	NoPlayer__sv_NO_PLAYER = v;
+	return v;
+}
+fn long NoPlayer__clinit() {
+	if ((NoPlayer__sinit != 0)) {
+		return 0;
+	}
+	NoPlayer__sinit = 1;
+	BasicPlayer__clinit();
+	NoPlayer__sv_NO_PLAYER = NoPlayer__new_0();
+	return 0;
+}
+fn long NoPlayer__initFields(long this) {
+	return 0;
+}
+fn long NoPlayer__init_0(long this) {
+	BasicPlayer__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	NoPlayer__initFields(this);
+	return 0;
+}
+fn long NoPlayer__new_0() {
+	NoPlayer__clinit();
+	long this = jnew(jcid_NoPlayer, jsize_NoPlayer);
+	NoPlayer__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long NoPlayer__m_close_0(long this) {
+	return 0;
+}
+fn long NoPlayer__m_getContentType_0(long this) {
+	return jgetf_NULL_STRING(StringUtil__s_getInstance_0());
+}
+fn long NoPlayer__m_getControl_1__pS(long this, long p_controlType) {
+	long l_controlType = p_controlType;
+	return NullControl__new_0();
+}
+fn long NoPlayer__m_getControls_0(long this) {
+	return jr_newArray(0);
+}
+

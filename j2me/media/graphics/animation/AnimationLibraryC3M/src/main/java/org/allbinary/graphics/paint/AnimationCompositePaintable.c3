@@ -1,0 +1,51 @@
+// jpackage org.allbinary.graphics.paint
+// jclass AnimationCompositePaintable extends InitUpdatePaintable
+// jfield AnimationCompositePaintable animationInterface
+long AnimationCompositePaintable__sinit = 0;
+fn long AnimationCompositePaintable__clinit() {
+	if ((AnimationCompositePaintable__sinit != 0)) {
+		return 0;
+	}
+	AnimationCompositePaintable__sinit = 1;
+	InitUpdatePaintable__clinit();
+	return 0;
+}
+fn long AnimationCompositePaintable__initFields(long this) {
+	return 0;
+}
+fn long AnimationCompositePaintable__init_1(long this, long p_animationInterface) {
+	long l_animationInterface = p_animationInterface;
+	InitUpdatePaintable__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	AnimationCompositePaintable__initFields(this);
+	AnimationCompositePaintable__uset_animationInterface(this, l_animationInterface);
+	return 0;
+}
+fn long AnimationCompositePaintable__new_1(long p_animationInterface) {
+	AnimationCompositePaintable__clinit();
+	long this = jnew(jcid_AnimationCompositePaintable, jsize_AnimationCompositePaintable);
+	AnimationCompositePaintable__init_1(this, p_animationInterface);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long AnimationCompositePaintable__m_paint_1__pO(long this, long p_graphics) {
+	long l_graphics = p_graphics;
+	jm_paintXY_3__hOII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long AnimationCompositePaintable__m_paintThreed_1__pO(long this, long p_graphics) {
+	long l_graphics = p_graphics;
+	jm_paintThreedXYZ_4__hOIII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0, 0);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

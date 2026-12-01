@@ -1,0 +1,40 @@
+// jpackage org.allbinary.logic.math.permutations
+// jclass ComparableObject extends Object implements Comparable
+long ComparableObject__sinit = 0;
+fn long ComparableObject__clinit() {
+	if ((ComparableObject__sinit != 0)) {
+		return 0;
+	}
+	ComparableObject__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long ComparableObject__initFields(long this) {
+	return 0;
+}
+fn long ComparableObject__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return ComparableObject__initFields(this);
+}
+fn long ComparableObject__new_0() {
+	ComparableObject__clinit();
+	long this = jnew(jcid_ComparableObject, jsize_ComparableObject);
+	ComparableObject__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long ComparableObject__m_compareTo_1__pO(long this, long p_anyType) {
+	long l_anyType = p_anyType;
+	if (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType))))) {
+		return ((-1));
+	} else if (jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType))))) {
+		return 1;
+	}
+	return 0;
+}
+

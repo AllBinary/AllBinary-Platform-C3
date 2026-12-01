@@ -1,0 +1,57 @@
+// jpackage org.allbinary.game.layer
+// jclass FakeLayerManager extends AllBinaryGameLayerManager implements GeographicMapCompositeInterface
+// jfield FakeLayerManager geographicMapInterfaceArray cachedGeographicMapCellTypes
+long FakeLayerManager__sinit = 0;
+fn long FakeLayerManager__clinit() {
+	if ((FakeLayerManager__sinit != 0)) {
+		return 0;
+	}
+	FakeLayerManager__sinit = 1;
+	AllBinaryGameLayerManager__clinit();
+	return 0;
+}
+fn long FakeLayerManager__initFields(long this) {
+	FakeLayerManager__uset_geographicMapInterfaceArray(this, BasicGeographicMap__sget_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	FakeLayerManager__uset_cachedGeographicMapCellTypes(this, GeographicMapCellType__sget_NULL_GEOGRAPHIC_MAP_CELL_TYPE_ARRAY());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long FakeLayerManager__init_1(long this, long p_gameInfo) {
+	long l_gameInfo = p_gameInfo;
+	AllBinaryGameLayerManager__init_3(this, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()), l_gameInfo);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	FakeLayerManager__initFields(this);
+	return 0;
+}
+fn long FakeLayerManager__new_1(long p_gameInfo) {
+	FakeLayerManager__clinit();
+	long this = jnew(jcid_FakeLayerManager, jsize_FakeLayerManager);
+	FakeLayerManager__init_1(this, p_gameInfo);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long FakeLayerManager__m_getGeographicMapInterface_0(long this) {
+	return FakeLayerManager__uget_geographicMapInterfaceArray(this);
+}
+fn long FakeLayerManager__m_setGeographicMapInterface_1__pA(long this, long p_geographicMapInterfaceArray) {
+	long l_geographicMapInterfaceArray = p_geographicMapInterfaceArray;
+	FakeLayerManager__uset_geographicMapInterfaceArray(this, l_geographicMapInterfaceArray);
+	FakeLayerManager__uset_cachedGeographicMapCellTypes(this, jr_newArray(jr_alen(FakeLayerManager__uget_geographicMapInterfaceArray(this))));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long FakeLayerManager__m_geographicMapCellTypeArray_0(long this) {
+	return FakeLayerManager__uget_cachedGeographicMapCellTypes(this);
+}
+

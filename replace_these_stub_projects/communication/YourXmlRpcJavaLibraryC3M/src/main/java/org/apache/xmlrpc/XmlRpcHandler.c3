@@ -1,0 +1,12 @@
+// jpackage org.apache.xmlrpc
+// jinterface XmlRpcHandler
+// jabstract XmlRpcHandler execute_2
+long XmlRpcHandler__sinit = 0;
+fn long XmlRpcHandler__clinit() {
+	if ((XmlRpcHandler__sinit != 0)) {
+		return 0;
+	}
+	XmlRpcHandler__sinit = 1;
+	return 0;
+}
+

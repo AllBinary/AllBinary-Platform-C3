@@ -1,0 +1,90 @@
+// jpackage org.allbinary.game.identification
+// jclass Group extends Object implements GroupInterface
+// jfield Group name teamId string
+long Group__sinit = 0;
+fn long Group__clinit() {
+	if ((Group__sinit != 0)) {
+		return 0;
+	}
+	Group__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long Group__initFields(long this) {
+	Group__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	Group__uset_string(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long Group__init_2(long this, long p_teamName, long p_teamId) {
+	long l_teamName = p_teamName;
+	long l_teamId = p_teamId;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	Group__initFields(this);
+	Group__uset_teamId(this, l_teamId);
+	jm_setName_1__hS(this, l_teamName);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long Group__new_2(long p_teamName, long p_teamId) {
+	Group__clinit();
+	long this = jnew(jcid_Group, jsize_Group);
+	Group__init_2(this, p_teamName, p_teamId);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long Group__m_getGroupName_0(long this) {
+	return Group__uget_name(this);
+}
+fn long Group__m_setName_1__pS(long this, long p_name) {
+	long l_name = p_name;
+	Group__uset_name(this, l_name);
+	long l_groupCommonFactory = GroupCommonFactory__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_stringBuffer = StringMaker__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_GROUP_NAME_LABEL(l_groupCommonFactory));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_stringBuffer, Group__uget_name(this));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_stringBuffer, jgetf_ID_LABEL(l_groupCommonFactory));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_appendshort_1__hI(l_stringBuffer, Group__uget_teamId(this));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	Group__uset_string(this, jm_toString_0(l_stringBuffer));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long Group__m_getGroupId_0(long this) {
+	return Group__uget_teamId(this);
+}
+fn long Group__m_toString_0(long this) {
+	return Group__uget_string(this);
+}
+

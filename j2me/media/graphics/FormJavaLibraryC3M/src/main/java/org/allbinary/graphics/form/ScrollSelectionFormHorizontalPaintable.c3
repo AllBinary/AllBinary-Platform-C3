@@ -1,0 +1,43 @@
+// jpackage org.allbinary.graphics.form
+// jclass ScrollSelectionFormHorizontalPaintable extends ItemIndexPaintable
+// jfield ScrollSelectionFormHorizontalPaintable scrollSelectionForm
+long ScrollSelectionFormHorizontalPaintable__sinit = 0;
+fn long ScrollSelectionFormHorizontalPaintable__clinit() {
+	if ((ScrollSelectionFormHorizontalPaintable__sinit != 0)) {
+		return 0;
+	}
+	ScrollSelectionFormHorizontalPaintable__sinit = 1;
+	ItemIndexPaintable__clinit();
+	return 0;
+}
+fn long ScrollSelectionFormHorizontalPaintable__initFields(long this) {
+	return 0;
+}
+fn long ScrollSelectionFormHorizontalPaintable__init_1(long this, long p_scrollSelectionForm) {
+	long l_scrollSelectionForm = p_scrollSelectionForm;
+	ItemIndexPaintable__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	ScrollSelectionFormHorizontalPaintable__initFields(this);
+	ScrollSelectionFormHorizontalPaintable__uset_scrollSelectionForm(this, l_scrollSelectionForm);
+	return 0;
+}
+fn long ScrollSelectionFormHorizontalPaintable__new_1(long p_scrollSelectionForm) {
+	ScrollSelectionFormHorizontalPaintable__clinit();
+	long this = jnew(jcid_ScrollSelectionFormHorizontalPaintable, jsize_ScrollSelectionFormHorizontalPaintable);
+	ScrollSelectionFormHorizontalPaintable__init_1(this, p_scrollSelectionForm);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long ScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII(long this, long p_graphics, long p_index, long p_item, long p_dx, long p_dy) {
+	long l_graphics = p_graphics;
+	long l_index = p_index;
+	long l_item = p_item;
+	long l_dx = p_dx;
+	long l_dy = p_dy;
+	return jm_paintItemHorizontal_5__hOIOII(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
+}
+

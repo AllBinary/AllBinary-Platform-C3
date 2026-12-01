@@ -1,0 +1,45 @@
+// jpackage org.allbinary.graphics.paint
+// jclass StringLocationPaintable extends LocationPaintable
+// jfield StringLocationPaintable value
+long StringLocationPaintable__sinit = 0;
+fn long StringLocationPaintable__clinit() {
+	if ((StringLocationPaintable__sinit != 0)) {
+		return 0;
+	}
+	StringLocationPaintable__sinit = 1;
+	LocationPaintable__clinit();
+	return 0;
+}
+fn long StringLocationPaintable__initFields(long this) {
+	return 0;
+}
+fn long StringLocationPaintable__init_1(long this, long p_value) {
+	long l_value = p_value;
+	LocationPaintable__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	StringLocationPaintable__initFields(this);
+	StringLocationPaintable__uset_value(this, l_value);
+	return 0;
+}
+fn long StringLocationPaintable__new_1(long p_value) {
+	StringLocationPaintable__clinit();
+	long this = jnew(jcid_StringLocationPaintable, jsize_StringLocationPaintable);
+	StringLocationPaintable__init_1(this, p_value);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long StringLocationPaintable__m_paintXY_3__pOII(long this, long p_graphics, long p_x, long p_y) {
+	long l_graphics = p_graphics;
+	long l_x = p_x;
+	long l_y = p_y;
+	jm_drawString_4__hSIII(l_graphics, StringLocationPaintable__uget_value(this), l_x, l_y, 0);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

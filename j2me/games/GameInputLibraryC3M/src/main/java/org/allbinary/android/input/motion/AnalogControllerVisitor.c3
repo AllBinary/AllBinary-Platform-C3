@@ -1,0 +1,36 @@
+// jpackage org.allbinary.android.input.motion
+// jclass AnalogControllerVisitor extends Object
+long AnalogControllerVisitor__sinit = 0;
+fn long AnalogControllerVisitor__clinit() {
+	if ((AnalogControllerVisitor__sinit != 0)) {
+		return 0;
+	}
+	AnalogControllerVisitor__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long AnalogControllerVisitor__initFields(long this) {
+	return 0;
+}
+fn long AnalogControllerVisitor__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return AnalogControllerVisitor__initFields(this);
+}
+fn long AnalogControllerVisitor__new_0() {
+	AnalogControllerVisitor__clinit();
+	long this = jnew(jcid_AnalogControllerVisitor, jsize_AnalogControllerVisitor);
+	AnalogControllerVisitor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long AnalogControllerVisitor__m_process_2__pOO(long this, long p_allbinaryLayerManager, long p_analogLocationInputProcessor) {
+	long l_allbinaryLayerManager = p_allbinaryLayerManager;
+	long l_analogLocationInputProcessor = p_analogLocationInputProcessor;
+	return 0;
+}
+

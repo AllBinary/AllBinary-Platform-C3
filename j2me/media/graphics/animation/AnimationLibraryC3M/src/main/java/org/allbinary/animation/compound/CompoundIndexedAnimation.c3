@@ -1,0 +1,190 @@
+// jpackage org.allbinary.animation.compound
+// jclass CompoundIndexedAnimation extends IndexedAnimation implements CompoundAnimationInterface
+// jfield CompoundIndexedAnimation circularIndexUtil animationInterfaceArray
+long CompoundIndexedAnimation__sinit = 0;
+fn long CompoundIndexedAnimation__clinit() {
+	if ((CompoundIndexedAnimation__sinit != 0)) {
+		return 0;
+	}
+	CompoundIndexedAnimation__sinit = 1;
+	IndexedAnimation__clinit();
+	return 0;
+}
+fn long CompoundIndexedAnimation__initFields(long this) {
+	return 0;
+}
+fn long CompoundIndexedAnimation__init_2(long this, long p_animationInterfaceArray, long p_animationBehavior) {
+	long l_animationInterfaceArray = p_animationInterfaceArray;
+	long l_animationBehavior = p_animationBehavior;
+	IndexedAnimation__init_1(this, l_animationBehavior);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CompoundIndexedAnimation__initFields(this);
+	CompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
+	CompoundIndexedAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this))));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CompoundIndexedAnimation__new_2(long p_animationInterfaceArray, long p_animationBehavior) {
+	CompoundIndexedAnimation__clinit();
+	long this = jnew(jcid_CompoundIndexedAnimation, jsize_CompoundIndexedAnimation);
+	CompoundIndexedAnimation__init_2(this, p_animationInterfaceArray, p_animationBehavior);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long CompoundIndexedAnimation__m_setFrame_1__pI(long this, long p_index) {
+	long l_index = p_index;
+	long l_indexedAnimation = jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_setFrame_1__hI(l_indexedAnimation, l_index);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CompoundIndexedAnimation__m_getFrame_0(long this) {
+	long l_indexedAnimation = jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return jm_getFrame_0(l_indexedAnimation);
+}
+fn long CompoundIndexedAnimation__m_getSize_0(long this) {
+	long l_indexedAnimation = jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return jm_getSize_0(l_indexedAnimation);
+}
+fn long CompoundIndexedAnimation__m_previousFrame_0(long this) {
+	long l_indexedAnimation = jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_previousFrame_0(l_indexedAnimation);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CompoundIndexedAnimation__m_setSequence_1__pA(long this, long p_sequence) {
+	long l_sequence = p_sequence;
+	return 0;
+}
+fn long CompoundIndexedAnimation__m_getSequence_0(long this) {
+	return PrimitiveIntUtil__s_getArrayInstance_0();
+}
+fn long CompoundIndexedAnimation__m_nextFrame_0(long this) {
+	jm_nextFrame_0(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CompoundIndexedAnimation__m_paintXY_3__pOII(long this, long p_graphics, long p_x, long p_y) {
+	long l_graphics = p_graphics;
+	long l_x = p_x;
+	long l_y = p_y;
+	jm_paintXY_3__hOII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(long this, long p_graphics, long p_x, long p_y, long p_z) {
+	long l_graphics = p_graphics;
+	long l_x = p_x;
+	long l_y = p_y;
+	long l_z = p_z;
+	jm_paintThreedXYZ_4__hOIII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CompoundIndexedAnimation__m_getCurrentAnimation_0(long this) {
+	return jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this)));
+}
+fn long CompoundIndexedAnimation__m_nextAnimation_0(long this) {
+	long l_frame = jm_getFrame_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_next_0(CompoundIndexedAnimation__uget_circularIndexUtil(this));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_setFrame_1__hI(this, l_frame);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CompoundIndexedAnimation__m_previousAnimation_0(long this) {
+	long l_frame = jm_getFrame_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_previous_0(CompoundIndexedAnimation__uget_circularIndexUtil(this));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_setFrame_1__hI(this, l_frame);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CompoundIndexedAnimation__m_setAnimation_1__pI(long this, long p_index) {
+	long l_index = p_index;
+	long l_frame = jm_getFrame_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_setIndex_1__hI(CompoundIndexedAnimation__uget_circularIndexUtil(this), l_index);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_setFrame_1__hI(this, l_frame);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CompoundIndexedAnimation__m_getAnimationInterfaceArray_0(long this) {
+	return CompoundIndexedAnimation__uget_animationInterfaceArray(this);
+}
+fn long CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(long this, long p_animationInterfaceArray) {
+	long l_animationInterfaceArray = p_animationInterfaceArray;
+	CompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
+	return 0;
+}
+fn long CompoundIndexedAnimation__m_set_1__pO(long this, long p_gl) {
+	long l_gl = p_gl;
+	{
+		long l_index = jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this));
+		bool jfirst_N70214 = true;
+		while (true) {
+			jfirst_N70214 = false;
+			if ((!jt(jb((jr_predec(&l_index) >= 0))))) {
+				break;
+			}
+			jm_set_1__hO(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
+			if ((jexc != 0)) {
+				break;
+			}
+		}
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

@@ -1,0 +1,46 @@
+// jpackage org.allbinary.media.audio
+// jclass PrimaryPlayerQueueFactory extends Object
+long PrimaryPlayerQueueFactory__sinit = 0;
+long PrimaryPlayerQueueFactory__sv_SINGLETON = 0;
+fn long PrimaryPlayerQueueFactory__sget_SINGLETON() {
+	PrimaryPlayerQueueFactory__clinit();
+	return PrimaryPlayerQueueFactory__sv_SINGLETON;
+}
+fn long PrimaryPlayerQueueFactory__sset_SINGLETON(long v) {
+	PrimaryPlayerQueueFactory__clinit();
+	PrimaryPlayerQueueFactory__sv_SINGLETON = v;
+	return v;
+}
+fn long PrimaryPlayerQueueFactory__clinit() {
+	if ((PrimaryPlayerQueueFactory__sinit != 0)) {
+		return 0;
+	}
+	PrimaryPlayerQueueFactory__sinit = 1;
+	Object__clinit();
+	PrimaryPlayerQueueFactory__sv_SINGLETON = PlayerQueue__new_1(4);
+	return 0;
+}
+fn long PrimaryPlayerQueueFactory__initFields(long this) {
+	return 0;
+}
+fn long PrimaryPlayerQueueFactory__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return PrimaryPlayerQueueFactory__initFields(this);
+}
+fn long PrimaryPlayerQueueFactory__new_0() {
+	PrimaryPlayerQueueFactory__clinit();
+	long this = jnew(jcid_PrimaryPlayerQueueFactory, jsize_PrimaryPlayerQueueFactory);
+	PrimaryPlayerQueueFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long PrimaryPlayerQueueFactory__s_getInstance_0() {
+	PrimaryPlayerQueueFactory__clinit();
+	return PrimaryPlayerQueueFactory__sget_SINGLETON();
+}
+

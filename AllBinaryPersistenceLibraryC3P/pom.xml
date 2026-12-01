@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPC3</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPC3</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryC3M</module>
+        <module>../allbinary_src/PermutationsJavaLibraryC3M</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryC3M</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryC3M</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryC3M</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryC3M</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryC3M</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryC3M</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryC3M</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryC3M</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryC3M</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryC3M</module>-->
+        <module>../j2me/PCResourceLibraryC3M</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryC3M</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryC3M</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryC3M</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryC3M</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryC3M</module>
+        -->
+    </modules>
+
+</project>
+

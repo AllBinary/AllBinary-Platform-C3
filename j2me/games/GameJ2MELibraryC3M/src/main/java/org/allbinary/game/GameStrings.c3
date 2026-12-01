@@ -1,0 +1,87 @@
+// jpackage org.allbinary.game
+// jclass GameStrings extends Object
+// jfield GameStrings PROCESS_TICK ON_GAME_INITIALIZED UPDATESURFACE ON_SET_DISPLAYABLE UNPAUSE TOGGLE_MENU SET_GAME_OVER GAME_STATE SET_GAME_STATE STOP_GAME_CANVAS_RUNNABLE_INTERFACE
+long GameStrings__sinit = 0;
+long GameStrings__sv_instance = 0;
+fn long GameStrings__sget_instance() {
+	GameStrings__clinit();
+	return GameStrings__sv_instance;
+}
+fn long GameStrings__sset_instance(long v) {
+	GameStrings__clinit();
+	GameStrings__sv_instance = v;
+	return v;
+}
+fn long GameStrings__clinit() {
+	if ((GameStrings__sinit != 0)) {
+		return 0;
+	}
+	GameStrings__sinit = 1;
+	Object__clinit();
+	GameStrings__sv_instance = GameStrings__new_0();
+	return 0;
+}
+fn long GameStrings__initFields(long this) {
+	GameStrings__uset_PROCESS_TICK(this, jr_str("processTick"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GameStrings__uset_ON_GAME_INITIALIZED(this, jr_str("onGameInitialized"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GameStrings__uset_UPDATESURFACE(this, jr_str("updateSurface"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GameStrings__uset_ON_SET_DISPLAYABLE(this, jr_str("onSetDisplayable"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GameStrings__uset_UNPAUSE(this, jr_str("unPause"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GameStrings__uset_TOGGLE_MENU(this, jr_str("toggleMenu"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GameStrings__uset_SET_GAME_OVER(this, jr_str("setGameOver"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GameStrings__uset_GAME_STATE(this, jr_str("Game State: "));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GameStrings__uset_SET_GAME_STATE(this, jr_str("setGameState"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GameStrings__uset_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(this, jr_str("stopGameCanvasRunnableInterface"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long GameStrings__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return GameStrings__initFields(this);
+}
+fn long GameStrings__new_0() {
+	GameStrings__clinit();
+	long this = jnew(jcid_GameStrings, jsize_GameStrings);
+	GameStrings__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long GameStrings__s_getInstance_0() {
+	GameStrings__clinit();
+	return GameStrings__sget_instance();
+}
+

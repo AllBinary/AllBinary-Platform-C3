@@ -1,0 +1,64 @@
+// jpackage org.allbinary.game.combat.damage
+// jclass ExplosionResources extends Object
+// jfield ExplosionResources EXPLOSION_90_RESOURCE EXPLOSION_60_RESOURCE HALF_EXPLOSION_RESOURCE THIRD_EXPLOSION_RESOURCE
+long ExplosionResources__sinit = 0;
+long ExplosionResources__sv_instance = 0;
+fn long ExplosionResources__sget_instance() {
+	ExplosionResources__clinit();
+	return ExplosionResources__sv_instance;
+}
+fn long ExplosionResources__sset_instance(long v) {
+	ExplosionResources__clinit();
+	ExplosionResources__sv_instance = v;
+	return v;
+}
+fn long ExplosionResources__clinit() {
+	if ((ExplosionResources__sinit != 0)) {
+		return 0;
+	}
+	ExplosionResources__sinit = 1;
+	Object__clinit();
+	ExplosionResources__sv_instance = ExplosionResources__new_0();
+	return 0;
+}
+fn long ExplosionResources__initFields(long this) {
+	ExplosionResources__uset_EXPLOSION_90_RESOURCE(this, jr_str("/explosion_sprite_90_by_90.png"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	ExplosionResources__uset_EXPLOSION_60_RESOURCE(this, jr_str("/explosion_sprite_60_by_60.png"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	ExplosionResources__uset_HALF_EXPLOSION_RESOURCE(this, jr_str("/explosion_sprite_30_by_30.png"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	ExplosionResources__uset_THIRD_EXPLOSION_RESOURCE(this, jr_str("/explosion_sprite_15_by_15.png"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long ExplosionResources__s_getInstance_0() {
+	ExplosionResources__clinit();
+	return ExplosionResources__sget_instance();
+}
+fn long ExplosionResources__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	ExplosionResources__initFields(this);
+	return 0;
+}
+fn long ExplosionResources__new_0() {
+	ExplosionResources__clinit();
+	long this = jnew(jcid_ExplosionResources, jsize_ExplosionResources);
+	ExplosionResources__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+

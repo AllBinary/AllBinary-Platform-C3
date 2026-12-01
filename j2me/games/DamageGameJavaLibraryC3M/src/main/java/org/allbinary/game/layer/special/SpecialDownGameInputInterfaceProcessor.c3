@@ -1,0 +1,42 @@
+// jpackage org.allbinary.game.layer.special
+// jclass SpecialDownGameInputInterfaceProcessor extends SpecialGameInputInterfaceProcessor
+long SpecialDownGameInputInterfaceProcessor__sinit = 0;
+fn long SpecialDownGameInputInterfaceProcessor__clinit() {
+	if ((SpecialDownGameInputInterfaceProcessor__sinit != 0)) {
+		return 0;
+	}
+	SpecialDownGameInputInterfaceProcessor__sinit = 1;
+	SpecialGameInputInterfaceProcessor__clinit();
+	return 0;
+}
+fn long SpecialDownGameInputInterfaceProcessor__initFields(long this) {
+	return 0;
+}
+fn long SpecialDownGameInputInterfaceProcessor__init_1(long this, long p_collidableDestroyableDamageableLayer) {
+	long l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
+	SpecialGameInputInterfaceProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	SpecialDownGameInputInterfaceProcessor__initFields(this);
+	return 0;
+}
+fn long SpecialDownGameInputInterfaceProcessor__new_1(long p_collidableDestroyableDamageableLayer) {
+	SpecialDownGameInputInterfaceProcessor__clinit();
+	long this = jnew(jcid_SpecialDownGameInputInterfaceProcessor, jsize_SpecialDownGameInputInterfaceProcessor);
+	SpecialDownGameInputInterfaceProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long SpecialDownGameInputInterfaceProcessor__m_processEvent_2__pOO(long this, long p_allbinaryLayerManager, long p_gameKeyEvent) {
+	long l_allbinaryLayerManager = p_allbinaryLayerManager;
+	long l_gameKeyEvent = p_gameKeyEvent;
+	jm_down_0(SpecialDownGameInputInterfaceProcessor__uget_specialGameInputInterface(this));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

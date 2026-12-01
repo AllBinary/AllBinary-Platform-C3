@@ -1,0 +1,51 @@
+// jpackage org.allbinary.graphics.displayable.screen
+// jclass FullScreenPaintableFactory extends Object
+// jfield FullScreenPaintableFactory paintable
+long FullScreenPaintableFactory__sinit = 0;
+long FullScreenPaintableFactory__sv_instance = 0;
+fn long FullScreenPaintableFactory__sget_instance() {
+	FullScreenPaintableFactory__clinit();
+	return FullScreenPaintableFactory__sv_instance;
+}
+fn long FullScreenPaintableFactory__sset_instance(long v) {
+	FullScreenPaintableFactory__clinit();
+	FullScreenPaintableFactory__sv_instance = v;
+	return v;
+}
+fn long FullScreenPaintableFactory__clinit() {
+	if ((FullScreenPaintableFactory__sinit != 0)) {
+		return 0;
+	}
+	FullScreenPaintableFactory__sinit = 1;
+	Object__clinit();
+	FullScreenPaintableFactory__sv_instance = FullScreenPaintableFactory__new_0();
+	return 0;
+}
+fn long FullScreenPaintableFactory__initFields(long this) {
+	FullScreenPaintableFactory__uset_paintable(this, FullScreenPaintable__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long FullScreenPaintableFactory__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return FullScreenPaintableFactory__initFields(this);
+}
+fn long FullScreenPaintableFactory__new_0() {
+	FullScreenPaintableFactory__clinit();
+	long this = jnew(jcid_FullScreenPaintableFactory, jsize_FullScreenPaintableFactory);
+	FullScreenPaintableFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long FullScreenPaintableFactory__s_getInstance_0() {
+	FullScreenPaintableFactory__clinit();
+	return FullScreenPaintableFactory__sget_instance();
+}
+

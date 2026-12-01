@@ -1,0 +1,60 @@
+// jpackage org.allbinary
+// jclass DisposalUtil extends Object
+long DisposalUtil__sinit = 0;
+long DisposalUtil__sv_instance = 0;
+fn long DisposalUtil__sget_instance() {
+	DisposalUtil__clinit();
+	return DisposalUtil__sv_instance;
+}
+fn long DisposalUtil__sset_instance(long v) {
+	DisposalUtil__clinit();
+	DisposalUtil__sv_instance = v;
+	return v;
+}
+fn long DisposalUtil__clinit() {
+	if ((DisposalUtil__sinit != 0)) {
+		return 0;
+	}
+	DisposalUtil__sinit = 1;
+	Object__clinit();
+	DisposalUtil__sv_instance = DisposalUtil__new_0();
+	return 0;
+}
+fn long DisposalUtil__initFields(long this) {
+	return 0;
+}
+fn long DisposalUtil__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return DisposalUtil__initFields(this);
+}
+fn long DisposalUtil__new_0() {
+	DisposalUtil__clinit();
+	long this = jnew(jcid_DisposalUtil, jsize_DisposalUtil);
+	DisposalUtil__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long DisposalUtil__s_getInstance_0() {
+	DisposalUtil__clinit();
+	return DisposalUtil__sget_instance();
+}
+fn long DisposalUtil__m_disposeImage_1__pO(long this, long p_image) {
+	long l_image = p_image;
+	return 0;
+}
+fn long DisposalUtil__m_disposeResource_1__pO(long this, long p_resource) {
+	long l_resource = p_resource;
+	if (jt(jnot(jm_isDisposed_0(l_resource)))) {
+		jm_dispose_0(l_resource);
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	return 0;
+}
+

@@ -1,0 +1,71 @@
+// jpackage org.allbinary.game.ag.layer.pickup.health
+// jclass HealPickedUpLayerInterfaceFactory extends PickedUpLayerInterfaceFactory implements PickupProcessorInterface
+// jfield HealPickedUpLayerInterfaceFactory pool
+long HealPickedUpLayerInterfaceFactory__sinit = 0;
+long HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = 0;
+fn long HealPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface() {
+	HealPickedUpLayerInterfaceFactory__clinit();
+	return HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface;
+}
+fn long HealPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(long v) {
+	HealPickedUpLayerInterfaceFactory__clinit();
+	HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = v;
+	return v;
+}
+fn long HealPickedUpLayerInterfaceFactory__clinit() {
+	if ((HealPickedUpLayerInterfaceFactory__sinit != 0)) {
+		return 0;
+	}
+	HealPickedUpLayerInterfaceFactory__sinit = 1;
+	PickedUpLayerInterfaceFactory__clinit();
+	HealPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY();
+	return 0;
+}
+fn long HealPickedUpLayerInterfaceFactory__initFields(long this) {
+	HealPickedUpLayerInterfaceFactory__uset_pool(this, HealLayerCircularStaticPool__new_2(HealLayerFactory__new_0(), 1));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long HealPickedUpLayerInterfaceFactory__s_init_0() {
+	HealPickedUpLayerInterfaceFactory__clinit();
+	HealPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(HealPickedUpLayerInterfaceFactory__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long HealPickedUpLayerInterfaceFactory__init_0(long this) {
+	PickedUpLayerInterfaceFactory__init_3(this, jgetf_HEAL(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(HealthResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(HealthResources__s_getInstance_0())), 0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	HealPickedUpLayerInterfaceFactory__initFields(this);
+	return 0;
+}
+fn long HealPickedUpLayerInterfaceFactory__new_0() {
+	HealPickedUpLayerInterfaceFactory__clinit();
+	long this = jnew(jcid_HealPickedUpLayerInterfaceFactory, jsize_HealPickedUpLayerInterfaceFactory);
+	HealPickedUpLayerInterfaceFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long HealPickedUpLayerInterfaceFactory__m_getTotal_0(long this) {
+	return 1;
+}
+fn long HealPickedUpLayerInterfaceFactory__s_getInstance_0() {
+	HealPickedUpLayerInterfaceFactory__clinit();
+	return HealPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface();
+}
+fn long HealPickedUpLayerInterfaceFactory__m_process_1__pO(long this, long p_sourceLayerInterface) {
+	long l_sourceLayerInterface = p_sourceLayerInterface;
+	jm_visit_1__hO(HealPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

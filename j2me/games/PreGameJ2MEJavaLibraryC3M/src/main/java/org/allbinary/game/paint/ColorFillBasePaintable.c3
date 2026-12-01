@@ -1,0 +1,66 @@
+// jpackage org.allbinary.game.paint
+// jclass ColorFillBasePaintable extends Paintable implements ColorCompositeInterface
+// jfield ColorFillBasePaintable basicColor colorP
+long ColorFillBasePaintable__sinit = 0;
+fn long ColorFillBasePaintable__clinit() {
+	if ((ColorFillBasePaintable__sinit != 0)) {
+		return 0;
+	}
+	ColorFillBasePaintable__sinit = 1;
+	Paintable__clinit();
+	return 0;
+}
+fn long ColorFillBasePaintable__initFields(long this) {
+	ColorFillBasePaintable__uset_basicColor(this, jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long ColorFillBasePaintable__init_1(long this, long p_basicColor) {
+	long l_basicColor = p_basicColor;
+	Paintable__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	ColorFillBasePaintable__initFields(this);
+	jm_setBasicColorP_1__hO(this, l_basicColor);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long ColorFillBasePaintable__new_1(long p_basicColor) {
+	ColorFillBasePaintable__clinit();
+	long this = jnew(jcid_ColorFillBasePaintable, jsize_ColorFillBasePaintable);
+	ColorFillBasePaintable__init_1(this, p_basicColor);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long ColorFillBasePaintable__m_setBasicColorP_1__pO(long this, long p_basicColor) {
+	long l_basicColor = p_basicColor;
+	ColorFillBasePaintable__uset_basicColor(this, l_basicColor);
+	jm_setColor_1__hI(this, jm_intValue_0(jm_getBasicColorP_0(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long ColorFillBasePaintable__m_getBasicColorP_0(long this) {
+	return ColorFillBasePaintable__uget_basicColor(this);
+}
+fn long ColorFillBasePaintable__m_getColor_0(long this) {
+	return ColorFillBasePaintable__uget_colorP(this);
+}
+fn long ColorFillBasePaintable__m_setColor_1__pI(long this, long p_color) {
+	long l_color = p_color;
+	ColorFillBasePaintable__uset_colorP(this, l_color);
+	return 0;
+}
+fn long ColorFillBasePaintable__m_paint_1__pO(long this, long p_graphics) {
+	long l_graphics = p_graphics;
+	return 0;
+}
+

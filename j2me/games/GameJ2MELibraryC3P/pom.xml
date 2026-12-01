@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMC3</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMC3</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryC3M</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryC3M</module>
+        <!--
+        <module>../../../../working_thirdpartyc3/security/BouncyCastleDESJavaLibraryC3M</module>
+        <module>../../../../working_thirdpartyc3/communication/XmlRpc/XmlRpcJavaLibraryC3M</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryC3M</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryC3M</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryC3M</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryC3M</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryC3M</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryC3M</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryC3M</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryC3M</module>
+
+        <module>../../DebugJavaLibraryC3M</module>             
+        <module>../../ResourceLibraryC3M</module>
+        <module>../../ResourceJ2MEJavaLibraryC3M</module>
+        <!--<module>../../AndroidResourceLibraryC3M</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryC3M</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryC3M</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryC3M</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryC3M</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryC3M</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryC3M</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryC3M</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryC3M</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryC3M</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryC3M</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryC3M</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryC3M</module>
+
+        <module>../../games/GameInputLibraryC3M</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryC3M</module>
+        <module>../../games/GameScoresBaseJ2MELibraryC3M</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryC3M</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryC3M</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryC3M</module>   
+        <module>../../games/GameConfigurationJavaLibraryC3M</module>
+
+        <module>../../games/GameIntermissionLibraryC3M</module>
+
+        <module>../../GroupLibraryC3M</module>
+
+        <module>../../input/NoSensorJavaLibraryC3M</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryC3M</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryC3M</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryC3M</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryC3M</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryC3M</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryC3M</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryC3M</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryC3M</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryC3M</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryC3M</module>
+        <module>../../input/MotionGestureJavaLibraryC3M</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryC3M</module>
+
+        <module>../../games/GameInputPersistanceLibraryC3M</module>
+        <module>../../games/GameInputNoPersistanceLibraryC3M</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryC3M</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryC3M</module>
+        <module>../../input/NoGyroSensorJavaLibraryC3M</module>
+        <module>../../input/JSEGyroSensorJavaLibraryC3M</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryC3M</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryC3M</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryC3M</module>
+        <module>../../media/sound/NoPlayerJavaLibraryC3M</module>
+        <module>../../media/sound/SoundJ2MELibraryC3M</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryC3M</module>
+        <module>../../media/motion/NoVibrateJavaLibraryC3M</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryC3M</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryC3M</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryC3M</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryC3M</module>
+        
+        <module>../../media/graphics/FormJavaLibraryC3M</module>
+        <module>../../media/graphics/FormBaseJavaLibraryC3M</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryC3M</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryC3M</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryC3M</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryC3M</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryC3M</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryC3M</module>
+        <module>../../games/GameResourceJavaLibraryC3M</module>
+        <module>../../games/GameSoundsJavaLibraryC3M</module>
+
+        <module>../../input/TouchInputLibraryC3P</module>
+
+        <module>../../media/MediaDataC3M</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryC3M</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryC3M</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryC3M</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryC3M</module>
+
+        <module>../../FullScreenNoneJavaLibraryC3M</module>
+        <!--
+        <module>../../FullScreenJavaLibraryC3M</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryC3M</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryC3M</module>
+
+        <module>../../lib/TrigJ2MELibraryC3M</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryC3M</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryC3M</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryC3M</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryC3M</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryC3M</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryC3M</module>
+
+        <module>../GameNotificationJavaLibraryC3M</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryC3M</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryC3M</module>
+        <module>../SWTJavaLibraryC3M</module>
+        <module>../GameJ2MELibraryC3M</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOC3M</module>
+        -->
+    
+    </modules>
+
+</project>
+

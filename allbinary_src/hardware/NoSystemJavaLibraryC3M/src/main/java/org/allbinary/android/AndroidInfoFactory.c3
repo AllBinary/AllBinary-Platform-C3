@@ -1,0 +1,54 @@
+// jpackage org.allbinary.android
+// jclass AndroidInfoFactory extends Object
+// jfield AndroidInfoFactory version
+long AndroidInfoFactory__sinit = 0;
+long AndroidInfoFactory__sv_instance = 0;
+fn long AndroidInfoFactory__sget_instance() {
+	AndroidInfoFactory__clinit();
+	return AndroidInfoFactory__sv_instance;
+}
+fn long AndroidInfoFactory__sset_instance(long v) {
+	AndroidInfoFactory__clinit();
+	AndroidInfoFactory__sv_instance = v;
+	return v;
+}
+fn long AndroidInfoFactory__clinit() {
+	if ((AndroidInfoFactory__sinit != 0)) {
+		return 0;
+	}
+	AndroidInfoFactory__sinit = 1;
+	Object__clinit();
+	AndroidInfoFactory__sv_instance = AndroidInfoFactory__new_0();
+	return 0;
+}
+fn long AndroidInfoFactory__initFields(long this) {
+	AndroidInfoFactory__uset_version(this, 8);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long AndroidInfoFactory__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return AndroidInfoFactory__initFields(this);
+}
+fn long AndroidInfoFactory__new_0() {
+	AndroidInfoFactory__clinit();
+	long this = jnew(jcid_AndroidInfoFactory, jsize_AndroidInfoFactory);
+	AndroidInfoFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long AndroidInfoFactory__s_getInstance_0() {
+	AndroidInfoFactory__clinit();
+	return AndroidInfoFactory__sget_instance();
+}
+fn long AndroidInfoFactory__m_getVersion_0(long this) {
+	return AndroidInfoFactory__uget_version(this);
+}
+

@@ -1,0 +1,39 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass PreGameLockableFormPaintableFactory extends ItemPaintableFactory
+// jfield PreGameLockableFormPaintableFactory lockedIndex
+long PreGameLockableFormPaintableFactory__sinit = 0;
+fn long PreGameLockableFormPaintableFactory__clinit() {
+	if ((PreGameLockableFormPaintableFactory__sinit != 0)) {
+		return 0;
+	}
+	PreGameLockableFormPaintableFactory__sinit = 1;
+	ItemPaintableFactory__clinit();
+	return 0;
+}
+fn long PreGameLockableFormPaintableFactory__initFields(long this) {
+	return 0;
+}
+fn long PreGameLockableFormPaintableFactory__init_1(long this, long p_lockedIndex) {
+	long l_lockedIndex = p_lockedIndex;
+	ItemPaintableFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	PreGameLockableFormPaintableFactory__initFields(this);
+	PreGameLockableFormPaintableFactory__uset_lockedIndex(this, l_lockedIndex);
+	return 0;
+}
+fn long PreGameLockableFormPaintableFactory__new_1(long p_lockedIndex) {
+	PreGameLockableFormPaintableFactory__clinit();
+	long this = jnew(jcid_PreGameLockableFormPaintableFactory, jsize_PreGameLockableFormPaintableFactory);
+	PreGameLockableFormPaintableFactory__init_1(this, p_lockedIndex);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(long this, long p_paintableForm) {
+	long l_paintableForm = p_paintableForm;
+	return PreGameLockablePaintable__new_2(l_paintableForm, PreGameLockableFormPaintableFactory__uget_lockedIndex(this));
+}
+

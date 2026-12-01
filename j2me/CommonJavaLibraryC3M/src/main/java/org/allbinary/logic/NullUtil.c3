@@ -1,0 +1,87 @@
+// jpackage org.allbinary.logic
+// jclass NullUtil extends Object
+// jfield NullUtil NULL_OBJECT NULL_CLASS NULL_OBJECT_ARRAY NULL_CHAR_ARRAY NULL_BYTE_ARRAY NULL_SHORT_ARRAY_ARRAY NULL_INT_ARRAY NULL_INT_ARRAY_ARRAY NULL_INT_ARRAY_ARRAY_ARRAY NULL_FLOAT_ARRAY
+long NullUtil__sinit = 0;
+long NullUtil__sv_instance = 0;
+fn long NullUtil__sget_instance() {
+	NullUtil__clinit();
+	return NullUtil__sv_instance;
+}
+fn long NullUtil__sset_instance(long v) {
+	NullUtil__clinit();
+	NullUtil__sv_instance = v;
+	return v;
+}
+fn long NullUtil__clinit() {
+	if ((NullUtil__sinit != 0)) {
+		return 0;
+	}
+	NullUtil__sinit = 1;
+	Object__clinit();
+	NullUtil__sv_instance = NullUtil__new_0();
+	return 0;
+}
+fn long NullUtil__initFields(long this) {
+	NullUtil__uset_NULL_OBJECT(this, Object__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	NullUtil__uset_NULL_CLASS(this, jr_classNameOf(NullUtil__uget_NULL_OBJECT(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	NullUtil__uset_NULL_OBJECT_ARRAY(this, jr_newArray(0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	NullUtil__uset_NULL_CHAR_ARRAY(this, jr_newArray(0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	NullUtil__uset_NULL_BYTE_ARRAY(this, jr_newArray(0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	NullUtil__uset_NULL_SHORT_ARRAY_ARRAY(this, jr_newArray2(0, 0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	NullUtil__uset_NULL_INT_ARRAY(this, jr_newArray(0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	NullUtil__uset_NULL_INT_ARRAY_ARRAY(this, jr_newArray2(0, 0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	NullUtil__uset_NULL_INT_ARRAY_ARRAY_ARRAY(this, jr_newArray3(0, 0, 0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	NullUtil__uset_NULL_FLOAT_ARRAY(this, jr_newArray(0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long NullUtil__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return NullUtil__initFields(this);
+}
+fn long NullUtil__new_0() {
+	NullUtil__clinit();
+	long this = jnew(jcid_NullUtil, jsize_NullUtil);
+	NullUtil__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long NullUtil__s_getInstance_0() {
+	NullUtil__clinit();
+	return NullUtil__sget_instance();
+}
+

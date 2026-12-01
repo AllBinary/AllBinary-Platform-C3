@@ -1,0 +1,166 @@
+// jpackage org.allbinary.vector
+// jclass PointsUtil extends Object
+long PointsUtil__sinit = 0;
+long PointsUtil__sv_instance = 0;
+fn long PointsUtil__sget_instance() {
+	PointsUtil__clinit();
+	return PointsUtil__sv_instance;
+}
+fn long PointsUtil__sset_instance(long v) {
+	PointsUtil__clinit();
+	PointsUtil__sv_instance = v;
+	return v;
+}
+fn long PointsUtil__clinit() {
+	if ((PointsUtil__sinit != 0)) {
+		return 0;
+	}
+	PointsUtil__sinit = 1;
+	Object__clinit();
+	PointsUtil__sv_instance = PointsUtil__new_0();
+	return 0;
+}
+fn long PointsUtil__initFields(long this) {
+	return 0;
+}
+fn long PointsUtil__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return PointsUtil__initFields(this);
+}
+fn long PointsUtil__new_0() {
+	PointsUtil__clinit();
+	long this = jnew(jcid_PointsUtil, jsize_PointsUtil);
+	PointsUtil__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long PointsUtil__s_getInstance_0() {
+	PointsUtil__clinit();
+	return PointsUtil__sget_instance();
+}
+fn long PointsUtil__m_adjustXY_3__pAII(long this, long p_points, long p_x, long p_y) {
+	long l_points = p_points;
+	long l_x = p_x;
+	long l_y = p_y;
+	long l_size = jr_alen(l_points);
+	long l_newPoints = jr_newArray3(l_size, 0, 0);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	{
+		long l_index = 0;
+		bool jfirst_N66026 = true;
+		while (true) {
+			if ((!jfirst_N66026)) {
+				l_index = ji((l_index + 1));
+			}
+			jfirst_N66026 = false;
+			if ((!jt(jb((l_index < l_size))))) {
+				break;
+			}
+			long l_size2 = jr_alen(jr_aget(l_points, l_index));
+			if ((jexc != 0)) {
+				break;
+			}
+			jr_aset(l_newPoints, l_index, jr_newArray2(l_size2, 2));
+			if ((jexc != 0)) {
+				break;
+			}
+			{
+				long l_index2 = 0;
+				bool jfirst_N66152 = true;
+				while (true) {
+					if ((!jfirst_N66152)) {
+						l_index2 = ji((l_index2 + 1));
+					}
+					jfirst_N66152 = false;
+					if ((!jt(jb((l_index2 < l_size2))))) {
+						break;
+					}
+					if (jt(jb((jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0) != 1000)))) {
+						jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 0, ji((jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0) + l_x)));
+						if ((jexc != 0)) {
+							break;
+						}
+						jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 1, ji((jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 1) + l_y)));
+						if ((jexc != 0)) {
+							break;
+						}
+					} else {
+						jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 0, 1000);
+						if ((jexc != 0)) {
+							break;
+						}
+						jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 1, 1000);
+						if ((jexc != 0)) {
+							break;
+						}
+					}
+				}
+			}
+			if ((jexc != 0)) {
+				break;
+			}
+		}
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return l_newPoints;
+}
+fn long PointsUtil__m_adjust_2__pAI(long this, long p_points, long p_both) {
+	long l_points = p_points;
+	long l_both = p_both;
+	return jm_adjust_3__hAII(this, l_points, l_both, l_both);
+}
+fn long PointsUtil__m_adjust_3__pAII(long this, long p_points, long p_x, long p_y) {
+	long l_points = p_points;
+	long l_x = p_x;
+	long l_y = p_y;
+	long l_newPoints = jr_newArray2(jr_alen(l_points), 2);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	{
+		long l_index2 = 0;
+		bool jfirst_N67001 = true;
+		while (true) {
+			if ((!jfirst_N67001)) {
+				l_index2 = ji((l_index2 + 1));
+			}
+			jfirst_N67001 = false;
+			if ((!jt(jb((l_index2 < jr_alen(l_points)))))) {
+				break;
+			}
+			if (jt(jb((jr_aget(jr_aget(l_points, l_index2), 0) != 1000)))) {
+				jr_aset(jr_aget(l_newPoints, l_index2), 0, ji((jr_aget(jr_aget(l_points, l_index2), 0) + l_x)));
+				if ((jexc != 0)) {
+					break;
+				}
+				jr_aset(jr_aget(l_newPoints, l_index2), 1, ji((jr_aget(jr_aget(l_points, l_index2), 1) + l_y)));
+				if ((jexc != 0)) {
+					break;
+				}
+			} else {
+				jr_aset(jr_aget(l_newPoints, l_index2), 0, 1000);
+				if ((jexc != 0)) {
+					break;
+				}
+				jr_aset(jr_aget(l_newPoints, l_index2), 1, 1000);
+				if ((jexc != 0)) {
+					break;
+				}
+			}
+		}
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return l_newPoints;
+}
+

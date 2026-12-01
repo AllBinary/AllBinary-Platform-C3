@@ -1,0 +1,89 @@
+// jpackage org.allbinary.game.input
+// jclass CompleteMotionGestureInputEvent extends AllBinaryEventObject implements CompleteMotionGestureInputInterface
+// jfield CompleteMotionGestureInputEvent logUtil name motionGestureInput
+long CompleteMotionGestureInputEvent__sinit = 0;
+fn long CompleteMotionGestureInputEvent__clinit() {
+	if ((CompleteMotionGestureInputEvent__sinit != 0)) {
+		return 0;
+	}
+	CompleteMotionGestureInputEvent__sinit = 1;
+	AllBinaryEventObject__clinit();
+	return 0;
+}
+fn long CompleteMotionGestureInputEvent__initFields(long this) {
+	CompleteMotionGestureInputEvent__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CompleteMotionGestureInputEvent__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CompleteMotionGestureInputEvent__uset_motionGestureInput(this, jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CompleteMotionGestureInputEvent__init_2(long this, long p_name, long p_motionGestureInput) {
+	long l_name = p_name;
+	long l_motionGestureInput = p_motionGestureInput;
+	AllBinaryEventObject__init_1(this, l_motionGestureInput);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CompleteMotionGestureInputEvent__initFields(this);
+	jm_setName_1__hS(this, l_name);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	while (true) {
+		jm_setMotionGestureInput_1__hO(this, l_motionGestureInput);
+		if ((jexc != 0)) {
+			break;
+		}
+		break;
+	}
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		long l_e = jexc;
+		jexc = 0;
+		long l_commonStrings = CommonStrings__s_getInstance_0();
+		if ((jexc != 0)) {
+			return 0;
+		}
+		jm_put_4__hSOSU(CompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str("InputToGameKeyEventAction"), l_e);
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CompleteMotionGestureInputEvent__new_2(long p_name, long p_motionGestureInput) {
+	CompleteMotionGestureInputEvent__clinit();
+	long this = jnew(jcid_CompleteMotionGestureInputEvent, jsize_CompleteMotionGestureInputEvent);
+	CompleteMotionGestureInputEvent__init_2(this, p_name, p_motionGestureInput);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long CompleteMotionGestureInputEvent__m_setName_1__pS(long this, long p_name) {
+	long l_name = p_name;
+	CompleteMotionGestureInputEvent__uset_name(this, l_name);
+	return 0;
+}
+fn long CompleteMotionGestureInputEvent__m_getName_0(long this) {
+	return CompleteMotionGestureInputEvent__uget_name(this);
+}
+fn long CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO(long this, long p_motionGestureInput) {
+	long l_motionGestureInput = p_motionGestureInput;
+	CompleteMotionGestureInputEvent__uset_motionGestureInput(this, l_motionGestureInput);
+	return 0;
+}
+fn long CompleteMotionGestureInputEvent__m_getMotionGestureInput_0(long this) {
+	return CompleteMotionGestureInputEvent__uget_motionGestureInput(this);
+}
+

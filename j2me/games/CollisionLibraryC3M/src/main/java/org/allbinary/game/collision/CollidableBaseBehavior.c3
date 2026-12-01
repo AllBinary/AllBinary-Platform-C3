@@ -1,0 +1,103 @@
+// jpackage org.allbinary.game.collision
+// jclass CollidableBaseBehavior extends Object implements CollidableInterface
+// jfield CollidableBaseBehavior logUtil commonStrings layerCollisionUtil collidable
+long CollidableBaseBehavior__sinit = 0;
+fn long CollidableBaseBehavior__clinit() {
+	if ((CollidableBaseBehavior__sinit != 0)) {
+		return 0;
+	}
+	CollidableBaseBehavior__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long CollidableBaseBehavior__initFields(long this) {
+	CollidableBaseBehavior__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CollidableBaseBehavior__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CollidableBaseBehavior__uset_layerCollisionUtil(this, LayerCollisionUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CollidableBaseBehavior__uset_collidable(this, 1);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CollidableBaseBehavior__init_1(long this, long p_collidable) {
+	long l_collidable = p_collidable;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CollidableBaseBehavior__initFields(this);
+	CollidableBaseBehavior__uset_collidable(this, l_collidable);
+	return 0;
+}
+fn long CollidableBaseBehavior__new_1(long p_collidable) {
+	CollidableBaseBehavior__clinit();
+	long this = jnew(jcid_CollidableBaseBehavior, jsize_CollidableBaseBehavior);
+	CollidableBaseBehavior__init_1(this, p_collidable);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long CollidableBaseBehavior__m_update_0(long this) {
+	return 0;
+}
+fn long CollidableBaseBehavior__m_getName_0(long this) {
+	return jr_classNameOf(this);
+}
+fn long CollidableBaseBehavior__m_setCollidable_1__pZ(long this, long p_collidable) {
+	long l_collidable = p_collidable;
+	CollidableBaseBehavior__uset_collidable(this, l_collidable);
+	return 0;
+}
+fn long CollidableBaseBehavior__m_isCollidable_1__pO(long this, long p_ownerLayer) {
+	long l_ownerLayer = p_ownerLayer;
+	return CollidableBaseBehavior__uget_collidable(this);
+}
+fn long CollidableBaseBehavior__m_collide_2__pOO(long this, long p_ownerLayer, long p_allbinaryCollidableLayer) {
+	long l_ownerLayer = p_ownerLayer;
+	long l_allbinaryCollidableLayer = p_allbinaryCollidableLayer;
+	jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this)))));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CollidableBaseBehavior__m_isCollision_2__pOO(long this, long p_ownerLayer, long p_collisionLayer) {
+	long l_ownerLayer = p_ownerLayer;
+	long l_collisionLayer = p_collisionLayer;
+	return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
+}
+fn long CollidableBaseBehavior__m_isCollisionInterface_2__pOO(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
+	long l_ownerLayer = p_ownerLayer;
+	long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
+	return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
+}
+fn long CollidableBaseBehavior__m_collideInterface_2__pOO(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
+	long l_ownerLayer = p_ownerLayer;
+	long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
+	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CollidableBaseBehavior__m_paint_2__pOO(long this, long p_ownerLayer, long p_graphics) {
+	long l_ownerLayer = p_ownerLayer;
+	long l_graphics = p_graphics;
+	return 0;
+}
+fn long CollidableBaseBehavior__m_getCollisionTypeWith_1__pO(long this, long p_layerInterface) {
+	long l_layerInterface = p_layerInterface;
+	return jgetf_NONE(CollisionTypeFactory__s_getInstance_0());
+}
+

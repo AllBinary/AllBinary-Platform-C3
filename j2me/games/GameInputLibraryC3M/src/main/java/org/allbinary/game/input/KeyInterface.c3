@@ -1,0 +1,15 @@
+// jpackage org.allbinary.game.input
+// jinterface KeyInterface
+// jabstract KeyInterface keyPressed_1
+// jabstract KeyInterface keyReleased_1
+// jabstract KeyInterface keyPressedByDevice_2
+// jabstract KeyInterface keyReleasedByDevice_2
+long KeyInterface__sinit = 0;
+fn long KeyInterface__clinit() {
+	if ((KeyInterface__sinit != 0)) {
+		return 0;
+	}
+	KeyInterface__sinit = 1;
+	return 0;
+}
+

@@ -1,0 +1,32 @@
+// jpackage org.allbinary.ai
+// jclass OptimizedArtificialIntelligenceLayerManager extends LayerManager
+long OptimizedArtificialIntelligenceLayerManager__sinit = 0;
+fn long OptimizedArtificialIntelligenceLayerManager__clinit() {
+	if ((OptimizedArtificialIntelligenceLayerManager__sinit != 0)) {
+		return 0;
+	}
+	OptimizedArtificialIntelligenceLayerManager__sinit = 1;
+	LayerManager__clinit();
+	return 0;
+}
+fn long OptimizedArtificialIntelligenceLayerManager__initFields(long this) {
+	return 0;
+}
+fn long OptimizedArtificialIntelligenceLayerManager__init_0(long this) {
+	LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	OptimizedArtificialIntelligenceLayerManager__initFields(this);
+	return 0;
+}
+fn long OptimizedArtificialIntelligenceLayerManager__new_0() {
+	OptimizedArtificialIntelligenceLayerManager__clinit();
+	long this = jnew(jcid_OptimizedArtificialIntelligenceLayerManager, jsize_OptimizedArtificialIntelligenceLayerManager);
+	OptimizedArtificialIntelligenceLayerManager__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+

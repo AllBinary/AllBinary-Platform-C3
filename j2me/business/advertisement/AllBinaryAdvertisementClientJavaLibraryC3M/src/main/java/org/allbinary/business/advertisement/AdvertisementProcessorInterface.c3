@@ -1,0 +1,40 @@
+// jpackage org.allbinary.business.advertisement
+// jclass AdvertisementProcessorInterface extends Object
+long AdvertisementProcessorInterface__sinit = 0;
+fn long AdvertisementProcessorInterface__clinit() {
+	if ((AdvertisementProcessorInterface__sinit != 0)) {
+		return 0;
+	}
+	AdvertisementProcessorInterface__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long AdvertisementProcessorInterface__initFields(long this) {
+	return 0;
+}
+fn long AdvertisementProcessorInterface__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return AdvertisementProcessorInterface__initFields(this);
+}
+fn long AdvertisementProcessorInterface__new_0() {
+	AdvertisementProcessorInterface__clinit();
+	long this = jnew(jcid_AdvertisementProcessorInterface, jsize_AdvertisementProcessorInterface);
+	AdvertisementProcessorInterface__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long AdvertisementProcessorInterface__m_process_0(long this) {
+	return 0;
+}
+fn long AdvertisementProcessorInterface__m_start_0(long this) {
+	return 0;
+}
+fn long AdvertisementProcessorInterface__m_stop_0(long this) {
+	return 0;
+}
+

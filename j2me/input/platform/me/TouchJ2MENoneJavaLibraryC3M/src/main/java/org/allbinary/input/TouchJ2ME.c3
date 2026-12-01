@@ -1,0 +1,47 @@
+// jpackage org.allbinary.input
+// jclass TouchJ2ME extends Object
+long TouchJ2ME__sinit = 0;
+fn long TouchJ2ME__clinit() {
+	if ((TouchJ2ME__sinit != 0)) {
+		return 0;
+	}
+	TouchJ2ME__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long TouchJ2ME__initFields(long this) {
+	return 0;
+}
+fn long TouchJ2ME__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	TouchJ2ME__initFields(this);
+	return 0;
+}
+fn long TouchJ2ME__new_0() {
+	TouchJ2ME__clinit();
+	long this = jnew(jcid_TouchJ2ME, jsize_TouchJ2ME);
+	TouchJ2ME__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long TouchJ2ME__m_pointerDragged_2__pII(long this, long p_x, long p_y) {
+	long l_x = p_x;
+	long l_y = p_y;
+	return 0;
+}
+fn long TouchJ2ME__m_pointerPressed_2__pII(long this, long p_x, long p_y) {
+	long l_x = p_x;
+	long l_y = p_y;
+	return 0;
+}
+fn long TouchJ2ME__m_pointerReleased_2__pII(long this, long p_x, long p_y) {
+	long l_x = p_x;
+	long l_y = p_y;
+	return 0;
+}
+

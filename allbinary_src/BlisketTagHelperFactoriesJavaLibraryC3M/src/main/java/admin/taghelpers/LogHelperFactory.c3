@@ -1,0 +1,59 @@
+// jpackage admin.taghelpers
+// jclass LogHelperFactory extends TagHelperFactory
+// jfield LogHelperFactory logUtil
+long LogHelperFactory__sinit = 0;
+fn long LogHelperFactory__clinit() {
+	if ((LogHelperFactory__sinit != 0)) {
+		return 0;
+	}
+	LogHelperFactory__sinit = 1;
+	TagHelperFactory__clinit();
+	return 0;
+}
+fn long LogHelperFactory__initFields(long this) {
+	LogHelperFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long LogHelperFactory__init_0(long this) {
+	TagHelperFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	LogHelperFactory__initFields(this);
+	return 0;
+}
+fn long LogHelperFactory__new_0() {
+	LogHelperFactory__clinit();
+	long this = jnew(jcid_LogHelperFactory, jsize_LogHelperFactory);
+	LogHelperFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long LogHelperFactory__m_getInstance_2__pOO(long this, long p_hashMap, long p_pageContext) {
+	long l_hashMap = p_hashMap;
+	long l_pageContext = p_pageContext;
+	while (true) {
+		return LogHelper__new_2(l_hashMap, l_pageContext);
+	}
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		long l_e = jexc;
+		jexc = 0;
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_put_4__hSOSU(LogHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(LogHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(LogHelperFactory__uget_commonStrings(this)), l_e);
+			if ((jexc != 0)) {
+				return 0;
+			}
+		}
+		return 0;
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

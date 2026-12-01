@@ -1,0 +1,42 @@
+// jpackage org.allbinary.game.configuration.event
+// jclass GameFeatureEvent extends AllBinaryEventObject
+// jfield GameFeatureEvent whatChanged
+long GameFeatureEvent__sinit = 0;
+fn long GameFeatureEvent__clinit() {
+	if ((GameFeatureEvent__sinit != 0)) {
+		return 0;
+	}
+	GameFeatureEvent__sinit = 1;
+	AllBinaryEventObject__clinit();
+	return 0;
+}
+fn long GameFeatureEvent__initFields(long this) {
+	return 0;
+}
+fn long GameFeatureEvent__init_2(long this, long p_anyType, long p_whatChanged) {
+	long l_anyType = p_anyType;
+	long l_whatChanged = p_whatChanged;
+	AllBinaryEventObject__init_1(this, l_anyType);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GameFeatureEvent__initFields(this);
+	GameFeatureEvent__uset_whatChanged(this, l_whatChanged);
+	return 0;
+}
+fn long GameFeatureEvent__new_2(long p_anyType, long p_whatChanged) {
+	GameFeatureEvent__clinit();
+	long this = jnew(jcid_GameFeatureEvent, jsize_GameFeatureEvent);
+	GameFeatureEvent__init_2(this, p_anyType, p_whatChanged);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long GameFeatureEvent__m_getWhatChanged_0(long this) {
+	return GameFeatureEvent__uget_whatChanged(this);
+}
+fn long GameFeatureEvent__m_getGameOption_0(long this) {
+	return jm_getSource_0(this);
+}
+

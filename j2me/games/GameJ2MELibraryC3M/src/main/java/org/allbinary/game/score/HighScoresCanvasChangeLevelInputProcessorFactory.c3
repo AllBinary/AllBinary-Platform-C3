@@ -1,0 +1,35 @@
+// jpackage org.allbinary.game.score
+// jclass HighScoresCanvasChangeLevelInputProcessorFactory extends Object implements HighScoresCanvasInputProcessorFactoryInterface
+long HighScoresCanvasChangeLevelInputProcessorFactory__sinit = 0;
+fn long HighScoresCanvasChangeLevelInputProcessorFactory__clinit() {
+	if ((HighScoresCanvasChangeLevelInputProcessorFactory__sinit != 0)) {
+		return 0;
+	}
+	HighScoresCanvasChangeLevelInputProcessorFactory__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long HighScoresCanvasChangeLevelInputProcessorFactory__initFields(long this) {
+	return 0;
+}
+fn long HighScoresCanvasChangeLevelInputProcessorFactory__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return HighScoresCanvasChangeLevelInputProcessorFactory__initFields(this);
+}
+fn long HighScoresCanvasChangeLevelInputProcessorFactory__new_0() {
+	HighScoresCanvasChangeLevelInputProcessorFactory__clinit();
+	long this = jnew(jcid_HighScoresCanvasChangeLevelInputProcessorFactory, jsize_HighScoresCanvasChangeLevelInputProcessorFactory);
+	HighScoresCanvasChangeLevelInputProcessorFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO(long this, long p_highScoresCanvas) {
+	long l_highScoresCanvas = p_highScoresCanvas;
+	return HighScoresCanvasLevelChangeInputProcessor__new_1(l_highScoresCanvas);
+}
+

@@ -1,0 +1,50 @@
+// jpackage org.allbinary.game
+// jclass PlayerType extends Object
+// jfield PlayerType id name
+long PlayerType__sinit = 0;
+fn long PlayerType__clinit() {
+	if ((PlayerType__sinit != 0)) {
+		return 0;
+	}
+	PlayerType__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long PlayerType__initFields(long this) {
+	PlayerType__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long PlayerType__init_2(long this, long p_name, long p_value) {
+	long l_name = p_name;
+	long l_value = p_value;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	PlayerType__initFields(this);
+	PlayerType__uset_name(this, l_name);
+	PlayerType__uset_id(this, l_value);
+	return 0;
+}
+fn long PlayerType__new_2(long p_name, long p_value) {
+	PlayerType__clinit();
+	long this = jnew(jcid_PlayerType, jsize_PlayerType);
+	PlayerType__init_2(this, p_name, p_value);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long PlayerType__m_getId_0(long this) {
+	return PlayerType__uget_id(this);
+}
+fn long PlayerType__m_getName_0(long this) {
+	return PlayerType__uget_name(this);
+}
+fn long PlayerType__m_toString_0(long this) {
+	return jm_getName_0(this);
+}
+

@@ -1,0 +1,13 @@
+// jpackage org.allbinary.media.graphics.geography.map.racetrack
+// jinterface AllBinaryTiledLayerFactoryInterface
+// jabstract AllBinaryTiledLayerFactoryInterface getInstance_2
+// jabstract AllBinaryTiledLayerFactoryInterface getMiniInstance_1
+long AllBinaryTiledLayerFactoryInterface__sinit = 0;
+fn long AllBinaryTiledLayerFactoryInterface__clinit() {
+	if ((AllBinaryTiledLayerFactoryInterface__sinit != 0)) {
+		return 0;
+	}
+	AllBinaryTiledLayerFactoryInterface__sinit = 1;
+	return 0;
+}
+

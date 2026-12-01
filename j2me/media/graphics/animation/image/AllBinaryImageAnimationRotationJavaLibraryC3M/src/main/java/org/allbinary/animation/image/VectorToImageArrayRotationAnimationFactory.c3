@@ -1,0 +1,75 @@
+// jpackage org.allbinary.animation.image
+// jclass VectorToImageArrayRotationAnimationFactory extends BaseImageAnimationFactory
+// jfield VectorToImageArrayRotationAnimationFactory imageArray angleIncrement
+long VectorToImageArrayRotationAnimationFactory__sinit = 0;
+fn long VectorToImageArrayRotationAnimationFactory__clinit() {
+	if ((VectorToImageArrayRotationAnimationFactory__sinit != 0)) {
+		return 0;
+	}
+	VectorToImageArrayRotationAnimationFactory__sinit = 1;
+	BaseImageAnimationFactory__clinit();
+	return 0;
+}
+fn long VectorToImageArrayRotationAnimationFactory__initFields(long this) {
+	VectorToImageArrayRotationAnimationFactory__uset_imageArray(this, NullImage__sget_NULL_IMAGE_ARRAY());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long VectorToImageArrayRotationAnimationFactory__init_3(long this, long p_vectorInfo, long p_basicColor, long p_animationBehaviorFactory) {
+	long l_vectorInfo = p_vectorInfo;
+	long l_basicColor = p_basicColor;
+	long l_animationBehaviorFactory = p_animationBehaviorFactory;
+	BaseImageAnimationFactory__init_7(this, jm_getInstanceTranslate_3__hIIU(AnimationFrameToImageUtil__s_getInstance_0(), jm_getWidth_0(l_vectorInfo), jm_getHeight_0(l_vectorInfo), VectorAnimation__s_createVectorAnimation_3__hUOU(jm_getPoints_0(l_vectorInfo), l_basicColor, jm_getOrCreateInstance_0(l_animationBehaviorFactory))), PrimitiveIntUtil__s_getArrayInstance_0(), 0, 0, 0, 0, l_animationBehaviorFactory);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	VectorToImageArrayRotationAnimationFactory__initFields(this);
+	jm_init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long VectorToImageArrayRotationAnimationFactory__new_3(long p_vectorInfo, long p_basicColor, long p_animationBehaviorFactory) {
+	VectorToImageArrayRotationAnimationFactory__clinit();
+	long this = jnew(jcid_VectorToImageArrayRotationAnimationFactory, jsize_VectorToImageArrayRotationAnimationFactory);
+	VectorToImageArrayRotationAnimationFactory__init_3(this, p_vectorInfo, p_basicColor, p_animationBehaviorFactory);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long VectorToImageArrayRotationAnimationFactory__m_init_0(long this) {
+	long l_angleFactory = AngleFactory__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	VectorToImageArrayRotationAnimationFactory__uset_angleIncrement(this, jidiv(jgetf_TOTAL_ANGLE(l_angleFactory), jm_getGameControlFidelity_0(GameConfigurationCentral__s_getInstance_0())));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	VectorToImageArrayRotationAnimationFactory__uset_imageArray(this, jm_generate_3__hUII(ImageToRotationImageArrayUtil__s_getInstance_0(), jm_getImage_0(this), jm_getAngleIncrement_0(this), jgetf_TOTAL_ANGLE(l_angleFactory)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long VectorToImageArrayRotationAnimationFactory__m_getInstance_1__pI(long this, long p_instanceId) {
+	long l_instanceId = p_instanceId;
+	if (jt(jb((jt(jb((jgetf_dx(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0))) || jt(jb((jgetf_dy(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0))))))) {
+		return AdjustedImageArrayRotationAnimation__new_6(VectorToImageArrayRotationAnimationFactory__uget_imageArray(this), AngleInfo__s_getInstance_1__hI(jr_i16(jm_getAngleIncrement_0(this))), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(VectorToImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this)));
+	} else {
+		return AdjustedImageArrayRotationAnimation__s_createAnimation_4__hAUIU(VectorToImageArrayRotationAnimationFactory__uget_imageArray(this), AngleInfo__s_getInstance_1__hI(jr_i16(VectorToImageArrayRotationAnimationFactory__uget_angleIncrement(this))), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(VectorToImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this)));
+	}
+	return 0;
+}
+fn long VectorToImageArrayRotationAnimationFactory__m_getAngleIncrement_0(long this) {
+	return VectorToImageArrayRotationAnimationFactory__uget_angleIncrement(this);
+}
+fn long VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO(long this, long p_scaleProperties) {
+	long l_scaleProperties = p_scaleProperties;
+	return 0;
+}
+

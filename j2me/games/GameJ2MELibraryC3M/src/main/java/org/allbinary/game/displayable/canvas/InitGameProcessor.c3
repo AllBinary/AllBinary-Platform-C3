@@ -1,0 +1,44 @@
+// jpackage org.allbinary.game.displayable.canvas
+// jclass InitGameProcessor extends Processor
+// jfield InitGameProcessor gameCanvas
+long InitGameProcessor__sinit = 0;
+fn long InitGameProcessor__clinit() {
+	if ((InitGameProcessor__sinit != 0)) {
+		return 0;
+	}
+	InitGameProcessor__sinit = 1;
+	Processor__clinit();
+	return 0;
+}
+fn long InitGameProcessor__initFields(long this) {
+	return 0;
+}
+fn long InitGameProcessor__init_1(long this, long p_gameCanvas) {
+	long l_gameCanvas = p_gameCanvas;
+	Processor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	InitGameProcessor__initFields(this);
+	InitGameProcessor__uset_gameCanvas(this, l_gameCanvas);
+	return 0;
+}
+fn long InitGameProcessor__new_1(long p_gameCanvas) {
+	InitGameProcessor__clinit();
+	long this = jnew(jcid_InitGameProcessor, jsize_InitGameProcessor);
+	InitGameProcessor__init_1(this, p_gameCanvas);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long InitGameProcessor__m_process_0(long this) {
+	if (jt(jm_isInGame_0(ProgressCanvasFactory__s_getInstance_0()))) {
+		jm_setProcessGameProcessorInit_0(InitGameProcessor__uget_gameCanvas(this));
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	return 0;
+}
+

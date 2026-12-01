@@ -1,0 +1,58 @@
+// jpackage org.allbinary.graphics.form
+// jclass LockablePaintable extends ItemPaintable
+// jfield LockablePaintable animation lockedIndex
+long LockablePaintable__sinit = 0;
+fn long LockablePaintable__clinit() {
+	if ((LockablePaintable__sinit != 0)) {
+		return 0;
+	}
+	LockablePaintable__sinit = 1;
+	ItemPaintable__clinit();
+	return 0;
+}
+fn long LockablePaintable__initFields(long this) {
+	LockablePaintable__uset_animation(this, jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_LOCKED_DEMO_GAME_FEATURE_RESOURCE(LockedResources__s_getInstance_0())), 0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long LockablePaintable__init_1(long this, long p_lockedIndex) {
+	long l_lockedIndex = p_lockedIndex;
+	ItemPaintable__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	LockablePaintable__initFields(this);
+	LockablePaintable__uset_lockedIndex(this, l_lockedIndex);
+	return 0;
+}
+fn long LockablePaintable__new_1(long p_lockedIndex) {
+	LockablePaintable__clinit();
+	long this = jnew(jcid_LockablePaintable, jsize_LockablePaintable);
+	LockablePaintable__init_1(this, p_lockedIndex);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long LockablePaintable__m_paint_4__pOIII(long this, long p_graphics, long p_currentIndex, long p_x, long p_y) {
+	long l_graphics = p_graphics;
+	long l_currentIndex = p_currentIndex;
+	long l_x = p_x;
+	long l_y = p_y;
+	if (jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(jb((l_currentIndex >= jm_getLockedIndex_0(this)))))))) {
+		jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y);
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	return 0;
+}
+fn long LockablePaintable__m_getLockedIndex_0(long this) {
+	return LockablePaintable__uget_lockedIndex(this);
+}
+fn long LockablePaintable__m_getAnimation_0(long this) {
+	return LockablePaintable__uget_animation(this);
+}
+

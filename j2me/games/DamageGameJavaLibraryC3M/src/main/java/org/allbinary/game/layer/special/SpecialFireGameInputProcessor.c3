@@ -1,0 +1,42 @@
+// jpackage org.allbinary.game.layer.special
+// jclass SpecialFireGameInputProcessor extends SpecialGameInputProcessor
+long SpecialFireGameInputProcessor__sinit = 0;
+fn long SpecialFireGameInputProcessor__clinit() {
+	if ((SpecialFireGameInputProcessor__sinit != 0)) {
+		return 0;
+	}
+	SpecialFireGameInputProcessor__sinit = 1;
+	SpecialGameInputProcessor__clinit();
+	return 0;
+}
+fn long SpecialFireGameInputProcessor__initFields(long this) {
+	return 0;
+}
+fn long SpecialFireGameInputProcessor__init_1(long this, long p_collidableDestroyableDamageableLayer) {
+	long l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
+	SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	SpecialFireGameInputProcessor__initFields(this);
+	return 0;
+}
+fn long SpecialFireGameInputProcessor__new_1(long p_collidableDestroyableDamageableLayer) {
+	SpecialFireGameInputProcessor__clinit();
+	long this = jnew(jcid_SpecialFireGameInputProcessor, jsize_SpecialFireGameInputProcessor);
+	SpecialFireGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long SpecialFireGameInputProcessor__m_processEvent_2__pOO(long this, long p_allbinaryLayerManager, long p_gameKeyEvent) {
+	long l_allbinaryLayerManager = p_allbinaryLayerManager;
+	long l_gameKeyEvent = p_gameKeyEvent;
+	jm_fire_2__hOO(SpecialFireGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

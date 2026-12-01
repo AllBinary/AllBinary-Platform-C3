@@ -1,0 +1,55 @@
+// jpackage org.allbinary.input.motion.gesture.observer
+// jclass MotionEventCircularPool extends Object
+// jfield MotionEventCircularPool MIN eventPool
+long MotionEventCircularPool__sinit = 0;
+fn long MotionEventCircularPool__clinit() {
+	if ((MotionEventCircularPool__sinit != 0)) {
+		return 0;
+	}
+	MotionEventCircularPool__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long MotionEventCircularPool__initFields(long this) {
+	MotionEventCircularPool__uset_MIN(this, jm_getId_0(jgetf_LAST_MOTION(TouchMotionGestureFactory__s_getInstance_0())));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	MotionEventCircularPool__uset_eventPool(this, AllBinaryEventCircularPool__new_1(ji(((ji((jgetf_MAX(InputFactory__s_getInstance_0()) - 1))) - MotionEventCircularPool__uget_MIN(this)))));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long MotionEventCircularPool__s_createPool_1__pI(long p_id) {
+	MotionEventCircularPool__clinit();
+	long l_id = p_id;
+	return MotionEventCircularPool__new_1(l_id);
+}
+fn long MotionEventCircularPool__init_1(long this, long p_id) {
+	long l_id = p_id;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	MotionEventCircularPool__initFields(this);
+	jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long MotionEventCircularPool__new_1(long p_id) {
+	MotionEventCircularPool__clinit();
+	long this = jnew(jcid_MotionEventCircularPool, jsize_MotionEventCircularPool);
+	MotionEventCircularPool__init_1(this, p_id);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long MotionEventCircularPool__m_getInstance_1__pO(long this, long p_motionGestureInput) {
+	long l_motionGestureInput = p_motionGestureInput;
+	return jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(this), ji((jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(this))));
+}
+

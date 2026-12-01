@@ -1,0 +1,36 @@
+// jpackage org.allbinary.input.motion.button
+// jclass TouchButtonsPaintableFactory extends Object
+long TouchButtonsPaintableFactory__sinit = 0;
+fn long TouchButtonsPaintableFactory__clinit() {
+	if ((TouchButtonsPaintableFactory__sinit != 0)) {
+		return 0;
+	}
+	TouchButtonsPaintableFactory__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long TouchButtonsPaintableFactory__initFields(long this) {
+	return 0;
+}
+fn long TouchButtonsPaintableFactory__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return TouchButtonsPaintableFactory__initFields(this);
+}
+fn long TouchButtonsPaintableFactory__new_0() {
+	TouchButtonsPaintableFactory__clinit();
+	long this = jnew(jcid_TouchButtonsPaintableFactory, jsize_TouchButtonsPaintableFactory);
+	TouchButtonsPaintableFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long TouchButtonsPaintableFactory__s_getInstance_1__pO(long p_basicColor) {
+	TouchButtonsPaintableFactory__clinit();
+	long l_basicColor = p_basicColor;
+	return Paintable__new_0();
+}
+

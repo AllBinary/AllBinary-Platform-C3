@@ -1,0 +1,42 @@
+// jpackage org.allbinary.animation.compound
+// jclass AutoCompoundRotationAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
+long AutoCompoundRotationAnimationInterfaceFactory__sinit = 0;
+fn long AutoCompoundRotationAnimationInterfaceFactory__clinit() {
+	if ((AutoCompoundRotationAnimationInterfaceFactory__sinit != 0)) {
+		return 0;
+	}
+	AutoCompoundRotationAnimationInterfaceFactory__sinit = 1;
+	CompoundAnimationInterfaceFactory__clinit();
+	return 0;
+}
+fn long AutoCompoundRotationAnimationInterfaceFactory__initFields(long this) {
+	return 0;
+}
+fn long AutoCompoundRotationAnimationInterfaceFactory__init_2(long this, long p_basicAnimationInterfaceFactoryInterfaceArray, long p_animationBehaviorFactory) {
+	long l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray;
+	long l_animationBehaviorFactory = p_animationBehaviorFactory;
+	CompoundAnimationInterfaceFactory__init_2(this, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	AutoCompoundRotationAnimationInterfaceFactory__initFields(this);
+	return 0;
+}
+fn long AutoCompoundRotationAnimationInterfaceFactory__new_2(long p_basicAnimationInterfaceFactoryInterfaceArray, long p_animationBehaviorFactory) {
+	AutoCompoundRotationAnimationInterfaceFactory__clinit();
+	long this = jnew(jcid_AutoCompoundRotationAnimationInterfaceFactory, jsize_AutoCompoundRotationAnimationInterfaceFactory);
+	AutoCompoundRotationAnimationInterfaceFactory__init_2(this, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long AutoCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI(long this, long p_size) {
+	long l_size = p_size;
+	return jr_newArray(l_size);
+}
+fn long AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(long this, long p_animationInterfaceArray) {
+	long l_animationInterfaceArray = p_animationInterfaceArray;
+	return AutoCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(AutoCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
+}
+

@@ -1,0 +1,132 @@
+// jpackage org.allbinary.graphics.form.item
+// jclass CommandTextItemArrayFactory extends Object
+// jfield CommandTextItemArrayFactory list visitorInterface
+long CommandTextItemArrayFactory__sinit = 0;
+fn long CommandTextItemArrayFactory__clinit() {
+	if ((CommandTextItemArrayFactory__sinit != 0)) {
+		return 0;
+	}
+	CommandTextItemArrayFactory__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long CommandTextItemArrayFactory__initFields(long this) {
+	CommandTextItemArrayFactory__uset_list(this, BasicArrayListD__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CommandTextItemArrayFactory__init_1(long this, long p_visitorInterface) {
+	long l_visitorInterface = p_visitorInterface;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CommandTextItemArrayFactory__initFields(this);
+	CommandTextItemArrayFactory__uset_visitorInterface(this, l_visitorInterface);
+	return 0;
+}
+fn long CommandTextItemArrayFactory__new_1(long p_visitorInterface) {
+	CommandTextItemArrayFactory__clinit();
+	long this = jnew(jcid_CommandTextItemArrayFactory, jsize_CommandTextItemArrayFactory);
+	CommandTextItemArrayFactory__init_1(this, p_visitorInterface);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long CommandTextItemArrayFactory__m_getInstance_3__pOOO(long this, long p_vector, long p_backgroundBasicColor, long p_foregroundBasicColor) {
+	long l_vector = p_vector;
+	long l_backgroundBasicColor = p_backgroundBasicColor;
+	long l_foregroundBasicColor = p_foregroundBasicColor;
+	long l_vectorUtil = VectorUtil__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_size = jm_getSize_1__hO(l_vectorUtil, l_vector);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_clear_0(CommandTextItemArrayFactory__uget_list(this));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_textItem = 0;
+	long l_priorityLimit = 7;
+	long l_displayInfo = DisplayInfoSingleton__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_isLargeEnoughDisplayForBigMenu = jb((jt((jb((jt(jm_isPortrait_0(l_displayInfo)) && jt(jb((jm_getLastHeight_0(l_displayInfo) >= jgetf_MEDIUM_WIDTH(ScreenInfo__s_getInstance_0())))))))) || jt((jb((jt(jnot(jm_isPortrait_0(l_displayInfo))) && jt(jb((jm_getLastWidth_0(l_displayInfo) >= jgetf_MEDIUM_WIDTH(ScreenInfo__s_getInstance_0()))))))))));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	if (jt(jb((jt(jnot(l_isLargeEnoughDisplayForBigMenu)) && jt(jb((l_size > 3))))))) {
+		l_priorityLimit = 3;
+	}
+	long l_command = 0;
+	{
+		long l_index = 0;
+		bool jfirst_N73682 = true;
+		while (true) {
+			if ((!jfirst_N73682)) {
+				l_index = ji((l_index + 1));
+			}
+			jfirst_N73682 = false;
+			if ((!jt(jb((l_index < l_size))))) {
+				break;
+			}
+			l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index);
+			if ((jexc != 0)) {
+				break;
+			}
+			if (jt(jb((jm_getPriority_0(l_command) < l_priorityLimit)))) {
+				long l_aBoolean = jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command);
+				if ((jexc != 0)) {
+					break;
+				}
+				if (jt(jm_booleanValue_0(l_aBoolean))) {
+					l_textItem = CommandTextItem__new_5(l_command, LcduiImageItem__sget_LAYOUT_DEFAULT(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_backgroundBasicColor, l_foregroundBasicColor);
+					if ((jexc != 0)) {
+						break;
+					}
+					jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem);
+					if ((jexc != 0)) {
+						break;
+					}
+				}
+			}
+		}
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_textItemArray = jr_newArray(jm_size_0(CommandTextItemArrayFactory__uget_list(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_size2 = jr_alen(l_textItemArray);
+	{
+		long l_index_d1 = 0;
+		bool jfirst_N74217 = true;
+		while (true) {
+			if ((!jfirst_N74217)) {
+				l_index_d1 = ji((l_index_d1 + 1));
+			}
+			jfirst_N74217 = false;
+			if ((!jt(jb((l_index_d1 < l_size2))))) {
+				break;
+			}
+			jr_aset(l_textItemArray, l_index_d1, jr_aget(jgetf_objectArray(CommandTextItemArrayFactory__uget_list(this)), l_index_d1));
+			if ((jexc != 0)) {
+				break;
+			}
+		}
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return l_textItemArray;
+}
+

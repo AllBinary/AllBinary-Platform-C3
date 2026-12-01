@@ -1,0 +1,72 @@
+// jpackage org.allbinary.audio
+// jclass AudioContentTypeDataFactory extends Object
+// jfield AudioContentTypeDataFactory MIME_AUDIO_TONE MIME_AUDIO_AMR MIME_AUDIO_AMR_WB MIME_AUDIO_WAV MIME_AUDIO_MIDI MIME_AUDIO_SP_MIDI
+long AudioContentTypeDataFactory__sinit = 0;
+long AudioContentTypeDataFactory__sv_instance = 0;
+fn long AudioContentTypeDataFactory__sget_instance() {
+	AudioContentTypeDataFactory__clinit();
+	return AudioContentTypeDataFactory__sv_instance;
+}
+fn long AudioContentTypeDataFactory__sset_instance(long v) {
+	AudioContentTypeDataFactory__clinit();
+	AudioContentTypeDataFactory__sv_instance = v;
+	return v;
+}
+fn long AudioContentTypeDataFactory__clinit() {
+	if ((AudioContentTypeDataFactory__sinit != 0)) {
+		return 0;
+	}
+	AudioContentTypeDataFactory__sinit = 1;
+	Object__clinit();
+	AudioContentTypeDataFactory__sv_instance = AudioContentTypeDataFactory__new_0();
+	return 0;
+}
+fn long AudioContentTypeDataFactory__initFields(long this) {
+	AudioContentTypeDataFactory__uset_MIME_AUDIO_TONE(this, AudioContentTypeData__new_1(jr_str("audio/x-tone-seq")));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	AudioContentTypeDataFactory__uset_MIME_AUDIO_AMR(this, AudioContentTypeData__new_1(jr_str("audio/amr")));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	AudioContentTypeDataFactory__uset_MIME_AUDIO_AMR_WB(this, AudioContentTypeData__new_1(jr_str("audio/amr-wb")));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	AudioContentTypeDataFactory__uset_MIME_AUDIO_WAV(this, AudioContentTypeData__new_1(jr_str("audio/x-wav")));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	AudioContentTypeDataFactory__uset_MIME_AUDIO_MIDI(this, AudioContentTypeData__new_1(jr_str("audio/midi")));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	AudioContentTypeDataFactory__uset_MIME_AUDIO_SP_MIDI(this, AudioContentTypeData__new_1(jr_str("audio/sp-midi")));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long AudioContentTypeDataFactory__s_getInstance_0() {
+	AudioContentTypeDataFactory__clinit();
+	return AudioContentTypeDataFactory__sget_instance();
+}
+fn long AudioContentTypeDataFactory__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	AudioContentTypeDataFactory__initFields(this);
+	return 0;
+}
+fn long AudioContentTypeDataFactory__new_0() {
+	AudioContentTypeDataFactory__clinit();
+	long this = jnew(jcid_AudioContentTypeDataFactory, jsize_AudioContentTypeDataFactory);
+	AudioContentTypeDataFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+

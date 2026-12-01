@@ -1,0 +1,151 @@
+// jpackage org.allbinary.logic.system.os
+// jclass GenericOperatingSystem extends Object implements OperatingSystemInterface
+// jfield GenericOperatingSystem osName osArch osVersion characterSet scalable
+long GenericOperatingSystem__sinit = 0;
+fn long GenericOperatingSystem__clinit() {
+	if ((GenericOperatingSystem__sinit != 0)) {
+		return 0;
+	}
+	GenericOperatingSystem__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long GenericOperatingSystem__initFields(long this) {
+	GenericOperatingSystem__uset_characterSet(this, CharacterSet__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GenericOperatingSystem__uset_scalable(this, 0);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long GenericOperatingSystem__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GenericOperatingSystem__initFields(this);
+	long l_systemProperties = SystemProperties__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_stringValidationUtil = StringValidationUtil__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	if (jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getName_0(l_systemProperties)))) {
+		GenericOperatingSystem__uset_osName(this, l_EMPTY_STRING);
+	} else {
+		GenericOperatingSystem__uset_osName(this, jm_getName_0(l_systemProperties));
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	if (jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties)))) {
+		GenericOperatingSystem__uset_osArch(this, l_EMPTY_STRING);
+	} else {
+		GenericOperatingSystem__uset_osArch(this, jm_getArch_0(l_systemProperties));
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	if (jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties)))) {
+		GenericOperatingSystem__uset_osVersion(this, l_EMPTY_STRING);
+	} else {
+		GenericOperatingSystem__uset_osVersion(this, jm_getVersion_0(l_systemProperties));
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	return 0;
+}
+fn long GenericOperatingSystem__new_0() {
+	GenericOperatingSystem__clinit();
+	long this = jnew(jcid_GenericOperatingSystem, jsize_GenericOperatingSystem);
+	GenericOperatingSystem__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long GenericOperatingSystem__m_getName_0(long this) {
+	return GenericOperatingSystem__uget_osName(this);
+}
+fn long GenericOperatingSystem__m_getVersion_0(long this) {
+	return GenericOperatingSystem__uget_osVersion(this);
+}
+fn long GenericOperatingSystem__m_getArch_0(long this) {
+	return GenericOperatingSystem__uget_osArch(this);
+}
+fn long GenericOperatingSystem__m_getCharacterSet_0(long this) {
+	return GenericOperatingSystem__uget_characterSet(this);
+}
+fn long GenericOperatingSystem__m_isOverScan_0(long this) {
+	return 0;
+}
+fn long GenericOperatingSystem__m_getOverScanXPercent_0(long this) {
+	return 100;
+}
+fn long GenericOperatingSystem__m_getOverScanYPercent_0(long this) {
+	return 100;
+}
+fn long GenericOperatingSystem__m_isScalable_0(long this) {
+	return GenericOperatingSystem__uget_scalable(this);
+}
+fn long GenericOperatingSystem__m_isAutoHide_0(long this) {
+	return 0;
+}
+fn long GenericOperatingSystem__m_toString_0(long this) {
+	long l_NEW_LINE = jgetf_NEW_LINE(CommonSeps__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_osBuffer = StringMaker__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_osBuffer, jr_str("Operating System Info: \x0a"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_osBuffer, jm_getName_0(this));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_osBuffer, l_NEW_LINE);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_osBuffer, l_NEW_LINE);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_osBuffer, l_NEW_LINE);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_osBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getCharacterSet_0(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_osBuffer, l_NEW_LINE);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return jm_toString_0(l_osBuffer);
+}
+

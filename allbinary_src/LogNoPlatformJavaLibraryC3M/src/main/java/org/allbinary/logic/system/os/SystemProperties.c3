@@ -1,0 +1,75 @@
+// jpackage org.allbinary.logic.system.os
+// jclass SystemProperties extends Object
+long SystemProperties__sinit = 0;
+long SystemProperties__sv_instance = 0;
+fn long SystemProperties__sget_instance() {
+	SystemProperties__clinit();
+	return SystemProperties__sv_instance;
+}
+fn long SystemProperties__sset_instance(long v) {
+	SystemProperties__clinit();
+	SystemProperties__sv_instance = v;
+	return v;
+}
+fn long SystemProperties__clinit() {
+	if ((SystemProperties__sinit != 0)) {
+		return 0;
+	}
+	SystemProperties__sinit = 1;
+	Object__clinit();
+	SystemProperties__sv_instance = SystemProperties__new_0();
+	return 0;
+}
+fn long SystemProperties__initFields(long this) {
+	return 0;
+}
+fn long SystemProperties__s_getInstance_0() {
+	SystemProperties__clinit();
+	return SystemProperties__sget_instance();
+}
+fn long SystemProperties__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	SystemProperties__initFields(this);
+	return 0;
+}
+fn long SystemProperties__new_0() {
+	SystemProperties__clinit();
+	long this = jnew(jcid_SystemProperties, jsize_SystemProperties);
+	SystemProperties__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long SystemProperties__m_getName_0(long this) {
+	jthrow(RuntimeException__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long SystemProperties__m_getArch_0(long this) {
+	jthrow(RuntimeException__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long SystemProperties__m_getVersion_0(long this) {
+	jthrow(RuntimeException__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long SystemProperties__m_getUserHomePath_0(long this) {
+	jthrow(RuntimeException__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

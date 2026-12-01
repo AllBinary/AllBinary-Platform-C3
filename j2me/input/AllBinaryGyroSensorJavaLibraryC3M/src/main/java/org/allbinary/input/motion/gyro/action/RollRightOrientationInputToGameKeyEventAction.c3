@@ -1,0 +1,53 @@
+// jpackage org.allbinary.input.motion.gyro.action
+// jclass RollRightOrientationInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+long RollRightOrientationInputToGameKeyEventAction__sinit = 0;
+long RollRightOrientationInputToGameKeyEventAction__sv_instance = 0;
+fn long RollRightOrientationInputToGameKeyEventAction__sget_instance() {
+	RollRightOrientationInputToGameKeyEventAction__clinit();
+	return RollRightOrientationInputToGameKeyEventAction__sv_instance;
+}
+fn long RollRightOrientationInputToGameKeyEventAction__sset_instance(long v) {
+	RollRightOrientationInputToGameKeyEventAction__clinit();
+	RollRightOrientationInputToGameKeyEventAction__sv_instance = v;
+	return v;
+}
+fn long RollRightOrientationInputToGameKeyEventAction__clinit() {
+	if ((RollRightOrientationInputToGameKeyEventAction__sinit != 0)) {
+		return 0;
+	}
+	RollRightOrientationInputToGameKeyEventAction__sinit = 1;
+	GameKeyCompleteMotionGestureInputEvent__clinit();
+	RollRightOrientationInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+	return 0;
+}
+fn long RollRightOrientationInputToGameKeyEventAction__initFields(long this) {
+	return 0;
+}
+fn long RollRightOrientationInputToGameKeyEventAction__s_getInstance_0() {
+	RollRightOrientationInputToGameKeyEventAction__clinit();
+	if (jt(jb((RollRightOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+		RollRightOrientationInputToGameKeyEventAction__sset_instance(RollRightOrientationInputToGameKeyEventAction__new_0());
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	return RollRightOrientationInputToGameKeyEventAction__sget_instance();
+}
+fn long RollRightOrientationInputToGameKeyEventAction__init_0(long this) {
+	GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str("Roll Right Action"), jgetf_ROLL_RIGHT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	RollRightOrientationInputToGameKeyEventAction__initFields(this);
+	return 0;
+}
+fn long RollRightOrientationInputToGameKeyEventAction__new_0() {
+	RollRightOrientationInputToGameKeyEventAction__clinit();
+	long this = jnew(jcid_RollRightOrientationInputToGameKeyEventAction, jsize_RollRightOrientationInputToGameKeyEventAction);
+	RollRightOrientationInputToGameKeyEventAction__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+

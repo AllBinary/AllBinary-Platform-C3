@@ -1,0 +1,42 @@
+// jpackage org.allbinary.graphics.form
+// jclass ScrollSelectionFormVericalDx extends ItemIndexDx
+// jfield ScrollSelectionFormVericalDx scrollSelectionForm
+long ScrollSelectionFormVericalDx__sinit = 0;
+fn long ScrollSelectionFormVericalDx__clinit() {
+	if ((ScrollSelectionFormVericalDx__sinit != 0)) {
+		return 0;
+	}
+	ScrollSelectionFormVericalDx__sinit = 1;
+	ItemIndexDx__clinit();
+	return 0;
+}
+fn long ScrollSelectionFormVericalDx__initFields(long this) {
+	return 0;
+}
+fn long ScrollSelectionFormVericalDx__init_1(long this, long p_scrollSelectionForm) {
+	long l_scrollSelectionForm = p_scrollSelectionForm;
+	ItemIndexDx__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	ScrollSelectionFormVericalDx__initFields(this);
+	ScrollSelectionFormVericalDx__uset_scrollSelectionForm(this, l_scrollSelectionForm);
+	return 0;
+}
+fn long ScrollSelectionFormVericalDx__new_1(long p_scrollSelectionForm) {
+	ScrollSelectionFormVericalDx__clinit();
+	long this = jnew(jcid_ScrollSelectionFormVericalDx, jsize_ScrollSelectionFormVericalDx);
+	ScrollSelectionFormVericalDx__init_1(this, p_scrollSelectionForm);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long ScrollSelectionFormVericalDx__m_getDx_4__pIOII(long this, long p_index, long p_item, long p_dx, long p_dy) {
+	long l_index = p_index;
+	long l_item = p_item;
+	long l_dx = p_dx;
+	long l_dy = p_dy;
+	return jm_getSelectedIndexForPointVerticalDx_4__hIOII(ScrollSelectionFormVericalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy);
+}
+

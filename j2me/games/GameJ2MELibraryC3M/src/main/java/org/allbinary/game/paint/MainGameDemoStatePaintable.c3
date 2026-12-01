@@ -1,0 +1,55 @@
+// jpackage org.allbinary.game.paint
+// jclass MainGameDemoStatePaintable extends Paintable
+// jfield MainGameDemoStatePaintable ownershipPaintableInterface menuPaintableInterface
+long MainGameDemoStatePaintable__sinit = 0;
+fn long MainGameDemoStatePaintable__clinit() {
+	if ((MainGameDemoStatePaintable__sinit != 0)) {
+		return 0;
+	}
+	MainGameDemoStatePaintable__sinit = 1;
+	Paintable__clinit();
+	return 0;
+}
+fn long MainGameDemoStatePaintable__initFields(long this) {
+	return 0;
+}
+fn long MainGameDemoStatePaintable__init_2(long this, long p_ownershipPaintableInterface, long p_menuPaintableInterface) {
+	long l_ownershipPaintableInterface = p_ownershipPaintableInterface;
+	long l_menuPaintableInterface = p_menuPaintableInterface;
+	Paintable__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	MainGameDemoStatePaintable__initFields(this);
+	MainGameDemoStatePaintable__uset_ownershipPaintableInterface(this, l_ownershipPaintableInterface);
+	MainGameDemoStatePaintable__uset_menuPaintableInterface(this, l_menuPaintableInterface);
+	return 0;
+}
+fn long MainGameDemoStatePaintable__new_2(long p_ownershipPaintableInterface, long p_menuPaintableInterface) {
+	MainGameDemoStatePaintable__clinit();
+	long this = jnew(jcid_MainGameDemoStatePaintable, jsize_MainGameDemoStatePaintable);
+	MainGameDemoStatePaintable__init_2(this, p_ownershipPaintableInterface, p_menuPaintableInterface);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long MainGameDemoStatePaintable__m_paint_1__pO(long this, long p_graphics) {
+	long l_graphics = p_graphics;
+	jm_paint_1__hO(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_paint_1__hO(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long MainGameDemoStatePaintable__m_getOwnershipPaintableInterface_0(long this) {
+	return MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this);
+}
+fn long MainGameDemoStatePaintable__m_getMenuPaintableInterface_0(long this) {
+	return MainGameDemoStatePaintable__uget_menuPaintableInterface(this);
+}
+

@@ -1,0 +1,34 @@
+// jpackage org.allbinary.game.input
+// jclass MotionJ2MEGameInputMapping extends J2MEGameInputMapping
+long MotionJ2MEGameInputMapping__sinit = 0;
+fn long MotionJ2MEGameInputMapping__clinit() {
+	if ((MotionJ2MEGameInputMapping__sinit != 0)) {
+		return 0;
+	}
+	MotionJ2MEGameInputMapping__sinit = 1;
+	J2MEGameInputMapping__clinit();
+	return 0;
+}
+fn long MotionJ2MEGameInputMapping__initFields(long this) {
+	return 0;
+}
+fn long MotionJ2MEGameInputMapping__init_0(long this) {
+	J2MEGameInputMapping__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return MotionJ2MEGameInputMapping__initFields(this);
+}
+fn long MotionJ2MEGameInputMapping__new_0() {
+	MotionJ2MEGameInputMapping__clinit();
+	long this = jnew(jcid_MotionJ2MEGameInputMapping, jsize_MotionJ2MEGameInputMapping);
+	MotionJ2MEGameInputMapping__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long MotionJ2MEGameInputMapping__m_getDefault_0(long this) {
+	return jm_getInputMapping_0(MotionJ2MEDefaultGameInputMapping__new_0());
+}
+

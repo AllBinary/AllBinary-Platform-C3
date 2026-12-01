@@ -1,0 +1,75 @@
+// jpackage org.allbinary.layer.event
+// jclass LayerManagerEvent extends AllBinaryEventObject
+// jfield LayerManagerEvent layerInterface crud
+long LayerManagerEvent__sinit = 0;
+fn long LayerManagerEvent__clinit() {
+	if ((LayerManagerEvent__sinit != 0)) {
+		return 0;
+	}
+	LayerManagerEvent__sinit = 1;
+	AllBinaryEventObject__clinit();
+	return 0;
+}
+fn long LayerManagerEvent__initFields(long this) {
+	LayerManagerEvent__uset_layerInterface(this, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long LayerManagerEvent__init_2(long this, long p_layerManager, long p_crud) {
+	long l_layerManager = p_layerManager;
+	long l_crud = p_crud;
+	AllBinaryEventObject__init_1(this, l_layerManager);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	LayerManagerEvent__initFields(this);
+	LayerManagerEvent__uset_crud(this, l_crud);
+	return 0;
+}
+fn long LayerManagerEvent__new_2(long p_layerManager, long p_crud) {
+	LayerManagerEvent__clinit();
+	long this = jnew(jcid_LayerManagerEvent, jsize_LayerManagerEvent);
+	LayerManagerEvent__init_2(this, p_layerManager, p_crud);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long LayerManagerEvent__m_getLayerInterface_0(long this) {
+	return LayerManagerEvent__uget_layerInterface(this);
+}
+fn long LayerManagerEvent__m_setLayerInterface_1__pO(long this, long p_layerInterface) {
+	long l_layerInterface = p_layerInterface;
+	LayerManagerEvent__uset_layerInterface(this, l_layerInterface);
+	return 0;
+}
+fn long LayerManagerEvent__m_toString_0(long this) {
+	long l_stringBuffer = StringMaker__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_stringBuffer, jr_str("LayerManagerEvent: \x0a"));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_stringBuffer, jr_str("LayerInterface: "));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getLayerInterface_0(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_stringBuffer, jr_str("\x0aCRUD: "));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_append_1__hS(l_stringBuffer, LayerManagerEvent__uget_crud(this));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return jm_toString_0(l_stringBuffer);
+}
+

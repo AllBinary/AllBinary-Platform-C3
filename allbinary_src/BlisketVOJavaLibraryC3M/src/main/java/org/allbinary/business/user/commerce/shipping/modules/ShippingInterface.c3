@@ -1,0 +1,14 @@
+// jpackage org.allbinary.business.user.commerce.shipping.modules
+// jinterface ShippingInterface
+// jabstract ShippingInterface getCost_1
+// jabstract ShippingInterface getName_0
+// jabstract ShippingInterface getDescription_0
+long ShippingInterface__sinit = 0;
+fn long ShippingInterface__clinit() {
+	if ((ShippingInterface__sinit != 0)) {
+		return 0;
+	}
+	ShippingInterface__sinit = 1;
+	return 0;
+}
+

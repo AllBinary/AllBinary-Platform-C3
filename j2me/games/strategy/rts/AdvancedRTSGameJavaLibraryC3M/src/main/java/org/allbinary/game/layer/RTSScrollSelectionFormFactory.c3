@@ -1,0 +1,61 @@
+// jpackage org.allbinary.game.layer
+// jclass RTSScrollSelectionFormFactory extends Object
+long RTSScrollSelectionFormFactory__sinit = 0;
+fn long RTSScrollSelectionFormFactory__clinit() {
+	if ((RTSScrollSelectionFormFactory__sinit != 0)) {
+		return 0;
+	}
+	RTSScrollSelectionFormFactory__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long RTSScrollSelectionFormFactory__initFields(long this) {
+	return 0;
+}
+fn long RTSScrollSelectionFormFactory__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return RTSScrollSelectionFormFactory__initFields(this);
+}
+fn long RTSScrollSelectionFormFactory__new_0() {
+	RTSScrollSelectionFormFactory__clinit();
+	long this = jnew(jcid_RTSScrollSelectionFormFactory, jsize_RTSScrollSelectionFormFactory);
+	RTSScrollSelectionFormFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long RTSScrollSelectionFormFactory__s_getInstance_2__pSA(long p_formLabel, long p_items) {
+	RTSScrollSelectionFormFactory__clinit();
+	long l_formLabel = p_formLabel;
+	long l_items = p_items;
+	long l_basicColorFactory = BasicColorFactory__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_touchButtonLocationHelper = TouchButtonLocationHelper__new_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_displayInfo = DisplayInfoSingleton__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_menuX = ji((jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0()) + jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_width = ji((jm_getLastWidth_0(l_displayInfo) - (ji((l_menuX * 2)))));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_menuRectangle = Rectangle__new_3(jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_menuX, 16), l_width, jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return MultipleScrollSelectionHorizontalForm__s_createForm_7__hSAOUIUU(l_formLabel, l_items, l_menuRectangle, jgetf_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()), 0, jgetf_BLACK(l_basicColorFactory), jgetf_WHITE(l_basicColorFactory));
+}
+

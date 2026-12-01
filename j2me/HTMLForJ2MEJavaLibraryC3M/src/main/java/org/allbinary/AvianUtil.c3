@@ -1,0 +1,35 @@
+// jpackage org.allbinary
+// jclass AvianUtil extends Object
+long AvianUtil__sinit = 0;
+fn long AvianUtil__clinit() {
+	if ((AvianUtil__sinit != 0)) {
+		return 0;
+	}
+	AvianUtil__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long AvianUtil__initFields(long this) {
+	return 0;
+}
+fn long AvianUtil__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return AvianUtil__initFields(this);
+}
+fn long AvianUtil__new_0() {
+	AvianUtil__clinit();
+	long this = jnew(jcid_AvianUtil, jsize_AvianUtil);
+	AvianUtil__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long AvianUtil__s_isAvian_0() {
+	AvianUtil__clinit();
+	return 0;
+}
+

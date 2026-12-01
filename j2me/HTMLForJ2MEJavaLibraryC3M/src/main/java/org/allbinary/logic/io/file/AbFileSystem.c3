@@ -1,0 +1,106 @@
+// jpackage org.allbinary.logic.io.file
+// jclass AbFileSystem extends Object
+// jfield AbFileSystem logUtil commonStrings
+long AbFileSystem__sinit = 0;
+long AbFileSystem__sv_instance = 0;
+fn long AbFileSystem__sget_instance() {
+	AbFileSystem__clinit();
+	return AbFileSystem__sv_instance;
+}
+fn long AbFileSystem__sset_instance(long v) {
+	AbFileSystem__clinit();
+	AbFileSystem__sv_instance = v;
+	return v;
+}
+fn long AbFileSystem__clinit() {
+	if ((AbFileSystem__sinit != 0)) {
+		return 0;
+	}
+	AbFileSystem__sinit = 1;
+	Object__clinit();
+	AbFileSystem__sv_instance = AbFileSystem__new_0();
+	return 0;
+}
+fn long AbFileSystem__initFields(long this) {
+	AbFileSystem__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	AbFileSystem__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long AbFileSystem__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return AbFileSystem__initFields(this);
+}
+fn long AbFileSystem__new_0() {
+	AbFileSystem__clinit();
+	long this = jnew(jcid_AbFileSystem, jsize_AbFileSystem);
+	AbFileSystem__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long AbFileSystem__s_getInstance_0() {
+	AbFileSystem__clinit();
+	return AbFileSystem__sget_instance();
+}
+fn long AbFileSystem__m_isDirectoryOrFile_1__pS(long this, long p_path) {
+	long l_path = p_path;
+	return 0;
+}
+fn long AbFileSystem__m_isDirectory_1__pS(long this, long p_path) {
+	long l_path = p_path;
+	return 0;
+}
+fn long AbFileSystem__m_getFilesAsStringArrayForPath_1__pS(long this, long p_currentDirPath) {
+	long l_currentDirPath = p_currentDirPath;
+	return jm_getArrayInstance_0(StringUtil__s_getInstance_0());
+}
+fn long AbFileSystem__m_readAsString_1__pS(long this, long p_fileName) {
+	long l_fileName = p_fileName;
+	long l_bytes = jr_newArray(1000000);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return jm_readAsString_2__hSA(this, l_fileName, l_bytes);
+}
+fn long AbFileSystem__m_readAsString_2__pSA(long this, long p_fileName, long p_bytes) {
+	long l_fileName = p_fileName;
+	long l_bytes = p_bytes;
+	return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+}
+fn long AbFileSystem__m_close_1__pO(long this, long p_closeable) {
+	long l_closeable = p_closeable;
+	while (true) {
+		if (jt(jb((l_closeable != 0)))) {
+			long l_inputStream = (l_closeable);
+			jm_close_0(l_inputStream);
+			if ((jexc != 0)) {
+				break;
+			}
+		}
+		return 1;
+	}
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		long l_e = jexc;
+		jexc = 0;
+		jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jgetf_CLOSE(AbFileSystem__uget_commonStrings(this)), l_e);
+		if ((jexc != 0)) {
+			return 0;
+		}
+		return 0;
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

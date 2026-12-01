@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMC3</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMC3</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryC3M</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryC3M</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryC3M</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryC3M</module>
+                <module>../../games/GameScoresLocalLibraryC3M</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryC3M</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryC3M</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryC3M</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryC3M</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryC3M</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryC3M</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryC3M</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryC3M</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryC3M</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workc3/j2me/media/graphics/FormJMEJavaLibraryC3M</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workc3/j2me/media/graphics/FormJSEJavaLibraryC3M</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryC3M</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryC3M</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryC3M</module>-->
+
+        <!--
+                <module>../../../../workc3/j2me/ScreenCaptureAndroidJavaLibraryC3M</module>
+        -->
+    </modules>
+
+</project>
+

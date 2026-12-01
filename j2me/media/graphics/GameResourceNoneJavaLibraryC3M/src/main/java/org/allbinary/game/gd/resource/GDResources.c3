@@ -1,0 +1,51 @@
+// jpackage org.allbinary.game.gd.resource
+// jclass GDResources extends Object
+// jfield GDResources resourceStringArray currentLayoutRequiredTotal
+long GDResources__sinit = 0;
+long GDResources__sv_instance = 0;
+fn long GDResources__sget_instance() {
+	GDResources__clinit();
+	return GDResources__sv_instance;
+}
+fn long GDResources__sset_instance(long v) {
+	GDResources__clinit();
+	GDResources__sv_instance = v;
+	return v;
+}
+fn long GDResources__clinit() {
+	if ((GDResources__sinit != 0)) {
+		return 0;
+	}
+	GDResources__sinit = 1;
+	Object__clinit();
+	GDResources__sv_instance = GDResources__new_0();
+	return 0;
+}
+fn long GDResources__initFields(long this) {
+	GDResources__uset_resourceStringArray(this, jr_newArray(0));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long GDResources__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return GDResources__initFields(this);
+}
+fn long GDResources__new_0() {
+	GDResources__clinit();
+	long this = jnew(jcid_GDResources, jsize_GDResources);
+	GDResources__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long GDResources__s_getInstance_0() {
+	GDResources__clinit();
+	return GDResources__sget_instance();
+}
+

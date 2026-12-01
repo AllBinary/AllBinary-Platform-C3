@@ -1,0 +1,49 @@
+// jpackage org.allbinary.logic.util.cache
+// jclass BasicArrayListResetablePool extends AbstractArrayListPool
+long BasicArrayListResetablePool__sinit = 0;
+fn long BasicArrayListResetablePool__clinit() {
+	if ((BasicArrayListResetablePool__sinit != 0)) {
+		return 0;
+	}
+	BasicArrayListResetablePool__sinit = 1;
+	AbstractArrayListPool__clinit();
+	return 0;
+}
+fn long BasicArrayListResetablePool__initFields(long this) {
+	return 0;
+}
+fn long BasicArrayListResetablePool__init_1(long this, long p_cacheableInterfaceFactoryInterface) {
+	long l_cacheableInterfaceFactoryInterface = p_cacheableInterfaceFactoryInterface;
+	AbstractArrayListPool__init_1(this, l_cacheableInterfaceFactoryInterface);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	BasicArrayListResetablePool__initFields(this);
+	return 0;
+}
+fn long BasicArrayListResetablePool__new_1(long p_cacheableInterfaceFactoryInterface) {
+	BasicArrayListResetablePool__clinit();
+	long this = jnew(jcid_BasicArrayListResetablePool, jsize_BasicArrayListResetablePool);
+	BasicArrayListResetablePool__init_1(this, p_cacheableInterfaceFactoryInterface);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long BasicArrayListResetablePool__m_clear_0(long this) {
+	return 0;
+}
+fn long BasicArrayListResetablePool__m_remove_1__pO(long this, long p_key) {
+	long l_key = p_key;
+	long l_size = jm_size_0(BasicArrayListResetablePool__uget_buffers(this));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	if (jt(jb((l_size > 0)))) {
+		return jm_removeAt_1__hI(BasicArrayListResetablePool__uget_buffers(this), ji((l_size - 1)));
+	} else {
+		return jm_getInstance_1__hO(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key);
+	}
+	return 0;
+}
+

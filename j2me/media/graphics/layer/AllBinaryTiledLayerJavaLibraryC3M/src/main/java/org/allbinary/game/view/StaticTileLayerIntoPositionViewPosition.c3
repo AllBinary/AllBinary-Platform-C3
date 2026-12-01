@@ -1,0 +1,69 @@
+// jpackage org.allbinary.game.view
+// jclass StaticTileLayerIntoPositionViewPosition extends ViewPosition
+long StaticTileLayerIntoPositionViewPosition__sinit = 0;
+long StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = 0;
+fn long StaticTileLayerIntoPositionViewPosition__sget_tiledLayer() {
+	StaticTileLayerIntoPositionViewPosition__clinit();
+	return StaticTileLayerIntoPositionViewPosition__sv_tiledLayer;
+}
+fn long StaticTileLayerIntoPositionViewPosition__sset_tiledLayer(long v) {
+	StaticTileLayerIntoPositionViewPosition__clinit();
+	StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = v;
+	return v;
+}
+long StaticTileLayerIntoPositionViewPosition__sv_layer = 0;
+fn long StaticTileLayerIntoPositionViewPosition__sget_layer() {
+	StaticTileLayerIntoPositionViewPosition__clinit();
+	return StaticTileLayerIntoPositionViewPosition__sv_layer;
+}
+fn long StaticTileLayerIntoPositionViewPosition__sset_layer(long v) {
+	StaticTileLayerIntoPositionViewPosition__clinit();
+	StaticTileLayerIntoPositionViewPosition__sv_layer = v;
+	return v;
+}
+fn long StaticTileLayerIntoPositionViewPosition__clinit() {
+	if ((StaticTileLayerIntoPositionViewPosition__sinit != 0)) {
+		return 0;
+	}
+	StaticTileLayerIntoPositionViewPosition__sinit = 1;
+	ViewPosition__clinit();
+	StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = NullLayer__s_getInstance_0();
+	StaticTileLayerIntoPositionViewPosition__sv_layer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER();
+	return 0;
+}
+fn long StaticTileLayerIntoPositionViewPosition__initFields(long this) {
+	return 0;
+}
+fn long StaticTileLayerIntoPositionViewPosition__init_0(long this) {
+	ViewPosition__init_3(this, 0, 0, 0);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	StaticTileLayerIntoPositionViewPosition__initFields(this);
+	return 0;
+}
+fn long StaticTileLayerIntoPositionViewPosition__new_0() {
+	StaticTileLayerIntoPositionViewPosition__clinit();
+	long this = jnew(jcid_StaticTileLayerIntoPositionViewPosition, jsize_StaticTileLayerIntoPositionViewPosition);
+	StaticTileLayerIntoPositionViewPosition__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long StaticTileLayerIntoPositionViewPosition__m_getX_0(long this) {
+	return ji((ViewPosition__m_getX_0(this) - jm_getXP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())));
+}
+fn long StaticTileLayerIntoPositionViewPosition__m_getY_0(long this) {
+	return ji((ViewPosition__m_getY_0(this) - jm_getYP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())));
+}
+fn long StaticTileLayerIntoPositionViewPosition__m_getZ_0(long this) {
+	return ji((ViewPosition__m_getZ_0(this) - jm_getZP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())));
+}
+fn long StaticTileLayerIntoPositionViewPosition__s_setTiledLayer_1__pO(long p_tiledLayer) {
+	StaticTileLayerIntoPositionViewPosition__clinit();
+	long l_tiledLayer = p_tiledLayer;
+	StaticTileLayerIntoPositionViewPosition__sset_tiledLayer(l_tiledLayer);
+	return 0;
+}
+

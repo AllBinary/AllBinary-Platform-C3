@@ -1,0 +1,57 @@
+// jpackage org.allbinary.input.motion.gesture.observer
+// jclass ScrolledMotionGesturesHandler extends BasicEventHandler
+long ScrolledMotionGesturesHandler__sinit = 0;
+long ScrolledMotionGesturesHandler__sv_SINGLETON = 0;
+fn long ScrolledMotionGesturesHandler__sget_SINGLETON() {
+	ScrolledMotionGesturesHandler__clinit();
+	return ScrolledMotionGesturesHandler__sv_SINGLETON;
+}
+fn long ScrolledMotionGesturesHandler__sset_SINGLETON(long v) {
+	ScrolledMotionGesturesHandler__clinit();
+	ScrolledMotionGesturesHandler__sv_SINGLETON = v;
+	return v;
+}
+fn long ScrolledMotionGesturesHandler__clinit() {
+	if ((ScrolledMotionGesturesHandler__sinit != 0)) {
+		return 0;
+	}
+	ScrolledMotionGesturesHandler__sinit = 1;
+	BasicEventHandler__clinit();
+	ScrolledMotionGesturesHandler__sv_SINGLETON = ScrolledMotionGesturesHandler__new_0();
+	return 0;
+}
+fn long ScrolledMotionGesturesHandler__initFields(long this) {
+	return 0;
+}
+fn long ScrolledMotionGesturesHandler__s_getInstance_0() {
+	ScrolledMotionGesturesHandler__clinit();
+	return ScrolledMotionGesturesHandler__sget_SINGLETON();
+}
+fn long ScrolledMotionGesturesHandler__init_0(long this) {
+	BasicEventHandler__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	ScrolledMotionGesturesHandler__initFields(this);
+	return 0;
+}
+fn long ScrolledMotionGesturesHandler__new_0() {
+	ScrolledMotionGesturesHandler__clinit();
+	long this = jnew(jcid_ScrolledMotionGesturesHandler, jsize_ScrolledMotionGesturesHandler);
+	ScrolledMotionGesturesHandler__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long ScrolledMotionGesturesHandler__m_process_2__pOO(long this, long p_eventObject, long p_eventListenerInterface) {
+	long l_eventObject = p_eventObject;
+	long l_eventListenerInterface = p_eventListenerInterface;
+	long l_baseMotionGestureEventListener = l_eventListenerInterface;
+	jm_onScrolledMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

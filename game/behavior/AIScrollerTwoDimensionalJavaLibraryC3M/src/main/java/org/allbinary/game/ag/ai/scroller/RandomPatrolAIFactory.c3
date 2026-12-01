@@ -1,0 +1,37 @@
+// jpackage org.allbinary.game.ag.ai.scroller
+// jclass RandomPatrolAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+long RandomPatrolAIFactory__sinit = 0;
+fn long RandomPatrolAIFactory__clinit() {
+	if ((RandomPatrolAIFactory__sinit != 0)) {
+		return 0;
+	}
+	RandomPatrolAIFactory__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long RandomPatrolAIFactory__initFields(long this) {
+	return 0;
+}
+fn long RandomPatrolAIFactory__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return RandomPatrolAIFactory__initFields(this);
+}
+fn long RandomPatrolAIFactory__new_0() {
+	RandomPatrolAIFactory__clinit();
+	long this = jnew(jcid_RandomPatrolAIFactory, jsize_RandomPatrolAIFactory);
+	RandomPatrolAIFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long RandomPatrolAIFactory__m_getInstance_3__pOOO(long this, long p_hashtable, long p_ownerLayerInterface, long p_gameInput) {
+	long l_hashtable = p_hashtable;
+	long l_ownerLayerInterface = p_ownerLayerInterface;
+	long l_gameInput = p_gameInput;
+	return RandomPatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput);
+}
+

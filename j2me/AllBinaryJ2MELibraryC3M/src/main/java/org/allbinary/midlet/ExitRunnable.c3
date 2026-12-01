@@ -1,0 +1,106 @@
+// jpackage org.allbinary.midlet
+// jclass ExitRunnable extends Object implements Runnable
+// jfield ExitRunnable logUtil commonStrings midlet processor isProgress
+long ExitRunnable__sinit = 0;
+fn long ExitRunnable__clinit() {
+	if ((ExitRunnable__sinit != 0)) {
+		return 0;
+	}
+	ExitRunnable__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long ExitRunnable__initFields(long this) {
+	ExitRunnable__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	ExitRunnable__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long ExitRunnable__init_3(long this, long p_midlet, long p_processor, long p_isProgress) {
+	long l_midlet = p_midlet;
+	long l_processor = p_processor;
+	long l_isProgress = p_isProgress;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	ExitRunnable__initFields(this);
+	ExitRunnable__uset_midlet(this, l_midlet);
+	ExitRunnable__uset_isProgress(this, l_isProgress);
+	ExitRunnable__uset_processor(this, l_processor);
+	return 0;
+}
+fn long ExitRunnable__new_3(long p_midlet, long p_processor, long p_isProgress) {
+	ExitRunnable__clinit();
+	long this = jnew(jcid_ExitRunnable, jsize_ExitRunnable);
+	ExitRunnable__init_3(this, p_midlet, p_processor, p_isProgress);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long ExitRunnable__m_run_0(long this) {
+	while (true) {
+		jm_putF_3__hSOS(ExitRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)));
+		if ((jexc != 0)) {
+			break;
+		}
+		jm_destroyAppInRunnable_2__hZZ(ExitRunnable__uget_midlet(this), 0, ExitRunnable__uget_isProgress(this));
+		if ((jexc != 0)) {
+			break;
+		}
+		jm_setDisplay_1__hU(ExitRunnable__uget_midlet(this), NullCanvas__sget_NULL_CANVAS());
+		if ((jexc != 0)) {
+			break;
+		}
+		jm_notifyDestroyed_0(ExitRunnable__uget_midlet(this));
+		if ((jexc != 0)) {
+			break;
+		}
+		jm_putF_3__hSOS(ExitRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)));
+		if ((jexc != 0)) {
+			break;
+		}
+		jm_process_0(ExitRunnable__uget_processor(this));
+		if ((jexc != 0)) {
+			break;
+		}
+		break;
+	}
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		long l_e = jexc;
+		jexc = 0;
+		jm_put_4__hSOSU(ExitRunnable__uget_logUtil(this), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)), l_e);
+		if ((jexc != 0)) {
+			return 0;
+		}
+		while (true) {
+			jm_process_0(ExitRunnable__uget_processor(this));
+			if ((jexc != 0)) {
+				break;
+			}
+			break;
+		}
+		if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+			long l_e2 = jexc;
+			jexc = 0;
+			jm_put_4__hSOSU(ExitRunnable__uget_logUtil(this), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)), l_e);
+			if ((jexc != 0)) {
+				return 0;
+			}
+		}
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

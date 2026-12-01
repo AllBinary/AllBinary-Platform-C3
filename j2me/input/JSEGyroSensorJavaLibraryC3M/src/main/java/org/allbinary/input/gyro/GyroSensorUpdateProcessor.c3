@@ -1,0 +1,34 @@
+// jpackage org.allbinary.input.gyro
+// jclass GyroSensorUpdateProcessor extends Processor
+long GyroSensorUpdateProcessor__sinit = 0;
+fn long GyroSensorUpdateProcessor__clinit() {
+	if ((GyroSensorUpdateProcessor__sinit != 0)) {
+		return 0;
+	}
+	GyroSensorUpdateProcessor__sinit = 1;
+	Processor__clinit();
+	return 0;
+}
+fn long GyroSensorUpdateProcessor__initFields(long this) {
+	return 0;
+}
+fn long GyroSensorUpdateProcessor__init_0(long this) {
+	Processor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return GyroSensorUpdateProcessor__initFields(this);
+}
+fn long GyroSensorUpdateProcessor__new_0() {
+	GyroSensorUpdateProcessor__clinit();
+	long this = jnew(jcid_GyroSensorUpdateProcessor, jsize_GyroSensorUpdateProcessor);
+	GyroSensorUpdateProcessor__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long GyroSensorUpdateProcessor__m_process_0(long this) {
+	return 0;
+}
+

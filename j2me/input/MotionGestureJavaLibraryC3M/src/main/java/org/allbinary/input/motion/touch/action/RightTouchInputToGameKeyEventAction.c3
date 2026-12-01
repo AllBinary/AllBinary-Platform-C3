@@ -1,0 +1,53 @@
+// jpackage org.allbinary.input.motion.touch.action
+// jclass RightTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+long RightTouchInputToGameKeyEventAction__sinit = 0;
+long RightTouchInputToGameKeyEventAction__sv_instance = 0;
+fn long RightTouchInputToGameKeyEventAction__sget_instance() {
+	RightTouchInputToGameKeyEventAction__clinit();
+	return RightTouchInputToGameKeyEventAction__sv_instance;
+}
+fn long RightTouchInputToGameKeyEventAction__sset_instance(long v) {
+	RightTouchInputToGameKeyEventAction__clinit();
+	RightTouchInputToGameKeyEventAction__sv_instance = v;
+	return v;
+}
+fn long RightTouchInputToGameKeyEventAction__clinit() {
+	if ((RightTouchInputToGameKeyEventAction__sinit != 0)) {
+		return 0;
+	}
+	RightTouchInputToGameKeyEventAction__sinit = 1;
+	GameKeyCompleteMotionGestureInputEvent__clinit();
+	RightTouchInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+	return 0;
+}
+fn long RightTouchInputToGameKeyEventAction__initFields(long this) {
+	return 0;
+}
+fn long RightTouchInputToGameKeyEventAction__s_getInstance_0() {
+	RightTouchInputToGameKeyEventAction__clinit();
+	if (jt(jb((RightTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+		RightTouchInputToGameKeyEventAction__sset_instance(RightTouchInputToGameKeyEventAction__new_0());
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	return RightTouchInputToGameKeyEventAction__sget_instance();
+}
+fn long RightTouchInputToGameKeyEventAction__init_0(long this) {
+	GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str("Right Action"), jgetf_RIGHT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	RightTouchInputToGameKeyEventAction__initFields(this);
+	return 0;
+}
+fn long RightTouchInputToGameKeyEventAction__new_0() {
+	RightTouchInputToGameKeyEventAction__clinit();
+	long this = jnew(jcid_RightTouchInputToGameKeyEventAction, jsize_RightTouchInputToGameKeyEventAction);
+	RightTouchInputToGameKeyEventAction__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+

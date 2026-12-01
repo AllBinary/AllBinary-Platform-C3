@@ -1,0 +1,132 @@
+// jpackage org.allbinary.animation.text
+// jclass CustomTextAnimation extends TextAnimation implements TextInterface
+// jfield CustomTextAnimation fontDebugFactory fontSize font lastText hasChanged textWidth
+long CustomTextAnimation__sinit = 0;
+fn long CustomTextAnimation__clinit() {
+	if ((CustomTextAnimation__sinit != 0)) {
+		return 0;
+	}
+	CustomTextAnimation__sinit = 1;
+	TextAnimation__clinit();
+	return 0;
+}
+fn long CustomTextAnimation__initFields(long this) {
+	CustomTextAnimation__uset_fontDebugFactory(this, FontDebugFactory__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CustomTextAnimation__uset_lastText(this, jgetf_INIT_STRING(StringUtil__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CustomTextAnimation__uset_hasChanged(this, 1);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CustomTextAnimation__init_3(long this, long p_text, long p_fontSize, long p_animationBehavior) {
+	long l_text = p_text;
+	long l_fontSize = p_fontSize;
+	long l_animationBehavior = p_animationBehavior;
+	TextAnimation__init_2(this, l_text, l_animationBehavior);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CustomTextAnimation__initFields(this);
+	CustomTextAnimation__uset_fontSize(this, l_fontSize);
+	CustomTextAnimation__uset_font(this, Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), l_fontSize));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CustomTextAnimation__new_3(long p_text, long p_fontSize, long p_animationBehavior) {
+	CustomTextAnimation__clinit();
+	long this = jnew(jcid_CustomTextAnimation, jsize_CustomTextAnimation);
+	CustomTextAnimation__init_3(this, p_text, p_fontSize, p_animationBehavior);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long CustomTextAnimation__m_paintXY_3__pOII(long this, long p_graphics, long p_x, long p_y) {
+	long l_graphics = p_graphics;
+	long l_x = p_x;
+	long l_y = p_y;
+	jm_process_1__hO(CustomTextAnimation__uget_myFontProcessor(this), l_graphics);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_existingFont = jm_getFont_0(l_graphics);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), CustomTextAnimation__uget_font(this), l_graphics);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	TextAnimation__m_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CustomTextAnimation__m_setScale_2__pDD(long this, long p_scaleX, long p_scaleY) {
+	long l_scaleX = p_scaleX;
+	long l_scaleY = p_scaleY;
+	if (jt(jb((jf(l_scaleX) != jf(l_scaleY))))) {
+		jthrow(RuntimeException__new_0());
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	CustomTextAnimation__uset_hasChanged(this, 1);
+	CustomTextAnimation__uset_font(this, Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), jr_d2i((jd2f(jd((jf(jd2f(jl2d(CustomTextAnimation__uget_fontSize(this)))) * jf(l_scaleX))))))));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(long this, long p_text, long p_textChangeListener) {
+	long l_text = p_text;
+	long l_textChangeListener = p_textChangeListener;
+	TextAnimation__m_setTextWithOnMeasure_2__hSO(this, l_text, l_textChangeListener);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CustomTextAnimation__m_setText_1__pS(long this, long p_text) {
+	long l_text = p_text;
+	if (jt(jb((CustomTextAnimation__uget_lastText(this) != l_text)))) {
+		CustomTextAnimation__uset_hasChanged(this, 1);
+		CustomTextAnimation__uset_lastText(this, l_text);
+		TextAnimation__m_setText_1__hS(this, l_text);
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	return 0;
+}
+fn long CustomTextAnimation__m_getText_0(long this) {
+	return CustomTextAnimation__uget_lastText(this);
+}
+fn long CustomTextAnimation__m_getWidth_0(long this) {
+	if (jt(CustomTextAnimation__uget_hasChanged(this))) {
+		CustomTextAnimation__uset_textWidth(this, jm_stringWidth_1__hU(CustomTextAnimation__uget_font(this), jr_aget(CustomTextAnimation__uget_textArrayP(this), 0)));
+		if ((jexc != 0)) {
+			return 0;
+		}
+		CustomTextAnimation__uset_hasChanged(this, 0);
+	}
+	return CustomTextAnimation__uget_textWidth(this);
+}
+fn long CustomTextAnimation__m_getFontHeight_0(long this) {
+	return jm_getHeight_0(CustomTextAnimation__uget_font(this));
+}
+

@@ -1,0 +1,58 @@
+// jpackage org.allbinary.graphics
+// jclass OpenGLBitmap extends PlatformBitmapBase
+// jfield OpenGLBitmap bitmap
+long OpenGLBitmap__sinit = 0;
+fn long OpenGLBitmap__clinit() {
+	if ((OpenGLBitmap__sinit != 0)) {
+		return 0;
+	}
+	OpenGLBitmap__sinit = 1;
+	PlatformBitmapBase__clinit();
+	return 0;
+}
+fn long OpenGLBitmap__initFields(long this) {
+	return 0;
+}
+fn long OpenGLBitmap__init_1(long this, long p_bitmap) {
+	long l_bitmap = p_bitmap;
+	PlatformBitmapBase__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	OpenGLBitmap__initFields(this);
+	OpenGLBitmap__uset_bitmap(this, l_bitmap);
+	return 0;
+}
+fn long OpenGLBitmap__new_1(long p_bitmap) {
+	OpenGLBitmap__clinit();
+	long this = jnew(jcid_OpenGLBitmap, jsize_OpenGLBitmap);
+	OpenGLBitmap__init_1(this, p_bitmap);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long OpenGLBitmap__m_getPixels_7__pAIIIIII(long this, long p_pixels, long p_offset, long p_stride, long p_x, long p_y, long p_width, long p_height) {
+	long l_pixels = p_pixels;
+	long l_offset = p_offset;
+	long l_stride = p_stride;
+	long l_x = p_x;
+	long l_y = p_y;
+	long l_width = p_width;
+	long l_height = p_height;
+	return 0;
+}
+fn long OpenGLBitmap__m_setPixels_7__pAIIIIII(long this, long p_pixels, long p_offset, long p_stride, long p_x, long p_y, long p_width, long p_height) {
+	long l_pixels = p_pixels;
+	long l_offset = p_offset;
+	long l_stride = p_stride;
+	long l_x = p_x;
+	long l_y = p_y;
+	long l_width = p_width;
+	long l_height = p_height;
+	return 0;
+}
+fn long OpenGLBitmap__m_recycle_0(long this) {
+	return 0;
+}
+

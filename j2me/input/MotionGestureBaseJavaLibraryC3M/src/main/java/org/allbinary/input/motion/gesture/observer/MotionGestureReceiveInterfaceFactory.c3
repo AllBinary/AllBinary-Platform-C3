@@ -1,0 +1,44 @@
+// jpackage org.allbinary.input.motion.gesture.observer
+// jclass MotionGestureReceiveInterfaceFactory extends Object
+long MotionGestureReceiveInterfaceFactory__sinit = 0;
+fn long MotionGestureReceiveInterfaceFactory__clinit() {
+	if ((MotionGestureReceiveInterfaceFactory__sinit != 0)) {
+		return 0;
+	}
+	MotionGestureReceiveInterfaceFactory__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long MotionGestureReceiveInterfaceFactory__initFields(long this) {
+	return 0;
+}
+fn long MotionGestureReceiveInterfaceFactory__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return MotionGestureReceiveInterfaceFactory__initFields(this);
+}
+fn long MotionGestureReceiveInterfaceFactory__new_0() {
+	MotionGestureReceiveInterfaceFactory__clinit();
+	long this = jnew(jcid_MotionGestureReceiveInterfaceFactory, jsize_MotionGestureReceiveInterfaceFactory);
+	MotionGestureReceiveInterfaceFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long MotionGestureReceiveInterfaceFactory__s_getInstance_0() {
+	MotionGestureReceiveInterfaceFactory__clinit();
+	long l_configuration = MotionGestureConfigurationFactory__s_getInstance_0();
+	if ((jexc != 0)) {
+		return 0;
+	}
+	if (jt(jnot(jm_isExecutingActionsAllowed_0(l_configuration)))) {
+		return NullCompleteMotionGestureReceiver__new_0();
+	} else {
+		return ResolveCompleteMotionGestureListener__new_0();
+	}
+	return 0;
+}
+

@@ -1,0 +1,42 @@
+// jpackage org.allbinary.animation.compound
+// jclass CompoundIndexedAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
+long CompoundIndexedAnimationInterfaceFactory__sinit = 0;
+fn long CompoundIndexedAnimationInterfaceFactory__clinit() {
+	if ((CompoundIndexedAnimationInterfaceFactory__sinit != 0)) {
+		return 0;
+	}
+	CompoundIndexedAnimationInterfaceFactory__sinit = 1;
+	CompoundAnimationInterfaceFactory__clinit();
+	return 0;
+}
+fn long CompoundIndexedAnimationInterfaceFactory__initFields(long this) {
+	return 0;
+}
+fn long CompoundIndexedAnimationInterfaceFactory__init_2(long this, long p_basicAnimationInterfaceFactoryInterfaceArray, long p_animationBehaviorFactory) {
+	long l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray;
+	long l_animationBehaviorFactory = p_animationBehaviorFactory;
+	CompoundAnimationInterfaceFactory__init_2(this, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CompoundIndexedAnimationInterfaceFactory__initFields(this);
+	return 0;
+}
+fn long CompoundIndexedAnimationInterfaceFactory__new_2(long p_basicAnimationInterfaceFactoryInterfaceArray, long p_animationBehaviorFactory) {
+	CompoundIndexedAnimationInterfaceFactory__clinit();
+	long this = jnew(jcid_CompoundIndexedAnimationInterfaceFactory, jsize_CompoundIndexedAnimationInterfaceFactory);
+	CompoundIndexedAnimationInterfaceFactory__init_2(this, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long CompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI(long this, long p_size) {
+	long l_size = p_size;
+	return jr_newArray(l_size);
+}
+fn long CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(long this, long p_animationArray) {
+	long l_animationArray = p_animationArray;
+	return CompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(CompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
+}
+

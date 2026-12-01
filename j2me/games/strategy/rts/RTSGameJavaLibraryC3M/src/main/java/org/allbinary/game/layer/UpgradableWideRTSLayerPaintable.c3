@@ -1,0 +1,66 @@
+// jpackage org.allbinary.game.layer
+// jclass UpgradableWideRTSLayerPaintable extends RTSLayerCompositePaintable
+// jfield UpgradableWideRTSLayerPaintable cost
+long UpgradableWideRTSLayerPaintable__sinit = 0;
+fn long UpgradableWideRTSLayerPaintable__clinit() {
+	if ((UpgradableWideRTSLayerPaintable__sinit != 0)) {
+		return 0;
+	}
+	UpgradableWideRTSLayerPaintable__sinit = 1;
+	RTSLayerCompositePaintable__clinit();
+	return 0;
+}
+fn long UpgradableWideRTSLayerPaintable__initFields(long this) {
+	UpgradableWideRTSLayerPaintable__uset_cost(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long UpgradableWideRTSLayerPaintable__init_1(long this, long p_upgradableRTSLayerHudPaintable) {
+	long l_upgradableRTSLayerHudPaintable = p_upgradableRTSLayerHudPaintable;
+	RTSLayerCompositePaintable__init_1(this, l_upgradableRTSLayerHudPaintable);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	UpgradableWideRTSLayerPaintable__initFields(this);
+	return 0;
+}
+fn long UpgradableWideRTSLayerPaintable__new_1(long p_upgradableRTSLayerHudPaintable) {
+	UpgradableWideRTSLayerPaintable__clinit();
+	long this = jnew(jcid_UpgradableWideRTSLayerPaintable, jsize_UpgradableWideRTSLayerPaintable);
+	UpgradableWideRTSLayerPaintable__init_1(this, p_upgradableRTSLayerHudPaintable);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long UpgradableWideRTSLayerPaintable__m_update_1__pO(long this, long p_rtsLayer) {
+	long l_rtsLayer = p_rtsLayer;
+	RTSLayerCompositePaintable__m_update_1__hO(this, l_rtsLayer);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_setCost_1__hS(this, jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jm_getUpgradeCost_0(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getDownGradeCost_0(this))));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long UpgradableWideRTSLayerPaintable__m_paint_1__pO(long this, long p_graphics) {
+	long l_graphics = p_graphics;
+	jm_drawString_4__hOIII(l_graphics, jm_getCost_0(this), jgetf_textX(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), 0);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long UpgradableWideRTSLayerPaintable__m_setCost_1__pS(long this, long p_cost) {
+	long l_cost = p_cost;
+	UpgradableWideRTSLayerPaintable__uset_cost(this, l_cost);
+	return 0;
+}
+fn long UpgradableWideRTSLayerPaintable__m_getCost_0(long this) {
+	return UpgradableWideRTSLayerPaintable__uget_cost(this);
+}
+

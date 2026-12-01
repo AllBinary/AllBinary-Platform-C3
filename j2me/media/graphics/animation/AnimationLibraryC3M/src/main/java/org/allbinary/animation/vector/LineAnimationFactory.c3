@@ -1,0 +1,43 @@
+// jpackage org.allbinary.animation.vector
+// jclass LineAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
+// jfield LineAnimationFactory basicColor
+long LineAnimationFactory__sinit = 0;
+fn long LineAnimationFactory__clinit() {
+	if ((LineAnimationFactory__sinit != 0)) {
+		return 0;
+	}
+	LineAnimationFactory__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long LineAnimationFactory__initFields(long this) {
+	return 0;
+}
+fn long LineAnimationFactory__init_1(long this, long p_basicColor) {
+	long l_basicColor = p_basicColor;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	LineAnimationFactory__initFields(this);
+	LineAnimationFactory__uset_basicColor(this, l_basicColor);
+	return 0;
+}
+fn long LineAnimationFactory__new_1(long p_basicColor) {
+	LineAnimationFactory__clinit();
+	long this = jnew(jcid_LineAnimationFactory, jsize_LineAnimationFactory);
+	LineAnimationFactory__init_1(this, p_basicColor);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long LineAnimationFactory__m_getInstance_1__pI(long this, long p_instanceId) {
+	long l_instanceId = p_instanceId;
+	return LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this));
+}
+fn long LineAnimationFactory__m_setInitialScale_1__pO(long this, long p_scaleProperties) {
+	long l_scaleProperties = p_scaleProperties;
+	return 0;
+}
+

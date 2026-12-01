@@ -1,0 +1,75 @@
+// jpackage org.allbinary.game.configuration.feature
+// jclass Feature extends Object
+// jfield Feature name
+long Feature__sinit = 0;
+long Feature__sv_hashtable = 0;
+fn long Feature__sget_hashtable() {
+	Feature__clinit();
+	return Feature__sv_hashtable;
+}
+fn long Feature__sset_hashtable(long v) {
+	Feature__clinit();
+	Feature__sv_hashtable = v;
+	return v;
+}
+fn long Feature__clinit() {
+	if ((Feature__sinit != 0)) {
+		return 0;
+	}
+	Feature__sinit = 1;
+	Object__clinit();
+	Feature__sv_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0());
+	return 0;
+}
+fn long Feature__initFields(long this) {
+	return 0;
+}
+fn long Feature__init_1(long this, long p_name) {
+	long l_name = p_name;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	Feature__initFields(this);
+	Feature__uset_name(this, l_name);
+	Feature__s_add_2__hSO(l_name, this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_add_1__hO(ChangedGameFeatureListener__s_getInstance_0(), this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long Feature__new_1(long p_name) {
+	Feature__clinit();
+	long this = jnew(jcid_Feature, jsize_Feature);
+	Feature__init_1(this, p_name);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long Feature__s_getInstance_1__pS(long p_name) {
+	Feature__clinit();
+	long l_name = p_name;
+	return jm_get_1__hS(Feature__sget_hashtable(), l_name);
+}
+fn long Feature__s_add_2__pSO(long p_name, long p_gameFeature) {
+	Feature__clinit();
+	long l_name = p_name;
+	long l_gameFeature = p_gameFeature;
+	jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long Feature__m_toString_0(long this) {
+	return jm_getName_0(this);
+}
+fn long Feature__m_getName_0(long this) {
+	return Feature__uget_name(this);
+}
+

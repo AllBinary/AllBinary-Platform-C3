@@ -1,0 +1,13 @@
+// jpackage org.allbinary.business.context.modules.storefront.statistics.inventory
+// jinterface StoreFrontInventoryStatisticsInterface extends TableMappingInterface
+// jabstract StoreFrontInventoryStatisticsInterface getNumber_0
+// jabstract StoreFrontInventoryStatisticsInterface getTotal_0
+long StoreFrontInventoryStatisticsInterface__sinit = 0;
+fn long StoreFrontInventoryStatisticsInterface__clinit() {
+	if ((StoreFrontInventoryStatisticsInterface__sinit != 0)) {
+		return 0;
+	}
+	StoreFrontInventoryStatisticsInterface__sinit = 1;
+	return 0;
+}
+

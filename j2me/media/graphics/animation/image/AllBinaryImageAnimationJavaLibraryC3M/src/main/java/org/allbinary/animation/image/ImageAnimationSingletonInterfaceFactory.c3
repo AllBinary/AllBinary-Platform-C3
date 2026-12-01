@@ -1,0 +1,35 @@
+// jpackage org.allbinary.animation.image
+// jclass ImageAnimationSingletonInterfaceFactory extends SingletonAnimationInterfaceFactory
+long ImageAnimationSingletonInterfaceFactory__sinit = 0;
+fn long ImageAnimationSingletonInterfaceFactory__clinit() {
+	if ((ImageAnimationSingletonInterfaceFactory__sinit != 0)) {
+		return 0;
+	}
+	ImageAnimationSingletonInterfaceFactory__sinit = 1;
+	SingletonAnimationInterfaceFactory__clinit();
+	return 0;
+}
+fn long ImageAnimationSingletonInterfaceFactory__initFields(long this) {
+	return 0;
+}
+fn long ImageAnimationSingletonInterfaceFactory__init_3(long this, long p_animationInterface, long p_width, long p_height) {
+	long l_animationInterface = p_animationInterface;
+	long l_width = p_width;
+	long l_height = p_height;
+	SingletonAnimationInterfaceFactory__init_1(this, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_animationInterface), AnimationBehavior__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	ImageAnimationSingletonInterfaceFactory__initFields(this);
+	return 0;
+}
+fn long ImageAnimationSingletonInterfaceFactory__new_3(long p_animationInterface, long p_width, long p_height) {
+	ImageAnimationSingletonInterfaceFactory__clinit();
+	long this = jnew(jcid_ImageAnimationSingletonInterfaceFactory, jsize_ImageAnimationSingletonInterfaceFactory);
+	ImageAnimationSingletonInterfaceFactory__init_3(this, p_animationInterface, p_width, p_height);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+

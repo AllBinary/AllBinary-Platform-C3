@@ -1,0 +1,247 @@
+// jpackage org.allbinary.logic.communication.http.request.session
+// jclass WeblisketSession extends Object implements WeblisketSessionInterface
+// jfield WeblisketSession session
+long WeblisketSession__sinit = 0;
+fn long WeblisketSession__clinit() {
+	if ((WeblisketSession__sinit != 0)) {
+		return 0;
+	}
+	WeblisketSession__sinit = 1;
+	Object__clinit();
+	return 0;
+}
+fn long WeblisketSession__initFields(long this) {
+	return 0;
+}
+fn long WeblisketSession__init_2(long this, long p_hashMap, long p_pageContext) {
+	long l_hashMap = p_hashMap;
+	long l_pageContext = p_pageContext;
+	WeblisketSession__init_b_2(this, l_hashMap, jm_getRequest_0(l_pageContext));
+	return 0;
+}
+fn long WeblisketSession__new_2(long p_hashMap, long p_pageContext) {
+	WeblisketSession__clinit();
+	long this = jnew(jcid_WeblisketSession, jsize_WeblisketSession);
+	WeblisketSession__init_2(this, p_hashMap, p_pageContext);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long WeblisketSession__init_b_2(long this, long p_hashMap, long p_httpServletRequest) {
+	long l_hashMap = p_hashMap;
+	long l_httpServletRequest = p_httpServletRequest;
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	WeblisketSession__initFields(this);
+	long l_propertiesHashMap = l_hashMap;
+	long l_request = l_httpServletRequest;
+	WeblisketSession__uset_session(this, jm_getSession_1__hZ(l_request, 1));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	if (jt(jb((jm_getStoreName_0(this) == 0)))) {
+		jm_setStoreName_1__hO(this, jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())));
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	return 0;
+}
+fn long WeblisketSession__new_b_2(long p_hashMap, long p_httpServletRequest) {
+	WeblisketSession__clinit();
+	long this = jnew(jcid_WeblisketSession, jsize_WeblisketSession);
+	WeblisketSession__init_b_2(this, p_hashMap, p_httpServletRequest);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long WeblisketSession__m_getId_0(long this) {
+	return jm_getId_0(WeblisketSession__uget_session(this));
+}
+fn long WeblisketSession__m_setPassword_1__pS(long this, long p_password) {
+	long l_password = p_password;
+	jm_setAttribute_2__hSS(WeblisketSession__uget_session(this), UserData__sget_PASSWORD(), l_password);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long WeblisketSession__m_setUserName_1__pS(long this, long p_userName) {
+	long l_userName = p_userName;
+	jm_setAttribute_2__hSS(WeblisketSession__uget_session(this), UserData__sget_USERNAME(), l_userName);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long WeblisketSession__m_setPaymentMethod_1__pS(long this, long p_value) {
+	long l_value = p_value;
+	jm_setAttribute_2__hSS(WeblisketSession__uget_session(this), jm_toString_0(PaymentGatewayData__sget_NAME()), l_value);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long WeblisketSession__m_setAuthenticated_0(long this) {
+	jm_setAttribute_2__hSS(WeblisketSession__uget_session(this), WeblisketSessionData__sget_AUTHENTICATED(), jgetf_TRUE_STRING(BooleanFactory__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long WeblisketSession__m_setRole_1__pO(long this, long p_aRole) {
+	long l_aRole = p_aRole;
+	jm_setAttribute_2__hSO(WeblisketSession__uget_session(this), jm_toString_0(UserRoleData__sget_NAME()), l_aRole);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long WeblisketSession__m_setAttempts_1__pO(long this, long p_value) {
+	long l_value = p_value;
+	jm_setAttribute_2__hSO(WeblisketSession__uget_session(this), WeblisketSessionData__sget_ATTEMPTS(), l_value);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long WeblisketSession__m_setTimeout_1__pS(long this, long p_value) {
+	long l_value = p_value;
+	jm_setAttribute_2__hUS(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT(), l_value);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long WeblisketSession__m_setStoreName_1__pS(long this, long p_value) {
+	long l_value = p_value;
+	jm_setAttribute_2__hUS(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long WeblisketSession__m_getWebAppPath_0(long this) {
+	return jm_getAttribute_1__hS(WeblisketSession__uget_session(this), GLOBALS2__sget_WEBAPPPATH());
+}
+fn long WeblisketSession__m_getUserName_0(long this) {
+	return jm_getAttribute_1__hS(WeblisketSession__uget_session(this), UserData__sget_USERNAME());
+}
+fn long WeblisketSession__m_getPassword_0(long this) {
+	return jm_getAttribute_1__hS(WeblisketSession__uget_session(this), UserData__sget_PASSWORD());
+}
+fn long WeblisketSession__m_getPaymentMethod_0(long this) {
+	return jm_getAttribute_1__hS(WeblisketSession__uget_session(this), jm_toString_0(PaymentGatewayData__sget_NAME()));
+}
+fn long WeblisketSession__m_getAuthentication_0(long this) {
+	return jm_getAttribute_1__hS(WeblisketSession__uget_session(this), WeblisketSessionData__sget_AUTHENTICATED());
+}
+fn long WeblisketSession__m_getAttempts_0(long this) {
+	return jm_getAttribute_1__hS(WeblisketSession__uget_session(this), WeblisketSessionData__sget_ATTEMPTS());
+}
+fn long WeblisketSession__m_getTimeout_0(long this) {
+	return jm_getAttribute_1__hU(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT());
+}
+fn long WeblisketSession__m_getStoreName_0(long this) {
+	return jm_getAttribute_1__hU(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()));
+}
+fn long WeblisketSession__m_getRole_0(long this) {
+	long l_userRole = jm_getAttribute_1__hS(WeblisketSession__uget_session(this), jm_toString_0(UserRoleData__sget_NAME()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	if (jt(jb((l_userRole != 0)))) {
+		return UserRoleB__s_getRole_1__hU(jm_getRole_0(jm_getBasicUserRole_0(l_userRole)));
+	} else {
+		return 0;
+	}
+	return 0;
+}
+fn long WeblisketSession__m_getOrder_0(long this) {
+	long l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hO(jm_getStoreName_0(this));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_basketName = jm_getBasketName_0(l_storeFrontInterface);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	if (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_basketName)))) {
+		long l_orderInterface = jm_getAttribute_1__hS(WeblisketSession__uget_session(this), l_basketName);
+		if ((jexc != 0)) {
+			return 0;
+		}
+		if (jt(jb((l_orderInterface == 0)))) {
+			l_orderInterface = Order__new_1(Basket__new_0());
+			if ((jexc != 0)) {
+				return 0;
+			}
+		}
+		jm_setAttribute_2__hSO(WeblisketSession__uget_session(this), l_basketName, l_orderInterface);
+		if ((jexc != 0)) {
+			return 0;
+		}
+		return l_orderInterface;
+	} else {
+		jthrow(Exception__new_1(jr_str("Basket Name Not Found")));
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	return 0;
+}
+fn long WeblisketSession__m_setAuthenticated_1__pZ(long this, long p_value) {
+	long l_value = p_value;
+	jm_setAttribute_2__hSS(WeblisketSession__uget_session(this), WeblisketSessionData__sget_AUTHENTICATED(), jgetf_FALSE_STRING(BooleanFactory__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long WeblisketSession__m_clear_0(long this) {
+	jm_removeAttribute_1__hS(WeblisketSession__uget_session(this), WeblisketSessionData__sget_AUTHENTICATED());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_removeAttribute_1__hU(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_removeAttribute_1__hS(WeblisketSession__uget_session(this), jm_toString_0(UserRoleData__sget_NAME()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	jm_removeAttribute_1__hS(WeblisketSession__uget_session(this), UserData__sget_USERNAME());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long WeblisketSession__m_getCreationTime_0(long this) {
+	return jm_getCreationTime_0(WeblisketSession__uget_session(this));
+}
+fn long WeblisketSession__m_getLastAccessedTime_0(long this) {
+	return jm_getLastAccessedTime_0(WeblisketSession__uget_session(this));
+}
+fn long WeblisketSession__m_removeBasket_0(long this) {
+	long l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hO(jm_getStoreName_0(this));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	long l_basketName = jm_getBasketName_0(l_storeFrontInterface);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	if (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_basketName)))) {
+		jm_removeAttribute_1__hS(WeblisketSession__uget_session(this), l_basketName);
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	return 0;
+}
+

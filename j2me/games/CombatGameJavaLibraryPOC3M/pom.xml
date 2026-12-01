@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMC3</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMC3</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryC3M</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryC3M</module>
+
+        <module>../../../physics/MovementJavaLibraryC3M</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryC3M</module>
+        <module>../../games/PickupGameJavaLibraryC3M</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryC3M</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryC3M</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryC3M</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryC3M</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryC3M</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryC3M</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryC3M</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryC3M</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryC3M</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryC3M</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryC3M</module>
+        <module>../../games/GameScoresBaseHTMLLibraryC3M</module>
+        <module>../../games/GameScoresBaseJ2MELibraryC3M</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryC3M</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryC3M</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryC3M</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryC3M</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryC3M</module>
+        <module>../../games/CollisionLibraryC3M</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryC3M</module>
+
+        <module>../../games/PickupLayerJavaLibraryC3M</module>
+
+        <module>../../games/DamageGameJavaLibraryC3M</module>
+        <module>../../games/DropJavaLibraryC3M</module>
+        <module>../../games/WeaponLayerJavaLibraryC3M</module>
+
+        <module>../../games/CombatGameJavaLibraryC3M</module>
+        <module>../../games/LifeJavaLibraryC3M</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryC3M</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryC3M</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryC3M</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryC3M</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryC3M</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryC3M</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryC3M</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryC3M</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackC3P</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workc3/j2me/games/strategy/rts/RTSGameJavaLibraryC3P</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryC3P</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryC3M</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryC3M</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryC3M</module>
+
+        <module>../../input/TrackingEventJavaLibraryC3M</module>
+        <module>../../../game/behavior/BehaviorLibraryC3P</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryC3P</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryC3M</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryC3M</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryC3M</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryC3M</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

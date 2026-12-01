@@ -1,0 +1,56 @@
+// jpackage org.allbinary.graphics.canvas.transition.progress
+// jclass ProgressCanvasFactory extends Object
+long ProgressCanvasFactory__sinit = 0;
+long ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN = 0;
+fn long ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN() {
+	ProgressCanvasFactory__clinit();
+	return ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN;
+}
+fn long ProgressCanvasFactory__sset_PROGRESS_FORM_SCREEN(long v) {
+	ProgressCanvasFactory__clinit();
+	ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN = v;
+	return v;
+}
+fn long ProgressCanvasFactory__clinit() {
+	if ((ProgressCanvasFactory__sinit != 0)) {
+		return 0;
+	}
+	ProgressCanvasFactory__sinit = 1;
+	Object__clinit();
+	ProgressCanvasFactory__sv_PROGRESS_FORM_SCREEN = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+	return 0;
+}
+fn long ProgressCanvasFactory__initFields(long this) {
+	return 0;
+}
+fn long ProgressCanvasFactory__init_0(long this) {
+	Object__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return ProgressCanvasFactory__initFields(this);
+}
+fn long ProgressCanvasFactory__new_0() {
+	ProgressCanvasFactory__clinit();
+	long this = jnew(jcid_ProgressCanvasFactory, jsize_ProgressCanvasFactory);
+	ProgressCanvasFactory__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long ProgressCanvasFactory__s_getInstance_0() {
+	ProgressCanvasFactory__clinit();
+	if (jt(jb((ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+		ProgressCanvasFactory__sset_PROGRESS_FORM_SCREEN(LazyProgressCanvas__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	return ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN();
+}
+fn long ProgressCanvasFactory__s_getLazyInstance_0() {
+	ProgressCanvasFactory__clinit();
+	return ProgressCanvasFactory__s_getInstance_0();
+}
+

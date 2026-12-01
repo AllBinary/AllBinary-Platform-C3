@@ -1,0 +1,42 @@
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass StoreAppClientInformation extends AbeClientInformation implements LongArrayIdentifierInterface
+// jfield StoreAppClientInformation longArrayIdentifier
+long StoreAppClientInformation__sinit = 0;
+fn long StoreAppClientInformation__clinit() {
+	if ((StoreAppClientInformation__sinit != 0)) {
+		return 0;
+	}
+	StoreAppClientInformation__sinit = 1;
+	AbeClientInformation__clinit();
+	return 0;
+}
+fn long StoreAppClientInformation__initFields(long this) {
+	return 0;
+}
+fn long StoreAppClientInformation__init_5(long this, long p_name, long p_version, long p_specialName, long p_shortName, long p_longArrayIdentifier) {
+	long l_name = p_name;
+	long l_version = p_version;
+	long l_specialName = p_specialName;
+	long l_shortName = p_shortName;
+	long l_longArrayIdentifier = p_longArrayIdentifier;
+	AbeClientInformation__init_4(this, l_name, l_version, l_specialName, l_shortName);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	StoreAppClientInformation__initFields(this);
+	StoreAppClientInformation__uset_longArrayIdentifier(this, l_longArrayIdentifier);
+	return 0;
+}
+fn long StoreAppClientInformation__new_5(long p_name, long p_version, long p_specialName, long p_shortName, long p_longArrayIdentifier) {
+	StoreAppClientInformation__clinit();
+	long this = jnew(jcid_StoreAppClientInformation, jsize_StoreAppClientInformation);
+	StoreAppClientInformation__init_5(this, p_name, p_version, p_specialName, p_shortName, p_longArrayIdentifier);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long StoreAppClientInformation__m_getLongArrayIdentifier_0(long this) {
+	return StoreAppClientInformation__uget_longArrayIdentifier(this);
+}
+

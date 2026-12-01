@@ -1,0 +1,36 @@
+// jpackage org.allbinary.graphics.form.item.validation
+// jclass PasswordValidator extends TextFieldItemValidator
+long PasswordValidator__sinit = 0;
+fn long PasswordValidator__clinit() {
+	if ((PasswordValidator__sinit != 0)) {
+		return 0;
+	}
+	PasswordValidator__sinit = 1;
+	TextFieldItemValidator__clinit();
+	return 0;
+}
+fn long PasswordValidator__initFields(long this) {
+	return 0;
+}
+fn long PasswordValidator__init_4(long this, long p_textFieldItem, long p_min, long p_max, long p_allowOnEmpty) {
+	long l_textFieldItem = p_textFieldItem;
+	long l_min = p_min;
+	long l_max = p_max;
+	long l_allowOnEmpty = p_allowOnEmpty;
+	TextFieldItemValidator__init_4(this, l_textFieldItem, l_min, l_max, l_allowOnEmpty);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	PasswordValidator__initFields(this);
+	return 0;
+}
+fn long PasswordValidator__new_4(long p_textFieldItem, long p_min, long p_max, long p_allowOnEmpty) {
+	PasswordValidator__clinit();
+	long this = jnew(jcid_PasswordValidator, jsize_PasswordValidator);
+	PasswordValidator__init_4(this, p_textFieldItem, p_min, p_max, p_allowOnEmpty);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+

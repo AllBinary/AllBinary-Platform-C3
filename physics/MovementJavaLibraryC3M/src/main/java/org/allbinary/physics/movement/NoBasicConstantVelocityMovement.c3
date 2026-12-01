@@ -1,0 +1,36 @@
+// jpackage org.allbinary.physics.movement
+// jclass NoBasicConstantVelocityMovement extends BasicConstantVelocityMovement
+long NoBasicConstantVelocityMovement__sinit = 0;
+fn long NoBasicConstantVelocityMovement__clinit() {
+	if ((NoBasicConstantVelocityMovement__sinit != 0)) {
+		return 0;
+	}
+	NoBasicConstantVelocityMovement__sinit = 1;
+	BasicConstantVelocityMovement__clinit();
+	return 0;
+}
+fn long NoBasicConstantVelocityMovement__initFields(long this) {
+	return 0;
+}
+fn long NoBasicConstantVelocityMovement__init_0(long this) {
+	BasicConstantVelocityMovement__init_2(this, BasicDecimal__sget_ZERO_BIGDECIMAL(), BasicVelocityProperties__new_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	NoBasicConstantVelocityMovement__initFields(this);
+	return 0;
+}
+fn long NoBasicConstantVelocityMovement__new_0() {
+	NoBasicConstantVelocityMovement__clinit();
+	long this = jnew(jcid_NoBasicConstantVelocityMovement, jsize_NoBasicConstantVelocityMovement);
+	NoBasicConstantVelocityMovement__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long NoBasicConstantVelocityMovement__m_process_1__pO(long this, long p_layer) {
+	long l_layer = p_layer;
+	return 0;
+}
+

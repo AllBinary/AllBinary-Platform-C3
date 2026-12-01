@@ -1,0 +1,62 @@
+// jpackage org.allbinary.game.configuration.event
+// jclass GameInitializedEvent extends AllBinaryEventObject
+// jfield GameInitializedEvent resourceLoadingLevel level
+long GameInitializedEvent__sinit = 0;
+fn long GameInitializedEvent__clinit() {
+	if ((GameInitializedEvent__sinit != 0)) {
+		return 0;
+	}
+	GameInitializedEvent__sinit = 1;
+	AllBinaryEventObject__clinit();
+	return 0;
+}
+fn long GameInitializedEvent__initFields(long this) {
+	GameInitializedEvent__uset_resourceLoadingLevel(this, jgetf_LEVEL(ResourceLoadingLevelFactory__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long GameInitializedEvent__init_1(long this, long p_anyType) {
+	long l_anyType = p_anyType;
+	AllBinaryEventObject__init_1(this, l_anyType);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	GameInitializedEvent__initFields(this);
+	return 0;
+}
+fn long GameInitializedEvent__new_1(long p_anyType) {
+	GameInitializedEvent__clinit();
+	long this = jnew(jcid_GameInitializedEvent, jsize_GameInitializedEvent);
+	GameInitializedEvent__init_1(this, p_anyType);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long GameInitializedEvent__m_setLevel_1__pI(long this, long p_level) {
+	long l_level = p_level;
+	GameInitializedEvent__uset_level(this, l_level);
+	GameInitializedEvent__uset_resourceLoadingLevel(this, jgetf_LEVEL(ResourceLoadingLevelFactory__s_getInstance_0()));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long GameInitializedEvent__m_getLevel_0(long this) {
+	return GameInitializedEvent__uget_level(this);
+}
+fn long GameInitializedEvent__m_setResourceLoadingLevel_1__pO(long this, long p_resourceLoadingLevel) {
+	long l_resourceLoadingLevel = p_resourceLoadingLevel;
+	GameInitializedEvent__uset_resourceLoadingLevel(this, l_resourceLoadingLevel);
+	GameInitializedEvent__uset_level(this, jm_getLevel_0(GameInitializedEvent__uget_resourceLoadingLevel(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long GameInitializedEvent__m_getResourceLoadingLevel_0(long this) {
+	return GameInitializedEvent__uget_resourceLoadingLevel(this);
+}
+

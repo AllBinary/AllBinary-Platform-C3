@@ -1,0 +1,53 @@
+// jpackage org.allbinary.animation.image
+// jclass RightToLeftImageAnimationFactory extends BaseImageAnimationFactory
+long RightToLeftImageAnimationFactory__sinit = 0;
+fn long RightToLeftImageAnimationFactory__clinit() {
+	if ((RightToLeftImageAnimationFactory__sinit != 0)) {
+		return 0;
+	}
+	RightToLeftImageAnimationFactory__sinit = 1;
+	BaseImageAnimationFactory__clinit();
+	return 0;
+}
+fn long RightToLeftImageAnimationFactory__initFields(long this) {
+	return 0;
+}
+fn long RightToLeftImageAnimationFactory__init_4(long this, long p_image, long p_dx, long p_dy, long p_animationBehaviorFactory) {
+	long l_image = p_image;
+	long l_dx = p_dx;
+	long l_dy = p_dy;
+	long l_animationBehaviorFactory = p_animationBehaviorFactory;
+	BaseImageAnimationFactory__init_7(this, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jm_getWidth_0(l_image), jm_getHeight_0(l_image), l_dx, l_dy, l_animationBehaviorFactory);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	RightToLeftImageAnimationFactory__initFields(this);
+	return 0;
+}
+fn long RightToLeftImageAnimationFactory__new_4(long p_image, long p_dx, long p_dy, long p_animationBehaviorFactory) {
+	RightToLeftImageAnimationFactory__clinit();
+	long this = jnew(jcid_RightToLeftImageAnimationFactory, jsize_RightToLeftImageAnimationFactory);
+	RightToLeftImageAnimationFactory__init_4(this, p_image, p_dx, p_dy, p_animationBehaviorFactory);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long RightToLeftImageAnimationFactory__m_getInstance_1__pI(long this, long p_instanceId) {
+	long l_instanceId = p_instanceId;
+	long l_scaledImage = jm_createImage_5__hUIIII(RightToLeftImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(RightToLeftImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(RightToLeftImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(RightToLeftImageAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(RightToLeftImageAnimationFactory__uget_scaleProperties(this)));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	if (jt(jb((jt(jb((jgetf_dx(RightToLeftImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0))) || jt(jb((jgetf_dy(RightToLeftImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0))))))) {
+		jm_processAdjust_1__hO(RightToLeftImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), this);
+		if ((jexc != 0)) {
+			return 0;
+		}
+		return AdjustedRightToLeftImageAnimation__new_4(l_scaledImage, jgetf_dx(RightToLeftImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(RightToLeftImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(RightToLeftImageAnimationFactory__uget_animationBehaviorFactory(this)));
+	} else {
+		return RightToLeftImageAnimation__new_2(l_scaledImage, jm_getOrCreateInstance_0(RightToLeftImageAnimationFactory__uget_animationBehaviorFactory(this)));
+	}
+	return 0;
+}
+

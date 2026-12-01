@@ -1,0 +1,53 @@
+// jpackage org.allbinary.input.motion.touch.action
+// jclass DownTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+long DownTouchInputToGameKeyEventAction__sinit = 0;
+long DownTouchInputToGameKeyEventAction__sv_instance = 0;
+fn long DownTouchInputToGameKeyEventAction__sget_instance() {
+	DownTouchInputToGameKeyEventAction__clinit();
+	return DownTouchInputToGameKeyEventAction__sv_instance;
+}
+fn long DownTouchInputToGameKeyEventAction__sset_instance(long v) {
+	DownTouchInputToGameKeyEventAction__clinit();
+	DownTouchInputToGameKeyEventAction__sv_instance = v;
+	return v;
+}
+fn long DownTouchInputToGameKeyEventAction__clinit() {
+	if ((DownTouchInputToGameKeyEventAction__sinit != 0)) {
+		return 0;
+	}
+	DownTouchInputToGameKeyEventAction__sinit = 1;
+	GameKeyCompleteMotionGestureInputEvent__clinit();
+	DownTouchInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+	return 0;
+}
+fn long DownTouchInputToGameKeyEventAction__initFields(long this) {
+	return 0;
+}
+fn long DownTouchInputToGameKeyEventAction__s_getInstance_0() {
+	DownTouchInputToGameKeyEventAction__clinit();
+	if (jt(jb((DownTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
+		DownTouchInputToGameKeyEventAction__sset_instance(DownTouchInputToGameKeyEventAction__new_0());
+		if ((jexc != 0)) {
+			return 0;
+		}
+	}
+	return DownTouchInputToGameKeyEventAction__sget_instance();
+}
+fn long DownTouchInputToGameKeyEventAction__init_0(long this) {
+	GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str("Down Action"), jgetf_DOWN(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	DownTouchInputToGameKeyEventAction__initFields(this);
+	return 0;
+}
+fn long DownTouchInputToGameKeyEventAction__new_0() {
+	DownTouchInputToGameKeyEventAction__clinit();
+	long this = jnew(jcid_DownTouchInputToGameKeyEventAction, jsize_DownTouchInputToGameKeyEventAction);
+	DownTouchInputToGameKeyEventAction__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+

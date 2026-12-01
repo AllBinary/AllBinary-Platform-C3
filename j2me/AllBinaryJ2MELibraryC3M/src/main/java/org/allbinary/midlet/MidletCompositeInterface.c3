@@ -1,0 +1,14 @@
+// jpackage org.allbinary.midlet
+// jinterface MidletCompositeInterface
+// jabstract MidletCompositeInterface setMidlet_1
+// jabstract MidletCompositeInterface getMidlet_0
+// jabstract MidletCompositeInterface getDisplayable_0
+long MidletCompositeInterface__sinit = 0;
+fn long MidletCompositeInterface__clinit() {
+	if ((MidletCompositeInterface__sinit != 0)) {
+		return 0;
+	}
+	MidletCompositeInterface__sinit = 1;
+	return 0;
+}
+

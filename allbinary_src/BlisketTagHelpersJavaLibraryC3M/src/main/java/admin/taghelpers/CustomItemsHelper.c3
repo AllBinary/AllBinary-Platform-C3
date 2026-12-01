@@ -1,0 +1,169 @@
+// jpackage admin.taghelpers
+// jclass CustomItemsHelper extends BasicTable
+// jfield CustomItemsHelper logUtil portion
+long CustomItemsHelper__sinit = 0;
+fn long CustomItemsHelper__clinit() {
+	if ((CustomItemsHelper__sinit != 0)) {
+		return 0;
+	}
+	CustomItemsHelper__sinit = 1;
+	BasicTable__clinit();
+	return 0;
+}
+fn long CustomItemsHelper__initFields(long this) {
+	CustomItemsHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CustomItemsHelper__init_2(long this, long p_hashMap, long p_pageContext) {
+	long l_hashMap = p_hashMap;
+	long l_pageContext = p_pageContext;
+	BasicTable__init_0(this);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	CustomItemsHelper__initFields(this);
+	CustomItemsHelper__uset_portion(this, Portion__new_1(l_hashMap));
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CustomItemsHelper__new_2(long p_hashMap, long p_pageContext) {
+	CustomItemsHelper__clinit();
+	long this = jnew(jcid_CustomItemsHelper, jsize_CustomItemsHelper);
+	CustomItemsHelper__init_2(this, p_hashMap, p_pageContext);
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return this;
+}
+fn long CustomItemsHelper__m_create_0(long this) {
+	while (true) {
+		long l_success = jm_createTable_0(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()));
+		if ((jexc != 0)) {
+			break;
+		}
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_putF_3__hSOS(CustomItemsHelper__uget_logUtil(this), l_success, this, jr_str("create()"));
+			if ((jexc != 0)) {
+				break;
+			}
+		}
+		return l_success;
+	}
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		long l_e = jexc;
+		jexc = 0;
+		long l_error = jr_str("Failed to create table");
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_put_4__hSOSU(CustomItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomItemsHelper__uget_commonStrings(this)), this, jr_str("create()"), l_e);
+			if ((jexc != 0)) {
+				return 0;
+			}
+		}
+		return l_error;
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CustomItemsHelper__m_drop_0(long this) {
+	while (true) {
+		long l_success = jm_dropTable_0(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()));
+		if ((jexc != 0)) {
+			break;
+		}
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_putF_3__hSOS(CustomItemsHelper__uget_logUtil(this), l_success, this, jgetf_DROP(CustomItemsHelper__uget_commonStrings(this)));
+			if ((jexc != 0)) {
+				break;
+			}
+		}
+		return l_success;
+	}
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		long l_e = jexc;
+		jexc = 0;
+		long l_error = jr_str("Failed to drop pricing tables");
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_put_4__hSOSU(CustomItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomItemsHelper__uget_commonStrings(this)), this, jgetf_DROP(CustomItemsHelper__uget_commonStrings(this)), l_e);
+			if ((jexc != 0)) {
+				return 0;
+			}
+		}
+		return l_error;
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CustomItemsHelper__m_restore_0(long this) {
+	while (true) {
+		long l_success = jr_str("Restore Successful");
+		long l_result = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), CustomItemsHelper__uget_portion(this));
+		if ((jexc != 0)) {
+			break;
+		}
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_putF_3__hSOS(CustomItemsHelper__uget_logUtil(this), l_success, this, jr_str("restore()"));
+			if ((jexc != 0)) {
+				break;
+			}
+		}
+		return l_result;
+	}
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		long l_e = jexc;
+		jexc = 0;
+		long l_error = jr_str("Failed to restore backup");
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_put_4__hSOSU(CustomItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomItemsHelper__uget_commonStrings(this)), this, jr_str("restore()"), l_e);
+			if ((jexc != 0)) {
+				return 0;
+			}
+		}
+		return l_error;
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+fn long CustomItemsHelper__m_backup_0(long this) {
+	while (true) {
+		long l_success = jr_str("Backup Successful");
+		long l_result = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()));
+		if ((jexc != 0)) {
+			break;
+		}
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_putF_3__hSOS(CustomItemsHelper__uget_logUtil(this), l_success, this, jr_str("backup()"));
+			if ((jexc != 0)) {
+				break;
+			}
+		}
+		return l_result;
+	}
+	if (((jexc != 0) && (jr_catch(jcid_Exception)))) {
+		long l_e = jexc;
+		jexc = 0;
+		long l_error = jr_str("Failed to make backup");
+		if (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())))) {
+			jm_put_4__hSOSU(CustomItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomItemsHelper__uget_commonStrings(this)), this, jr_str("backup()"), l_e);
+			if ((jexc != 0)) {
+				return 0;
+			}
+		}
+		return l_error;
+	}
+	if ((jexc != 0)) {
+		return 0;
+	}
+	return 0;
+}
+

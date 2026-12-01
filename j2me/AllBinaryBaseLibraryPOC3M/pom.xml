@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMC3</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMC3</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryC3M</module>
+        <module>../TempBaseJavaLibraryC3M</module>
+        
+        <module>../../allbinary_src/LogC3M</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcC3M</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryC3M</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryC3M</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryC3M</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryC3M</module>
+
+        <module>../ExceptionHTMLJavaLibraryC3M</module>
+        <module>../J2MEExceptionLibraryC3M</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryC3M</module>
+        <module>../J2MEUtilJavaLibraryC3M</module>
+        <module>../J2MEColorJavaLibraryC3M</module>
+        <module>../EventJ2MELibraryC3M</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryC3M</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryC3M</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryC3M</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryC3M</module>-->
+        <module>../logging/LoggingNoneC3M</module>
+        <module>../logging/LoggingJ2MEAllC3M</module>
+        <module>../logging/LoggingJ2MEExceptionC3M</module>
+        <!--<module>../logging/LoggingAndroidAllC3M</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionC3M</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryC3M</module>
+        
+        <module>../lib/BaseMathLibraryC3M</module>
+        <module>../lib/BasicMathLibraryC3M</module>
+        
+        <module>../../allbinary_src/ThreadLibraryC3M</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryC3M</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryC3M</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryC3M</module>
+        <module>../time/TimeJavaLibraryC3M</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryC3M</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryC3M</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryC3M</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryC3M</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryC3M</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOC3M</module>
+
+        <module>../lib/TrigBaseLibraryC3M</module>
+
+    </modules>
+
+</project>
+
