@@ -1,101 +1,75 @@
+// Generated Code Do Not Modify
 // jpackage org.allbinary.logic.math.permutations
+
 // jclass IntPermutationVisitor extends Visitor
 // jfield IntPermutationVisitor data stringBuilder
 long IntPermutationVisitor__sinit = 0;
 fn long IntPermutationVisitor__clinit() {
-	if ((IntPermutationVisitor__sinit != 0)) {
-		return 0;
-	}
-	IntPermutationVisitor__sinit = 1;
-	Visitor__clinit();
-	return 0;
+    if (IntPermutationVisitor__sinit != 0) { return 0; }
+    IntPermutationVisitor__sinit = 1;
+    Visitor__clinit();
+    return 0;
 }
 fn long IntPermutationVisitor__initFields(long this) {
-	IntPermutationVisitor__uset_stringBuilder(this, StringMaker__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    IntPermutationVisitor__uset_stringBuilder(this, StringMaker__new_0());
+    if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long IntPermutationVisitor__init_1(long this, long p_data) {
-	long l_data = p_data;
-	Visitor__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	IntPermutationVisitor__initFields(this);
-	IntPermutationVisitor__uset_data(this, l_data);
-	return 0;
+    long l_data = p_data;
+    Visitor__init_0(this);
+    if (jexc != 0) { return 0; }
+    IntPermutationVisitor__initFields(this);
+        IntPermutationVisitor__uset_data(this, l_data);
+    return 0;
 }
 fn long IntPermutationVisitor__new_1(long p_data) {
-	IntPermutationVisitor__clinit();
-	long this = jnew(jcid_IntPermutationVisitor, jsize_IntPermutationVisitor);
-	IntPermutationVisitor__init_1(this, p_data);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    IntPermutationVisitor__clinit();
+    long this = jnew(jcid_IntPermutationVisitor, jsize_IntPermutationVisitor);
+    IntPermutationVisitor__init_1(this, p_data);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long IntPermutationVisitor__m_visit_1__pO(long this, long p_anyType) {
-	long l_anyType = p_anyType;
-	jm_delete_2__hII(IntPermutationVisitor__uget_stringBuilder(this), 0, jm_length_0(IntPermutationVisitor__uget_stringBuilder(this)));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_print_2__hAO(this, IntPermutationVisitor__uget_data(this), IntPermutationVisitor__uget_stringBuilder(this));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    long l_anyType = p_anyType;
+        jm_delete_2__hII(IntPermutationVisitor__uget_stringBuilder(this), 0, jm_length_0(IntPermutationVisitor__uget_stringBuilder(this)));
+        if (jexc != 0) { return 0; }
+        jm_print_2__hAO(this, IntPermutationVisitor__uget_data(this), IntPermutationVisitor__uget_stringBuilder(this));
+        if (jexc != 0) { return 0; }
+        return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
 }
 fn long IntPermutationVisitor__m_print_1__pA(long this, long p_data) {
-	long l_data = p_data;
-	long l_stringBuilder = StringMaker__new_0();
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_print_2__hAO(this, l_data, l_stringBuilder);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_data = p_data;
+        long l_stringBuilder = StringMaker__new_0();
+        if (jexc != 0) { return 0; }
+        jm_print_2__hAO(this, l_data, l_stringBuilder);
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long IntPermutationVisitor__m_print_2__pAO(long this, long p_data, long p_stringBuilder) {
-	long l_data = p_data;
-	long l_stringBuilder = p_stringBuilder;
-	long l_commonSeps = CommonSeps__s_getInstance_0();
-	if ((jexc != 0)) {
-		return 0;
-	}
-	long l_size = jr_alen(l_data);
-	{
-		long l_i = 0;
-		bool jfirst_N67422 = true;
-		while (true) {
-			if ((!jfirst_N67422)) {
-				l_i = ji((l_i + 1));
-			}
-			jfirst_N67422 = false;
-			if ((!jt(jb((l_i < l_size))))) {
-				break;
-			}
-			jm_appendint_1__hI(l_stringBuilder, jr_aget(l_data, l_i));
-			if ((jexc != 0)) {
-				break;
-			}
-			jm_append_1__hS(l_stringBuilder, jgetf_SPACE(l_commonSeps));
-			if ((jexc != 0)) {
-				break;
-			}
-		}
-	}
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jr_println(jm_toString_0(l_stringBuilder));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_data = p_data;
+    long l_stringBuilder = p_stringBuilder;
+        long l_commonSeps = CommonSeps__s_getInstance_0();
+        if (jexc != 0) { return 0; }
+        long l_size = jr_alen(l_data);
+        {
+            long l_i = 0;
+            bool jfirst_N67422 = true;
+            while (true) {
+                if (!jfirst_N67422) {
+                    l_i = ji(l_i + 1);
+                }
+                jfirst_N67422 = false;
+                if (!jt(jb(l_i < l_size))) { break; }
+            jm_appendint_1__hI(l_stringBuilder, jr_aget(l_data, l_i));
+            if (jexc != 0) { break; }
+            jm_append_1__hS(l_stringBuilder, jgetf_SPACE(l_commonSeps));
+            if (jexc != 0) { break; }
+            }
+        }
+        if (jexc != 0) { return 0; }
+        jr_println(jm_toString_0(l_stringBuilder));
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 

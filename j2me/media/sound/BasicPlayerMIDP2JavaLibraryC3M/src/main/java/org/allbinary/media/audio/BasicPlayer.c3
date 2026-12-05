@@ -1,149 +1,143 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.media.audio
+
 // jclass BasicPlayer extends Object implements Player TimeBaseInterface Controllable2
 // jfield BasicPlayer listenersList timeBase stateP loopCountP
 long BasicPlayer__sinit = 0;
 long BasicPlayer__sv_CONTROL_TYPE = 0;
 fn long BasicPlayer__sget_CONTROL_TYPE() {
-	BasicPlayer__clinit();
-	return BasicPlayer__sv_CONTROL_TYPE;
+    BasicPlayer__clinit();
+    return BasicPlayer__sv_CONTROL_TYPE;
 }
 fn long BasicPlayer__sset_CONTROL_TYPE(long v) {
-	BasicPlayer__clinit();
-	BasicPlayer__sv_CONTROL_TYPE = v;
-	return v;
+    BasicPlayer__clinit();
+    BasicPlayer__sv_CONTROL_TYPE = v;
+    return v;
 }
 fn long BasicPlayer__clinit() {
-	if ((BasicPlayer__sinit != 0)) {
-		return 0;
-	}
-	BasicPlayer__sinit = 1;
-	Object__clinit();
-	BasicPlayer__sv_CONTROL_TYPE = jr_str("ToneControl");
-	return 0;
+    if (BasicPlayer__sinit != 0) { return 0; }
+    BasicPlayer__sinit = 1;
+    Object__clinit();
+    BasicPlayer__sv_CONTROL_TYPE = jr_str("ToneControl");
+    return 0;
 }
 fn long BasicPlayer__initFields(long this) {
-	BasicPlayer__uset_listenersList(this, BasicArrayListD__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    BasicPlayer__uset_listenersList(this, BasicArrayListD__new_0());
+    if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long BasicPlayer__init_0(long this) {
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	BasicPlayer__initFields(this);
-	jm_setLoopCount_1__hI(this, 0);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_setState_1__hI(this, Player__sget_UNREALIZED());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    BasicPlayer__initFields(this);
+        jm_setLoopCount_1__hI(this, 0);
+        if (jexc != 0) { return 0; }
+        jm_setState_1__hI(this, Player__sget_UNREALIZED());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long BasicPlayer__new_0() {
-	BasicPlayer__clinit();
-	long this = jnew(jcid_BasicPlayer, jsize_BasicPlayer);
-	BasicPlayer__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    BasicPlayer__clinit();
+    long this = jnew(jcid_BasicPlayer, jsize_BasicPlayer);
+    BasicPlayer__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long BasicPlayer__m_getContentType_0(long this) {
-	return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
 }
 fn long BasicPlayer__m_getControl_1__pS(long this, long p_controlType) {
-	long l_controlType = p_controlType;
-	return NullControl__new_0();
+    long l_controlType = p_controlType;
+        return NullControl__new_0();
 }
 fn long BasicPlayer__m_getControls_0(long this) {
-	return jr_newArray(0);
+        return jr_newArray(0);
 }
 fn long BasicPlayer__m_close_0(long this) {
-	return 0;
+    return 0;
 }
 fn long BasicPlayer__m_addPlayerListener_1__pO(long this, long p_playerListener) {
-	long l_playerListener = p_playerListener;
-	if (jt(jnot(jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)))) {
-		jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
-		if ((jexc != 0)) {
-			return 0;
-		}
-	}
-	return 0;
+    long l_playerListener = p_playerListener;
+        if (jt(jnot(jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)))) {
+            jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
+            if (jexc != 0) { return 0; }
+        }
+    return 0;
 }
 fn long BasicPlayer__m_removePlayerListener_1__pO(long this, long p_playerListener) {
-	long l_playerListener = p_playerListener;
-	jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_playerListener = p_playerListener;
+        jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long BasicPlayer__m_getState_0(long this) {
-	return BasicPlayer__uget_stateP(this);
+        return BasicPlayer__uget_stateP(this);
 }
 fn long BasicPlayer__m_setState_1__pI(long this, long p_state) {
-	long l_state = p_state;
-	BasicPlayer__uset_stateP(this, l_state);
-	return 0;
+    long l_state = p_state;
+        BasicPlayer__uset_stateP(this, l_state);
+    return 0;
 }
 fn long BasicPlayer__m_getDuration_0(long this) {
-	return 0;
+        return 0;
 }
 fn long BasicPlayer__m_getMediaTime_0(long this) {
-	return 0;
+        return 0;
 }
 fn long BasicPlayer__m_getTimeBase_0(long this) {
-	return BasicPlayer__uget_timeBase(this);
+        return BasicPlayer__uget_timeBase(this);
 }
 fn long BasicPlayer__m_setTimeBase_1__pO(long this, long p_timeBase) {
-	long l_timeBase = p_timeBase;
-	BasicPlayer__uset_timeBase(this, l_timeBase);
-	return 0;
+    long l_timeBase = p_timeBase;
+        BasicPlayer__uset_timeBase(this, l_timeBase);
+    return 0;
 }
 fn long BasicPlayer__m_deallocate_0(long this) {
-	return 0;
+    return 0;
 }
 fn long BasicPlayer__m_prefetch_0(long this) {
-	return 0;
+    return 0;
 }
 fn long BasicPlayer__m_realize_0(long this) {
-	return 0;
+    return 0;
 }
 fn long BasicPlayer__m_setLoopCount_1__pI(long this, long p_count) {
-	long l_count = p_count;
-	BasicPlayer__uset_loopCountP(this, l_count);
-	return 0;
+    long l_count = p_count;
+        BasicPlayer__uset_loopCountP(this, l_count);
+    return 0;
 }
 fn long BasicPlayer__m_getLoopCount_0(long this) {
-	return BasicPlayer__uget_loopCountP(this);
+        return BasicPlayer__uget_loopCountP(this);
 }
 fn long BasicPlayer__m_setMediaTime_1__pL(long this, long p_now) {
-	long l_now = p_now;
-	return 0;
+    long l_now = p_now;
+        return 0;
 }
 fn long BasicPlayer__m_start_0(long this) {
-	jm_setState_1__hU(this, Player__sget_STARTED());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        jm_setState_1__hU(this, Player__sget_STARTED());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long BasicPlayer__m_stop_0(long this) {
-	jm_setState_1__hI(this, Player__sget_PREFETCHED());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        jm_setState_1__hI(this, Player__sget_PREFETCHED());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long BasicPlayer__m_setVolume_2__pII(long this, long p_leftVolume, long p_rightVolume) {
-	long l_leftVolume = p_leftVolume;
-	long l_rightVolume = p_rightVolume;
-	return 0;
+    long l_leftVolume = p_leftVolume;
+    long l_rightVolume = p_rightVolume;
+    return 0;
 }
 

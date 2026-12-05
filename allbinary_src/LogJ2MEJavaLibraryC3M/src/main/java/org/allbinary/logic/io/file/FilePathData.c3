@@ -1,56 +1,60 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//   
+// Generated Code Do Not Modify
 // jpackage org.allbinary.logic.io.file
+
 // jclass FilePathData extends Object
 // jfield FilePathData SEPARATORCHAR PATH_START
 long FilePathData__sinit = 0;
 long FilePathData__sv_instance = 0;
 fn long FilePathData__sget_instance() {
-	FilePathData__clinit();
-	return FilePathData__sv_instance;
+    FilePathData__clinit();
+    return FilePathData__sv_instance;
 }
 fn long FilePathData__sset_instance(long v) {
-	FilePathData__clinit();
-	FilePathData__sv_instance = v;
-	return v;
+    FilePathData__clinit();
+    FilePathData__sv_instance = v;
+    return v;
 }
 fn long FilePathData__clinit() {
-	if ((FilePathData__sinit != 0)) {
-		return 0;
-	}
-	FilePathData__sinit = 1;
-	Object__clinit();
-	FilePathData__sv_instance = FilePathData__new_0();
-	return 0;
+    if (FilePathData__sinit != 0) { return 0; }
+    FilePathData__sinit = 1;
+    Object__clinit();
+    FilePathData__sv_instance = FilePathData__new_0();
+    return 0;
 }
 fn long FilePathData__initFields(long this) {
-	FilePathData__uset_SEPARATORCHAR(this, 92);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	FilePathData__uset_PATH_START(this, jr_str("\\\\"));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    FilePathData__uset_SEPARATORCHAR(this, 92);
+    if (jexc != 0) { return 0; }
+    FilePathData__uset_PATH_START(this, jr_str("\\\\"));
+    if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long FilePathData__s_getInstance_0() {
-	FilePathData__clinit();
-	return FilePathData__sget_instance();
+    FilePathData__clinit();
+        return FilePathData__sget_instance();
 }
 fn long FilePathData__init_0(long this) {
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	FilePathData__initFields(this);
-	return 0;
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    FilePathData__initFields(this);
+    return 0;
 }
 fn long FilePathData__new_0() {
-	FilePathData__clinit();
-	long this = jnew(jcid_FilePathData, jsize_FilePathData);
-	FilePathData__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    FilePathData__clinit();
+    long this = jnew(jcid_FilePathData, jsize_FilePathData);
+    FilePathData__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 

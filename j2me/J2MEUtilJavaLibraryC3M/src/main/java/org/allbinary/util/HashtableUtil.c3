@@ -1,125 +1,105 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.util
+
 // jclass HashtableUtil extends Object
 // jfield HashtableUtil enumerationUtil
 long HashtableUtil__sinit = 0;
 long HashtableUtil__sv_instance = 0;
 fn long HashtableUtil__sget_instance() {
-	HashtableUtil__clinit();
-	return HashtableUtil__sv_instance;
+    HashtableUtil__clinit();
+    return HashtableUtil__sv_instance;
 }
 fn long HashtableUtil__sset_instance(long v) {
-	HashtableUtil__clinit();
-	HashtableUtil__sv_instance = v;
-	return v;
+    HashtableUtil__clinit();
+    HashtableUtil__sv_instance = v;
+    return v;
 }
 fn long HashtableUtil__clinit() {
-	if ((HashtableUtil__sinit != 0)) {
-		return 0;
-	}
-	HashtableUtil__sinit = 1;
-	Object__clinit();
-	HashtableUtil__sv_instance = HashtableUtil__new_0();
-	return 0;
+    if (HashtableUtil__sinit != 0) { return 0; }
+    HashtableUtil__sinit = 1;
+    Object__clinit();
+    HashtableUtil__sv_instance = HashtableUtil__new_0();
+    return 0;
 }
 fn long HashtableUtil__initFields(long this) {
-	HashtableUtil__uset_enumerationUtil(this, EnumerationUtil__s_getInstance_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    HashtableUtil__uset_enumerationUtil(this, EnumerationUtil__s_getInstance_0());
+    if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long HashtableUtil__init_0(long this) {
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return HashtableUtil__initFields(this);
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    return HashtableUtil__initFields(this);
 }
 fn long HashtableUtil__new_0() {
-	HashtableUtil__clinit();
-	long this = jnew(jcid_HashtableUtil, jsize_HashtableUtil);
-	HashtableUtil__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    HashtableUtil__clinit();
+    long this = jnew(jcid_HashtableUtil, jsize_HashtableUtil);
+    HashtableUtil__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long HashtableUtil__s_getInstance_0() {
-	HashtableUtil__clinit();
-	return HashtableUtil__sget_instance();
+    HashtableUtil__clinit();
+        return HashtableUtil__sget_instance();
 }
 fn long HashtableUtil__m_putAll_2__pOO(long this, long p_fromHashtable, long p_hashtable) {
-	long l_fromHashtable = p_fromHashtable;
-	long l_hashtable = p_hashtable;
-	long l_enumeration = jm_keys_0(l_fromHashtable);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	long l_keyCanBeNull = 0;
-	long l_valueCanBeNull = 0;
-	while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
-		l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
-		if ((jexc != 0)) {
-			break;
-		}
-		l_valueCanBeNull = jm_get_1__hO(l_hashtable, l_keyCanBeNull);
-		if ((jexc != 0)) {
-			break;
-		}
-		if (jt(jb((l_valueCanBeNull == 0)))) {
-		} else {
-			jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
-			if ((jexc != 0)) {
-				break;
-			}
-		}
-	}
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_fromHashtable = p_fromHashtable;
+    long l_hashtable = p_hashtable;
+        long l_enumeration = jm_keys_0(l_fromHashtable);
+        if (jexc != 0) { return 0; }
+        long l_keyCanBeNull = 0;
+        long l_valueCanBeNull = 0;
+        while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
+            l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
+            if (jexc != 0) { break; }
+            l_valueCanBeNull = jm_get_1__hO(l_hashtable, l_keyCanBeNull);
+            if (jexc != 0) { break; }
+            if (jt(jb(l_valueCanBeNull == 0))) {
+            } else {
+                jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
+                if (jexc != 0) { break; }
+            }
+        }
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long HashtableUtil__m_getKeysAsArray_1__pO(long this, long p_hashtable) {
-	long l_hashtable = p_hashtable;
-	long l_objectArray = jr_newArray(jm_size_0(l_hashtable));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	long l_index = 0;
-	long l_enumeration = jm_keys_0(l_hashtable);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
-		jr_aset(l_objectArray, jr_postinc(&l_index), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
-		if ((jexc != 0)) {
-			break;
-		}
-	}
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return l_objectArray;
+    long l_hashtable = p_hashtable;
+        long l_objectArray = jr_newArray(jm_size_0(l_hashtable));
+        if (jexc != 0) { return 0; }
+        long l_index = 0;
+        long l_enumeration = jm_keys_0(l_hashtable);
+        if (jexc != 0) { return 0; }
+        while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
+            jr_aset(l_objectArray, jr_postinc(&l_index), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+            if (jexc != 0) { break; }
+        }
+        if (jexc != 0) { return 0; }
+        return l_objectArray;
 }
 fn long HashtableUtil__m_getKeysAsList_1__pO(long this, long p_hashtable) {
-	long l_hashtable = p_hashtable;
-	long l_list = BasicArrayListS__new_1(jm_size_0(l_hashtable));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	long l_enumeration = jm_keys_0(l_hashtable);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
-		jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
-		if ((jexc != 0)) {
-			break;
-		}
-	}
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return l_list;
+    long l_hashtable = p_hashtable;
+        long l_list = BasicArrayListS__new_1(jm_size_0(l_hashtable));
+        if (jexc != 0) { return 0; }
+        long l_enumeration = jm_keys_0(l_hashtable);
+        if (jexc != 0) { return 0; }
+        while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
+            jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+            if (jexc != 0) { break; }
+        }
+        if (jexc != 0) { return 0; }
+        return l_list;
 }
 

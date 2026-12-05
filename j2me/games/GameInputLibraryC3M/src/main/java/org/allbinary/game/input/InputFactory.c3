@@ -1,126 +1,108 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.game.input
+
 // jclass InputFactory extends Object
 // jfield InputFactory logUtil commonStrings KEY_CODE_LABEL DEVICE_ID_LABEL MAX inputIntegerArray NO_INPUT
 long InputFactory__sinit = 0;
 long InputFactory__sv_instance = 0;
 fn long InputFactory__sget_instance() {
-	InputFactory__clinit();
-	return InputFactory__sv_instance;
+    InputFactory__clinit();
+    return InputFactory__sv_instance;
 }
 fn long InputFactory__sset_instance(long v) {
-	InputFactory__clinit();
-	InputFactory__sv_instance = v;
-	return v;
+    InputFactory__clinit();
+    InputFactory__sv_instance = v;
+    return v;
 }
 fn long InputFactory__clinit() {
-	if ((InputFactory__sinit != 0)) {
-		return 0;
-	}
-	InputFactory__sinit = 1;
-	Object__clinit();
-	InputFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
-	return 0;
+    if (InputFactory__sinit != 0) { return 0; }
+    InputFactory__sinit = 1;
+    Object__clinit();
+    InputFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
 }
 fn long InputFactory__initFields(long this) {
-	InputFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	InputFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	InputFactory__uset_KEY_CODE_LABEL(this, jr_str("KeyCode: "));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	InputFactory__uset_DEVICE_ID_LABEL(this, jr_str("DeviceId: "));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	InputFactory__uset_MAX(this, jm_getMin_0(SmallIntegerSingletonFactory__s_getInstance_0()));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	InputFactory__uset_inputIntegerArray(this, jr_newArray(InputFactory__uget_MAX(this)));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	InputFactory__uset_NO_INPUT(this, Input__new_2(0, jgetf_UNKNOWN(InputFactory__uget_commonStrings(this))));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    InputFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0) { return 0; }
+    InputFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0) { return 0; }
+    InputFactory__uset_KEY_CODE_LABEL(this, jr_str("KeyCode: "));
+    if (jexc != 0) { return 0; }
+    InputFactory__uset_DEVICE_ID_LABEL(this, jr_str("DeviceId: "));
+    if (jexc != 0) { return 0; }
+    InputFactory__uset_MAX(this, jm_getMin_0(SmallIntegerSingletonFactory__s_getInstance_0()));
+    if (jexc != 0) { return 0; }
+    InputFactory__uset_inputIntegerArray(this, jr_newArray(InputFactory__uget_MAX(this)));
+    if (jexc != 0) { return 0; }
+    InputFactory__uset_NO_INPUT(this, Input__new_2(0, jgetf_UNKNOWN(InputFactory__uget_commonStrings(this))));
+    if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long InputFactory__s_getInstance_0() {
-	InputFactory__clinit();
-	if (jt(jb((InputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
-		InputFactory__sset_instance(InputFactory__new_0());
-		if ((jexc != 0)) {
-			return 0;
-		}
-	}
-	return InputFactory__sget_instance();
+    InputFactory__clinit();
+        if (jt(jb(InputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+            InputFactory__sset_instance(InputFactory__new_0());
+            if (jexc != 0) { return 0; }
+        }
+        return InputFactory__sget_instance();
 }
 fn long InputFactory__init_0(long this) {
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	InputFactory__initFields(this);
-	long l_size = jr_alen(InputFactory__uget_inputIntegerArray(this));
-	{
-		long l_index = 0;
-		bool jfirst_N68488 = true;
-		while (true) {
-			if ((!jfirst_N68488)) {
-				l_index = ji((l_index + 1));
-			}
-			jfirst_N68488 = false;
-			if ((!jt(jb((l_index < l_size))))) {
-				break;
-			}
-			jr_aset(InputFactory__uget_inputIntegerArray(this), l_index, InputFactory__uget_NO_INPUT(this));
-			if ((jexc != 0)) {
-				break;
-			}
-		}
-	}
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    InputFactory__initFields(this);
+        long l_size = jr_alen(InputFactory__uget_inputIntegerArray(this));
+        {
+            long l_index = 0;
+            bool jfirst_N68488 = true;
+            while (true) {
+                if (!jfirst_N68488) {
+                    l_index = ji(l_index + 1);
+                }
+                jfirst_N68488 = false;
+                if (!jt(jb(l_index < l_size))) { break; }
+            jr_aset(InputFactory__uget_inputIntegerArray(this), l_index, InputFactory__uget_NO_INPUT(this));
+            if (jexc != 0) { break; }
+            }
+        }
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long InputFactory__new_0() {
-	InputFactory__clinit();
-	long this = jnew(jcid_InputFactory, jsize_InputFactory);
-	InputFactory__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    InputFactory__clinit();
+    long this = jnew(jcid_InputFactory, jsize_InputFactory);
+    InputFactory__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long InputFactory__m_add_2__pIO(long this, long p_id, long p_input) {
-	long l_id = p_id;
-	long l_input = p_input;
-	jr_aset(InputFactory__uget_inputIntegerArray(this), l_id, l_input);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_id = p_id;
+    long l_input = p_input;
+        jr_aset(InputFactory__uget_inputIntegerArray(this), l_id, l_input);
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long InputFactory__m_getInstanceById_1__pI(long this, long p_id) {
-	long l_id = p_id;
-	if (jt(jb((l_id < 0)))) {
-		l_id = ji((0 - l_id));
-	}
-	if (jt(jb((l_id > jr_alen(InputFactory__uget_inputIntegerArray(this)))))) {
-		jm_putF_3__hSOS(InputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Warning id: ")), l_id)), this, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this)));
-		if ((jexc != 0)) {
-			return 0;
-		}
-		return InputFactory__uget_NO_INPUT(this);
-	}
-	return jr_aget(InputFactory__uget_inputIntegerArray(this), l_id);
+    long l_id = p_id;
+        if (jt(jb(l_id < 0))) {
+            l_id = ji(0 - l_id);
+        }
+        if (jt(jb(l_id > jr_alen(InputFactory__uget_inputIntegerArray(this))))) {
+            jm_putF_3__hSOS(InputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Warning id: ")), l_id)), this, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this)));
+            if (jexc != 0) { return 0; }
+            return InputFactory__uget_NO_INPUT(this);
+        }
+        return jr_aget(InputFactory__uget_inputIntegerArray(this), l_id);
 }
 

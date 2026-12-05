@@ -1,51 +1,53 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.game.input.mapping
+
 // jclass MotionInputMappingEventListener extends Object implements InputMappingEventListenerInterface
 long MotionInputMappingEventListener__sinit = 0;
 fn long MotionInputMappingEventListener__clinit() {
-	if ((MotionInputMappingEventListener__sinit != 0)) {
-		return 0;
-	}
-	MotionInputMappingEventListener__sinit = 1;
-	Object__clinit();
-	return 0;
+    if (MotionInputMappingEventListener__sinit != 0) { return 0; }
+    MotionInputMappingEventListener__sinit = 1;
+    Object__clinit();
+    return 0;
 }
 fn long MotionInputMappingEventListener__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long MotionInputMappingEventListener__init_0(long this) {
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return MotionInputMappingEventListener__initFields(this);
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    return MotionInputMappingEventListener__initFields(this);
 }
 fn long MotionInputMappingEventListener__new_0() {
-	MotionInputMappingEventListener__clinit();
-	long this = jnew(jcid_MotionInputMappingEventListener, jsize_MotionInputMappingEventListener);
-	MotionInputMappingEventListener__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    MotionInputMappingEventListener__clinit();
+    long this = jnew(jcid_MotionInputMappingEventListener, jsize_MotionInputMappingEventListener);
+    MotionInputMappingEventListener__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long MotionInputMappingEventListener__m_onEvent_1__pO(long this, long p_eventObject) {
-	long l_eventObject = p_eventObject;
-	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_eventObject = p_eventObject;
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long MotionInputMappingEventListener__m_onInputMappingEvent_1__pO(long this, long p_inputMappingEvent) {
-	long l_inputMappingEvent = p_inputMappingEvent;
-	jm_updateAll_0(GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_updateAll_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(l_inputMappingEvent));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_inputMappingEvent = p_inputMappingEvent;
+        jm_updateAll_0(GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0());
+        if (jexc != 0) { return 0; }
+        jm_updateAll_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(l_inputMappingEvent));
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 

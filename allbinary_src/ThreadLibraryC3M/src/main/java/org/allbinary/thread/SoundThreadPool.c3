@@ -1,46 +1,54 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.thread
+
 // jclass SoundThreadPool extends Object
 long SoundThreadPool__sinit = 0;
 long SoundThreadPool__sv_instance = 0;
 fn long SoundThreadPool__sget_instance() {
-	SoundThreadPool__clinit();
-	return SoundThreadPool__sv_instance;
+    SoundThreadPool__clinit();
+    return SoundThreadPool__sv_instance;
 }
 fn long SoundThreadPool__sset_instance(long v) {
-	SoundThreadPool__clinit();
-	SoundThreadPool__sv_instance = v;
-	return v;
+    SoundThreadPool__clinit();
+    SoundThreadPool__sv_instance = v;
+    return v;
 }
 fn long SoundThreadPool__clinit() {
-	if ((SoundThreadPool__sinit != 0)) {
-		return 0;
-	}
-	SoundThreadPool__sinit = 1;
-	Object__clinit();
-	SoundThreadPool__sv_instance = ThreadPool__new_3(jr_str("Sound"), 1, ThreadPool__sget_NORMAL_PRIORITY());
-	return 0;
+    if (SoundThreadPool__sinit != 0) { return 0; }
+    SoundThreadPool__sinit = 1;
+    Object__clinit();
+    SoundThreadPool__sv_instance = ThreadPool__new_3(jr_str("Sound"), 1, ThreadPool__sget_NORMAL_PRIORITY());
+    return 0;
 }
 fn long SoundThreadPool__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long SoundThreadPool__init_0(long this) {
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return SoundThreadPool__initFields(this);
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    return SoundThreadPool__initFields(this);
 }
 fn long SoundThreadPool__new_0() {
-	SoundThreadPool__clinit();
-	long this = jnew(jcid_SoundThreadPool, jsize_SoundThreadPool);
-	SoundThreadPool__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    SoundThreadPool__clinit();
+    long this = jnew(jcid_SoundThreadPool, jsize_SoundThreadPool);
+    SoundThreadPool__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long SoundThreadPool__s_getInstance_0() {
-	SoundThreadPool__clinit();
-	return SoundThreadPool__sget_instance();
+    SoundThreadPool__clinit();
+        return SoundThreadPool__sget_instance();
 }
 

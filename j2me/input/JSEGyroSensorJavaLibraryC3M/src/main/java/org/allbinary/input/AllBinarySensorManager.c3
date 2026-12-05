@@ -1,75 +1,75 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.input
+
 // jclass AllBinarySensorManager extends Object
 // jfield AllBinarySensorManager ORIENTATION_SENSOR_INPUT ORIENTATION_TYPE list
 long AllBinarySensorManager__sinit = 0;
 long AllBinarySensorManager__sv_instance = 0;
 fn long AllBinarySensorManager__sget_instance() {
-	AllBinarySensorManager__clinit();
-	return AllBinarySensorManager__sv_instance;
+    AllBinarySensorManager__clinit();
+    return AllBinarySensorManager__sv_instance;
 }
 fn long AllBinarySensorManager__sset_instance(long v) {
-	AllBinarySensorManager__clinit();
-	AllBinarySensorManager__sv_instance = v;
-	return v;
+    AllBinarySensorManager__clinit();
+    AllBinarySensorManager__sv_instance = v;
+    return v;
 }
 fn long AllBinarySensorManager__clinit() {
-	if ((AllBinarySensorManager__sinit != 0)) {
-		return 0;
-	}
-	AllBinarySensorManager__sinit = 1;
-	Object__clinit();
-	AllBinarySensorManager__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
-	return 0;
+    if (AllBinarySensorManager__sinit != 0) { return 0; }
+    AllBinarySensorManager__sinit = 1;
+    Object__clinit();
+    AllBinarySensorManager__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
 }
 fn long AllBinarySensorManager__initFields(long this) {
-	AllBinarySensorManager__uset_ORIENTATION_SENSOR_INPUT(this, jr_str("Orientation Sensor Input"));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	AllBinarySensorManager__uset_ORIENTATION_TYPE(this, jr_str("Orientation Type"));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	AllBinarySensorManager__uset_list(this, BasicArrayListD__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    AllBinarySensorManager__uset_ORIENTATION_SENSOR_INPUT(this, jr_str("Orientation Sensor Input"));
+    if (jexc != 0) { return 0; }
+    AllBinarySensorManager__uset_ORIENTATION_TYPE(this, jr_str("Orientation Type"));
+    if (jexc != 0) { return 0; }
+    AllBinarySensorManager__uset_list(this, BasicArrayListD__new_0());
+    if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long AllBinarySensorManager__s_getInstance_0() {
-	AllBinarySensorManager__clinit();
-	if (jt(jb((AllBinarySensorManager__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))))) {
-		AllBinarySensorManager__sset_instance(AllBinarySensorManager__new_0());
-		if ((jexc != 0)) {
-			return 0;
-		}
-	}
-	return AllBinarySensorManager__sget_instance();
+    AllBinarySensorManager__clinit();
+        if (jt(jb(AllBinarySensorManager__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+            AllBinarySensorManager__sset_instance(AllBinarySensorManager__new_0());
+            if (jexc != 0) { return 0; }
+        }
+        return AllBinarySensorManager__sget_instance();
 }
 fn long AllBinarySensorManager__init_0(long this) {
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	AllBinarySensorManager__initFields(this);
-	return 0;
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    AllBinarySensorManager__initFields(this);
+    return 0;
 }
 fn long AllBinarySensorManager__new_0() {
-	AllBinarySensorManager__clinit();
-	long this = jnew(jcid_AllBinarySensorManager, jsize_AllBinarySensorManager);
-	AllBinarySensorManager__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    AllBinarySensorManager__clinit();
+    long this = jnew(jcid_AllBinarySensorManager, jsize_AllBinarySensorManager);
+    AllBinarySensorManager__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long AllBinarySensorManager__m_init_0(long this) {
-	return 0;
+    return 0;
 }
 fn long AllBinarySensorManager__m_getSensorNamesList_0(long this) {
-	return AllBinarySensorManager__uget_list(this);
+        return AllBinarySensorManager__uget_list(this);
 }
 fn long AllBinarySensorManager__m_shutdown_0(long this) {
-	return 0;
+    return 0;
 }
 

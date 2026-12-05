@@ -1,11 +1,23 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.game.part
+
 // jinterface PartInterface extends PaintableInterface AnimationInterfaceCompositeInterface
 long PartInterface__sinit = 0;
 fn long PartInterface__clinit() {
-	if ((PartInterface__sinit != 0)) {
-		return 0;
-	}
-	PartInterface__sinit = 1;
-	return 0;
+    if (PartInterface__sinit != 0) { return 0; }
+    PartInterface__sinit = 1;
+    return 0;
 }
 

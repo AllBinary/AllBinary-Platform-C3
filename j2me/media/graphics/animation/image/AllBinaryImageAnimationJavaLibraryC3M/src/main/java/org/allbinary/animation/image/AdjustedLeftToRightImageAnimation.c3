@@ -1,59 +1,63 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.animation.image
+
 // jclass AdjustedLeftToRightImageAnimation extends LeftToRightImageAnimation
 // jfield AdjustedLeftToRightImageAnimation dx dy
 long AdjustedLeftToRightImageAnimation__sinit = 0;
 fn long AdjustedLeftToRightImageAnimation__clinit() {
-	if ((AdjustedLeftToRightImageAnimation__sinit != 0)) {
-		return 0;
-	}
-	AdjustedLeftToRightImageAnimation__sinit = 1;
-	LeftToRightImageAnimation__clinit();
-	return 0;
+    if (AdjustedLeftToRightImageAnimation__sinit != 0) { return 0; }
+    AdjustedLeftToRightImageAnimation__sinit = 1;
+    LeftToRightImageAnimation__clinit();
+    return 0;
 }
 fn long AdjustedLeftToRightImageAnimation__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long AdjustedLeftToRightImageAnimation__init_5(long this, long p_image, long p_sequenceArray, long p_dx, long p_dy, long p_animationBehavior) {
-	long l_image = p_image;
-	long l_sequenceArray = p_sequenceArray;
-	long l_dx = p_dx;
-	long l_dy = p_dy;
-	long l_animationBehavior = p_animationBehavior;
-	LeftToRightImageAnimation__init_3(this, l_image, l_sequenceArray, l_animationBehavior);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	AdjustedLeftToRightImageAnimation__initFields(this);
-	jm_init_2__hII(this, l_dx, l_dy);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_image = p_image;
+    long l_sequenceArray = p_sequenceArray;
+    long l_dx = p_dx;
+    long l_dy = p_dy;
+    long l_animationBehavior = p_animationBehavior;
+        LeftToRightImageAnimation__init_3(this, l_image, l_sequenceArray, l_animationBehavior);
+        if (jexc != 0) { return 0; }
+        AdjustedLeftToRightImageAnimation__initFields(this);
+        jm_init_2__hII(this, l_dx, l_dy);
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long AdjustedLeftToRightImageAnimation__new_5(long p_image, long p_sequenceArray, long p_dx, long p_dy, long p_animationBehavior) {
-	AdjustedLeftToRightImageAnimation__clinit();
-	long this = jnew(jcid_AdjustedLeftToRightImageAnimation, jsize_AdjustedLeftToRightImageAnimation);
-	AdjustedLeftToRightImageAnimation__init_5(this, p_image, p_sequenceArray, p_dx, p_dy, p_animationBehavior);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    AdjustedLeftToRightImageAnimation__clinit();
+    long this = jnew(jcid_AdjustedLeftToRightImageAnimation, jsize_AdjustedLeftToRightImageAnimation);
+    AdjustedLeftToRightImageAnimation__init_5(this, p_image, p_sequenceArray, p_dx, p_dy, p_animationBehavior);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long AdjustedLeftToRightImageAnimation__m_init_2__pII(long this, long p_dx, long p_dy) {
-	long l_dx = p_dx;
-	long l_dy = p_dy;
-	AdjustedLeftToRightImageAnimation__uset_dx(this, l_dx);
-	AdjustedLeftToRightImageAnimation__uset_dy(this, l_dy);
-	return 0;
+    long l_dx = p_dx;
+    long l_dy = p_dy;
+        AdjustedLeftToRightImageAnimation__uset_dx(this, l_dx);
+        AdjustedLeftToRightImageAnimation__uset_dy(this, l_dy);
+    return 0;
 }
 fn long AdjustedLeftToRightImageAnimation__m_paintXY_3__pOII(long this, long p_graphics, long p_x, long p_y) {
-	long l_graphics = p_graphics;
-	long l_x = p_x;
-	long l_y = p_y;
-	LeftToRightImageAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedLeftToRightImageAnimation__uget_dx(this))), ji((l_y + AdjustedLeftToRightImageAnimation__uget_dy(this))));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_graphics = p_graphics;
+    long l_x = p_x;
+    long l_y = p_y;
+        LeftToRightImageAnimation__m_paintXY_3__hOII(this, l_graphics, ji(l_x + AdjustedLeftToRightImageAnimation__uget_dx(this)), ji(l_y + AdjustedLeftToRightImageAnimation__uget_dy(this)));
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 

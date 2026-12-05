@@ -1,33 +1,41 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.logic.io
+
 // jclass AbDataInputStream extends DataInputStream
 long AbDataInputStream__sinit = 0;
 fn long AbDataInputStream__clinit() {
-	if ((AbDataInputStream__sinit != 0)) {
-		return 0;
-	}
-	AbDataInputStream__sinit = 1;
-	DataInputStream__clinit();
-	return 0;
+    if (AbDataInputStream__sinit != 0) { return 0; }
+    AbDataInputStream__sinit = 1;
+    DataInputStream__clinit();
+    return 0;
 }
 fn long AbDataInputStream__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long AbDataInputStream__init_1(long this, long p_out) {
-	long l_out = p_out;
-	DataInputStream__init_1(this, l_out);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	AbDataInputStream__initFields(this);
-	return 0;
+    long l_out = p_out;
+        DataInputStream__init_1(this, l_out);
+        if (jexc != 0) { return 0; }
+        AbDataInputStream__initFields(this);
+    return 0;
 }
 fn long AbDataInputStream__new_1(long p_out) {
-	AbDataInputStream__clinit();
-	long this = jnew(jcid_AbDataInputStream, jsize_AbDataInputStream);
-	AbDataInputStream__init_1(this, p_out);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    AbDataInputStream__clinit();
+    long this = jnew(jcid_AbDataInputStream, jsize_AbDataInputStream);
+    AbDataInputStream__init_1(this, p_out);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 

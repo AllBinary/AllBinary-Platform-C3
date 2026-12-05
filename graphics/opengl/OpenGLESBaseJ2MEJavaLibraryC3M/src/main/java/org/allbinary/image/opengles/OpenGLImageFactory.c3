@@ -1,52 +1,58 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.image.opengles
+
 // jclass OpenGLImageFactory extends Object
 long OpenGLImageFactory__sinit = 0;
 long OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = 0;
 fn long OpenGLImageFactory__sget_NULL_OPENGL_IMAGE_FACTORY() {
-	OpenGLImageFactory__clinit();
-	return OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY;
+    OpenGLImageFactory__clinit();
+    return OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY;
 }
 fn long OpenGLImageFactory__sset_NULL_OPENGL_IMAGE_FACTORY(long v) {
-	OpenGLImageFactory__clinit();
-	OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = v;
-	return v;
+    OpenGLImageFactory__clinit();
+    OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = v;
+    return v;
 }
 fn long OpenGLImageFactory__clinit() {
-	if ((OpenGLImageFactory__sinit != 0)) {
-		return 0;
-	}
-	OpenGLImageFactory__sinit = 1;
-	Object__clinit();
-	OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = OpenGLImageFactory__new_0();
-	return 0;
+    if (OpenGLImageFactory__sinit != 0) { return 0; }
+    OpenGLImageFactory__sinit = 1;
+    Object__clinit();
+    OpenGLImageFactory__sv_NULL_OPENGL_IMAGE_FACTORY = OpenGLImageFactory__new_0();
+    return 0;
 }
 fn long OpenGLImageFactory__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long OpenGLImageFactory__init_0(long this) {
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return OpenGLImageFactory__initFields(this);
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    return OpenGLImageFactory__initFields(this);
 }
 fn long OpenGLImageFactory__new_0() {
-	OpenGLImageFactory__clinit();
-	long this = jnew(jcid_OpenGLImageFactory, jsize_OpenGLImageFactory);
-	OpenGLImageFactory__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    OpenGLImageFactory__clinit();
+    long this = jnew(jcid_OpenGLImageFactory, jsize_OpenGLImageFactory);
+    OpenGLImageFactory__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long OpenGLImageFactory__m_getInstance_3__pOOO(long this, long p_image, long p_bitmapFactory, long p_textureFactory) {
-	long l_image = p_image;
-	long l_bitmapFactory = p_bitmapFactory;
-	long l_textureFactory = p_textureFactory;
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_image = p_image;
+    long l_bitmapFactory = p_bitmapFactory;
+    long l_textureFactory = p_textureFactory;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 

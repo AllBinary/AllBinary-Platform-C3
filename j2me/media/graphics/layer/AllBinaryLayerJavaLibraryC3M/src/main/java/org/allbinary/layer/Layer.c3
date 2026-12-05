@@ -1,159 +1,147 @@
+// 
+// AllBinary Open License Version 1 
+// Copyright (c) 2011 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot 
+//   
+// Generated Code Do Not Modify
 // jpackage org.allbinary.layer
+
 // jclass Layer extends Object
 // jfield Layer logUtil x y z width height visible
 long Layer__sinit = 0;
 long Layer__sv_ID = 0;
 fn long Layer__sget_ID() {
-	Layer__clinit();
-	return Layer__sv_ID;
+    Layer__clinit();
+    return Layer__sv_ID;
 }
 fn long Layer__sset_ID(long v) {
-	Layer__clinit();
-	Layer__sv_ID = v;
-	return v;
+    Layer__clinit();
+    Layer__sv_ID = v;
+    return v;
 }
 fn long Layer__clinit() {
-	if ((Layer__sinit != 0)) {
-		return 0;
-	}
-	Layer__sinit = 1;
-	Object__clinit();
-	Layer__sv_ID = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0);
-	return 0;
+    if (Layer__sinit != 0) { return 0; }
+    Layer__sinit = 1;
+    Object__clinit();
+    Layer__sv_ID = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0);
+    return 0;
 }
 fn long Layer__initFields(long this) {
-	Layer__uset_logUtil(this, LogUtil__s_getInstance_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	Layer__uset_z(this, 3);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	Layer__uset_visible(this, 1);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    Layer__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0) { return 0; }
+    Layer__uset_z(this, 3);
+    if (jexc != 0) { return 0; }
+    Layer__uset_visible(this, 1);
+    if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long Layer__init_2(long this, long p_width, long p_height) {
-	long l_width = p_width;
-	long l_height = p_height;
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	Layer__initFields(this);
-	jm_setLayerWidth_1__hI(this, l_width);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_setLayerHeight_1__hI(this, l_height);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_width = p_width;
+    long l_height = p_height;
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    Layer__initFields(this);
+        jm_setLayerWidth_1__hI(this, l_width);
+        if (jexc != 0) { return 0; }
+        jm_setLayerHeight_1__hI(this, l_height);
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long Layer__new_2(long p_width, long p_height) {
-	Layer__clinit();
-	long this = jnew(jcid_Layer, jsize_Layer);
-	Layer__init_2(this, p_width, p_height);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    Layer__clinit();
+    long this = jnew(jcid_Layer, jsize_Layer);
+    Layer__init_2(this, p_width, p_height);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long Layer__m_setPosition_3__pIII(long this, long p_x, long p_y, long p_z) {
-	long l_x = p_x;
-	long l_y = p_y;
-	long l_z = p_z;
-	Layer__uset_x(this, l_x);
-	Layer__uset_y(this, l_y);
-	Layer__uset_z(this, l_z);
-	return 0;
+    long l_x = p_x;
+    long l_y = p_y;
+    long l_z = p_z;
+        Layer__uset_x(this, l_x);
+        Layer__uset_y(this, l_y);
+        Layer__uset_z(this, l_z);
+    return 0;
 }
 fn long Layer__m_moveDXY_2__pII(long this, long p_dx, long p_dy) {
-	long l_dx = p_dx;
-	long l_dy = p_dy;
-	Layer__uset_x(this, ji((Layer__uget_x(this) + l_dx)));
-	Layer__uset_y(this, ji((Layer__uget_y(this) + l_dy)));
-	return 0;
+    long l_dx = p_dx;
+    long l_dy = p_dy;
+        Layer__uset_x(this, ji(Layer__uget_x(this) + l_dx));
+        Layer__uset_y(this, ji(Layer__uget_y(this) + l_dy));
+    return 0;
 }
 fn long Layer__m_moveDXYZ_3__pIII(long this, long p_dx, long p_dy, long p_dz) {
-	long l_dx = p_dx;
-	long l_dy = p_dy;
-	long l_dz = p_dz;
-	Layer__uset_x(this, ji((Layer__uget_x(this) + l_dx)));
-	Layer__uset_y(this, ji((Layer__uget_y(this) + l_dy)));
-	Layer__uset_z(this, ji((Layer__uget_z(this) + l_dz)));
-	return 0;
+    long l_dx = p_dx;
+    long l_dy = p_dy;
+    long l_dz = p_dz;
+        Layer__uset_x(this, ji(Layer__uget_x(this) + l_dx));
+        Layer__uset_y(this, ji(Layer__uget_y(this) + l_dy));
+        Layer__uset_z(this, ji(Layer__uget_z(this) + l_dz));
+    return 0;
 }
 fn long Layer__m_getXP_0(long this) {
-	return Layer__uget_x(this);
+        return Layer__uget_x(this);
 }
 fn long Layer__m_getYP_0(long this) {
-	return Layer__uget_y(this);
+        return Layer__uget_y(this);
 }
 fn long Layer__m_getZP_0(long this) {
-	return Layer__uget_z(this);
+        return Layer__uget_z(this);
 }
 fn long Layer__m_getWidth_0(long this) {
-	return Layer__uget_width(this);
+        return Layer__uget_width(this);
 }
 fn long Layer__m_getHeight_0(long this) {
-	return Layer__uget_height(this);
+        return Layer__uget_height(this);
 }
 fn long Layer__m_getDepth_0(long this) {
-	return 0;
+        return 0;
 }
 fn long Layer__m_setVisible_1__pZ(long this, long p_visible) {
-	long l_visible = p_visible;
-	Layer__uset_visible(this, l_visible);
-	return 0;
+    long l_visible = p_visible;
+        Layer__uset_visible(this, l_visible);
+    return 0;
 }
 fn long Layer__m_isVisible_0(long this) {
-	return Layer__uget_visible(this);
+        return Layer__uget_visible(this);
 }
 fn long Layer__m_paint_1__pO(long this, long p_graphics) {
-	long l_graphics = p_graphics;
-	long l_commonStrings = CommonStrings__s_getInstance_0();
-	if ((jexc != 0)) {
-		return 0;
-	}
-	long l_canvasStrings = CanvasStrings__s_getInstance_0();
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_putF_3__hSOS(Layer__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(l_commonStrings), this, jgetf_PAINT(l_canvasStrings));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_graphics = p_graphics;
+        long l_commonStrings = CommonStrings__s_getInstance_0();
+        if (jexc != 0) { return 0; }
+        long l_canvasStrings = CanvasStrings__s_getInstance_0();
+        if (jexc != 0) { return 0; }
+        jm_putF_3__hSOS(Layer__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(l_commonStrings), this, jgetf_PAINT(l_canvasStrings));
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long Layer__m_setLayerWidth_1__pI(long this, long p_width) {
-	long l_width = p_width;
-	if (jt(jb((l_width < 0)))) {
-		jthrow(IllegalArgumentException__new_0());
-		if ((jexc != 0)) {
-			return 0;
-		}
-	}
-	Layer__uset_width(this, l_width);
-	return 0;
+    long l_width = p_width;
+        if (jt(jb(l_width < 0))) {
+            jthrow(IllegalArgumentException__new_0());
+            if (jexc != 0) { return 0; }
+        }
+        Layer__uset_width(this, l_width);
+    return 0;
 }
 fn long Layer__m_setLayerHeight_1__pI(long this, long p_height) {
-	long l_height = p_height;
-	if (jt(jb((l_height < 0)))) {
-		jthrow(IllegalArgumentException__new_0());
-		if ((jexc != 0)) {
-			return 0;
-		}
-	}
-	Layer__uset_height(this, l_height);
-	return 0;
+    long l_height = p_height;
+        if (jt(jb(l_height < 0))) {
+            jthrow(IllegalArgumentException__new_0());
+            if (jexc != 0) { return 0; }
+        }
+        Layer__uset_height(this, l_height);
+    return 0;
 }
 fn long Layer__m_toStringAppend_1__pO(long this, long p_stringBuffer) {
-	long l_stringBuffer = p_stringBuffer;
-	return 0;
+    long l_stringBuffer = p_stringBuffer;
+    return 0;
 }
 

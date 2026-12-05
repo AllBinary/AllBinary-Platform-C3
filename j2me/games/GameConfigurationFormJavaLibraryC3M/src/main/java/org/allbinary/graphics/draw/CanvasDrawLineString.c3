@@ -1,90 +1,82 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//   
+// Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.draw
+
 // jclass CanvasDrawLineString extends Object implements UpdateMyFontInterface
 // jfield CanvasDrawLineString drawStringUtil myFontProcessor x y fontHeight
 long CanvasDrawLineString__sinit = 0;
 long CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = 0;
 fn long CanvasDrawLineString__sget_NULL_CANVAS_DRAW_LINE_STRING() {
-	CanvasDrawLineString__clinit();
-	return CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING;
+    CanvasDrawLineString__clinit();
+    return CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING;
 }
 fn long CanvasDrawLineString__sset_NULL_CANVAS_DRAW_LINE_STRING(long v) {
-	CanvasDrawLineString__clinit();
-	CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = v;
-	return v;
+    CanvasDrawLineString__clinit();
+    CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = v;
+    return v;
 }
 fn long CanvasDrawLineString__clinit() {
-	if ((CanvasDrawLineString__sinit != 0)) {
-		return 0;
-	}
-	CanvasDrawLineString__sinit = 1;
-	Object__clinit();
-	CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = CanvasDrawLineString__new_2(0, 0);
-	return 0;
+    if (CanvasDrawLineString__sinit != 0) { return 0; }
+    CanvasDrawLineString__sinit = 1;
+    Object__clinit();
+    CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = CanvasDrawLineString__new_2(0, 0);
+    return 0;
 }
 fn long CanvasDrawLineString__initFields(long this) {
-	CanvasDrawLineString__uset_drawStringUtil(this, DrawStringUtil__s_getInstance_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	CanvasDrawLineString__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	CanvasDrawLineString__uset_fontHeight(this, 0);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    CanvasDrawLineString__uset_drawStringUtil(this, DrawStringUtil__s_getInstance_0());
+    if (jexc != 0) { return 0; }
+    CanvasDrawLineString__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
+    if (jexc != 0) { return 0; }
+    CanvasDrawLineString__uset_fontHeight(this, 0);
+    if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long CanvasDrawLineString__init_2(long this, long p_x, long p_y) {
-	long l_x = p_x;
-	long l_y = p_y;
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	CanvasDrawLineString__initFields(this);
-	CanvasDrawLineString__uset_x(this, l_x);
-	CanvasDrawLineString__uset_y(this, l_y);
-	return 0;
+    long l_x = p_x;
+    long l_y = p_y;
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    CanvasDrawLineString__initFields(this);
+        CanvasDrawLineString__uset_x(this, l_x);
+        CanvasDrawLineString__uset_y(this, l_y);
+    return 0;
 }
 fn long CanvasDrawLineString__new_2(long p_x, long p_y) {
-	CanvasDrawLineString__clinit();
-	long this = jnew(jcid_CanvasDrawLineString, jsize_CanvasDrawLineString);
-	CanvasDrawLineString__init_2(this, p_x, p_y);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    CanvasDrawLineString__clinit();
+    long this = jnew(jcid_CanvasDrawLineString, jsize_CanvasDrawLineString);
+    CanvasDrawLineString__init_2(this, p_x, p_y);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long CanvasDrawLineString__m_updateMeasurement_1__pO(long this, long p_graphics) {
-	long l_graphics = p_graphics;
-	long l_font = jm_getFont_0(l_graphics);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	CanvasDrawLineString__uset_fontHeight(this, jm_getHeight_0(l_font));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	CanvasDrawLineString__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_graphics = p_graphics;
+        long l_font = jm_getFont_0(l_graphics);
+        if (jexc != 0) { return 0; }
+        CanvasDrawLineString__uset_fontHeight(this, jm_getHeight_0(l_font));
+        if (jexc != 0) { return 0; }
+        CanvasDrawLineString__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long CanvasDrawLineString__m_paint_3__pOSI(long this, long p_graphics, long p_string, long p_line) {
-	long l_graphics = p_graphics;
-	long l_string = p_string;
-	long l_line = p_line;
-	jm_process_1__hO(CanvasDrawLineString__uget_myFontProcessor(this), l_graphics);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_drawCenterString_6__hOSIIII(CanvasDrawLineString__uget_drawStringUtil(this), l_graphics, l_string, 0, jm_length_0(l_string), CanvasDrawLineString__uget_x(this), ji((CanvasDrawLineString__uget_y(this) + (ji((l_line * CanvasDrawLineString__uget_fontHeight(this)))))));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_graphics = p_graphics;
+    long l_string = p_string;
+    long l_line = p_line;
+        jm_process_1__hO(CanvasDrawLineString__uget_myFontProcessor(this), l_graphics);
+        if (jexc != 0) { return 0; }
+        jm_drawCenterString_6__hOSIIII(CanvasDrawLineString__uget_drawStringUtil(this), l_graphics, l_string, 0, jm_length_0(l_string), CanvasDrawLineString__uget_x(this), ji(CanvasDrawLineString__uget_y(this) + (ji(l_line * CanvasDrawLineString__uget_fontHeight(this)))));
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 

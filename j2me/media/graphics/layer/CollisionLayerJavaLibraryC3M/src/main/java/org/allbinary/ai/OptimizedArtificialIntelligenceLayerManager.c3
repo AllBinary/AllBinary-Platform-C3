@@ -1,32 +1,40 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+// 
+// Generated Code Do Not Modify
 // jpackage org.allbinary.ai
+
 // jclass OptimizedArtificialIntelligenceLayerManager extends LayerManager
 long OptimizedArtificialIntelligenceLayerManager__sinit = 0;
 fn long OptimizedArtificialIntelligenceLayerManager__clinit() {
-	if ((OptimizedArtificialIntelligenceLayerManager__sinit != 0)) {
-		return 0;
-	}
-	OptimizedArtificialIntelligenceLayerManager__sinit = 1;
-	LayerManager__clinit();
-	return 0;
+    if (OptimizedArtificialIntelligenceLayerManager__sinit != 0) { return 0; }
+    OptimizedArtificialIntelligenceLayerManager__sinit = 1;
+    LayerManager__clinit();
+    return 0;
 }
 fn long OptimizedArtificialIntelligenceLayerManager__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long OptimizedArtificialIntelligenceLayerManager__init_0(long this) {
-	LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	OptimizedArtificialIntelligenceLayerManager__initFields(this);
-	return 0;
+        LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0());
+        if (jexc != 0) { return 0; }
+        OptimizedArtificialIntelligenceLayerManager__initFields(this);
+    return 0;
 }
 fn long OptimizedArtificialIntelligenceLayerManager__new_0() {
-	OptimizedArtificialIntelligenceLayerManager__clinit();
-	long this = jnew(jcid_OptimizedArtificialIntelligenceLayerManager, jsize_OptimizedArtificialIntelligenceLayerManager);
-	OptimizedArtificialIntelligenceLayerManager__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    OptimizedArtificialIntelligenceLayerManager__clinit();
+    long this = jnew(jcid_OptimizedArtificialIntelligenceLayerManager, jsize_OptimizedArtificialIntelligenceLayerManager);
+    OptimizedArtificialIntelligenceLayerManager__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 

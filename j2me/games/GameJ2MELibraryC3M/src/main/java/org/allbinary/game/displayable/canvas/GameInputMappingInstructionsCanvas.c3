@@ -1,144 +1,118 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.game.displayable.canvas
+
 // jclass GameInputMappingInstructionsCanvas extends GameCommandCanvas
 // jfield GameInputMappingInstructionsCanvas drawStringUtil TITLE instructions colorFillPaintable anchor
 long GameInputMappingInstructionsCanvas__sinit = 0;
 long GameInputMappingInstructionsCanvas__sv_DISPLAY = 0;
 fn long GameInputMappingInstructionsCanvas__sget_DISPLAY() {
-	GameInputMappingInstructionsCanvas__clinit();
-	return GameInputMappingInstructionsCanvas__sv_DISPLAY;
+    GameInputMappingInstructionsCanvas__clinit();
+    return GameInputMappingInstructionsCanvas__sv_DISPLAY;
 }
 fn long GameInputMappingInstructionsCanvas__sset_DISPLAY(long v) {
-	GameInputMappingInstructionsCanvas__clinit();
-	GameInputMappingInstructionsCanvas__sv_DISPLAY = v;
-	return v;
+    GameInputMappingInstructionsCanvas__clinit();
+    GameInputMappingInstructionsCanvas__sv_DISPLAY = v;
+    return v;
 }
 long GameInputMappingInstructionsCanvas__sv_CLOSE = 0;
 fn long GameInputMappingInstructionsCanvas__sget_CLOSE() {
-	GameInputMappingInstructionsCanvas__clinit();
-	return GameInputMappingInstructionsCanvas__sv_CLOSE;
+    GameInputMappingInstructionsCanvas__clinit();
+    return GameInputMappingInstructionsCanvas__sv_CLOSE;
 }
 fn long GameInputMappingInstructionsCanvas__sset_CLOSE(long v) {
-	GameInputMappingInstructionsCanvas__clinit();
-	GameInputMappingInstructionsCanvas__sv_CLOSE = v;
-	return v;
+    GameInputMappingInstructionsCanvas__clinit();
+    GameInputMappingInstructionsCanvas__sv_CLOSE = v;
+    return v;
 }
 long GameInputMappingInstructionsCanvas__sv_NAME = 0;
 fn long GameInputMappingInstructionsCanvas__sget_NAME() {
-	GameInputMappingInstructionsCanvas__clinit();
-	return GameInputMappingInstructionsCanvas__sv_NAME;
+    GameInputMappingInstructionsCanvas__clinit();
+    return GameInputMappingInstructionsCanvas__sv_NAME;
 }
 fn long GameInputMappingInstructionsCanvas__sset_NAME(long v) {
-	GameInputMappingInstructionsCanvas__clinit();
-	GameInputMappingInstructionsCanvas__sv_NAME = v;
-	return v;
+    GameInputMappingInstructionsCanvas__clinit();
+    GameInputMappingInstructionsCanvas__sv_NAME = v;
+    return v;
 }
 fn long GameInputMappingInstructionsCanvas__clinit() {
-	if ((GameInputMappingInstructionsCanvas__sinit != 0)) {
-		return 0;
-	}
-	GameInputMappingInstructionsCanvas__sinit = 1;
-	GameCommandCanvas__clinit();
-	GameInputMappingInstructionsCanvas__sv_DISPLAY = Command__new_4(jr_str("Help"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1);
-	GameInputMappingInstructionsCanvas__sv_CLOSE = Command__new_4(jr_str("Close"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1);
-	GameInputMappingInstructionsCanvas__sv_NAME = jr_str("GameInputMappingInstructionsCanvas");
-	return 0;
+    if (GameInputMappingInstructionsCanvas__sinit != 0) { return 0; }
+    GameInputMappingInstructionsCanvas__sinit = 1;
+    GameCommandCanvas__clinit();
+    GameInputMappingInstructionsCanvas__sv_DISPLAY = Command__new_4(jr_str("Help"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1);
+    GameInputMappingInstructionsCanvas__sv_CLOSE = Command__new_4(jr_str("Close"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1);
+    GameInputMappingInstructionsCanvas__sv_NAME = jr_str("GameInputMappingInstructionsCanvas");
+    return 0;
 }
 fn long GameInputMappingInstructionsCanvas__initFields(long this) {
-	GameInputMappingInstructionsCanvas__uset_drawStringUtil(this, DrawStringUtil__s_getInstance_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	GameInputMappingInstructionsCanvas__uset_TITLE(this, jr_str("Input Instructions"));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	GameInputMappingInstructionsCanvas__uset_instructions(this, jr_arrayOf((long[]){ jr_str("Add Input Mapping:"), jr_str("1. Select the desired action by generating a currently defined input for a given action."), jr_str("(Example: Press the '1' key to select the Fire action)"), jr_str("2. Make the newly desired input for the selected action."), jr_str("(Example: Press 'f' to add it to the selected action)"), jr_str("Note: If the input is already mapped to another action then it will not be added. You"), jr_str("will need to deleted from the other action before adding it to another."), jr_str("Warning: Not all keys map for a given platform and show as Unknown."), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_str("Remove Input Mapping:"), jr_str("1. Select the desired action by generating a currently defined input for a given action."), jr_str("(Example: Press the key '1' to select the Fire action)"), jr_str("2. Select a mapped input for the selected action."), jr_str("(Example: Press the key '1' to select the '1' key input for the selected Fire action)"), jr_str("3. Press the Delete Key.") }));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	GameInputMappingInstructionsCanvas__uset_anchor(this, Anchor__sget_TOP_LEFT());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    GameInputMappingInstructionsCanvas__uset_drawStringUtil(this, DrawStringUtil__s_getInstance_0());
+    if (jexc != 0) { return 0; }
+    GameInputMappingInstructionsCanvas__uset_TITLE(this, jr_str("Input Instructions"));
+    if (jexc != 0) { return 0; }
+    GameInputMappingInstructionsCanvas__uset_instructions(this, jr_arrayOf((long[]){ jr_str("Add Input Mapping:"), jr_str("1. Select the desired action by generating a currently defined input for a given action."), jr_str("(Example: Press the '1' key to select the Fire action)"), jr_str("2. Make the newly desired input for the selected action."), jr_str("(Example: Press 'f' to add it to the selected action)"), jr_str("Note: If the input is already mapped to another action then it will not be added. You"), jr_str("will need to deleted from the other action before adding it to another."), jr_str("Warning: Not all keys map for a given platform and show as Unknown."), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_str("Remove Input Mapping:"), jr_str("1. Select the desired action by generating a currently defined input for a given action."), jr_str("(Example: Press the key '1' to select the Fire action)"), jr_str("2. Select a mapped input for the selected action."), jr_str("(Example: Press the key '1' to select the '1' key input for the selected Fire action)"), jr_str("3. Press the Delete Key.") }));
+    if (jexc != 0) { return 0; }
+    GameInputMappingInstructionsCanvas__uset_anchor(this, Anchor__sget_TOP_LEFT());
+    if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long GameInputMappingInstructionsCanvas__init_2(long this, long p_commandListener, long p_allBinaryGameLayerManager) {
-	long l_commandListener = p_commandListener;
-	long l_allBinaryGameLayerManager = p_allBinaryGameLayerManager;
-	GameCommandCanvas__init_4(this, l_commandListener, GameInputMappingInstructionsCanvas__sget_NAME(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	GameInputMappingInstructionsCanvas__initFields(this);
-	jm_putF_3__hSOS(GameInputMappingInstructionsCanvas__uget_logUtil(this), jgetf_START(GameInputMappingInstructionsCanvas__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameInputMappingInstructionsCanvas__uget_commonStrings(this)));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_commandListener = p_commandListener;
+    long l_allBinaryGameLayerManager = p_allBinaryGameLayerManager;
+        GameCommandCanvas__init_4(this, l_commandListener, GameInputMappingInstructionsCanvas__sget_NAME(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
+        if (jexc != 0) { return 0; }
+        GameInputMappingInstructionsCanvas__initFields(this);
+        jm_putF_3__hSOS(GameInputMappingInstructionsCanvas__uget_logUtil(this), jgetf_START(GameInputMappingInstructionsCanvas__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameInputMappingInstructionsCanvas__uget_commonStrings(this)));
+        if (jexc != 0) { return 0; }
+        GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0));
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long GameInputMappingInstructionsCanvas__new_2(long p_commandListener, long p_allBinaryGameLayerManager) {
-	GameInputMappingInstructionsCanvas__clinit();
-	long this = jnew(jcid_GameInputMappingInstructionsCanvas, jsize_GameInputMappingInstructionsCanvas);
-	GameInputMappingInstructionsCanvas__init_2(this, p_commandListener, p_allBinaryGameLayerManager);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    GameInputMappingInstructionsCanvas__clinit();
+    long this = jnew(jcid_GameInputMappingInstructionsCanvas, jsize_GameInputMappingInstructionsCanvas);
+    GameInputMappingInstructionsCanvas__init_2(this, p_commandListener, p_allBinaryGameLayerManager);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long GameInputMappingInstructionsCanvas__m_initCommands_1__pO(long this, long p_cmdListener) {
-	long l_cmdListener = p_cmdListener;
-	jm_removeAllCommands_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_addCommand_1__hO(this, GameInputMappingInstructionsCanvas__sget_CLOSE());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_setCommandListener_1__hO(this, l_cmdListener);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_cmdListener = p_cmdListener;
+        jm_removeAllCommands_0(this);
+        if (jexc != 0) { return 0; }
+        jm_addCommand_1__hO(this, GameInputMappingInstructionsCanvas__sget_CLOSE());
+        if (jexc != 0) { return 0; }
+        jm_setCommandListener_1__hO(this, l_cmdListener);
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long GameInputMappingInstructionsCanvas__m_paint_1__pO(long this, long p_graphics) {
-	long l_graphics = p_graphics;
-	jm_process_1__hO(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_paint_1__hO(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	long l_halfWidth = jm_getLastHalfWidth_0(GameInputMappingInstructionsCanvas__uget_displayInfo(this));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	long l_beginWidth = (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), GameInputMappingInstructionsCanvas__uget_TITLE(this)), 1));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_setColor_1__hU(l_graphics, GameInputMappingInstructionsCanvas__uget_foregroundColor(this));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_drawString_4__hSIUI(l_graphics, GameInputMappingInstructionsCanvas__uget_TITLE(this), ji((l_halfWidth - l_beginWidth)), GameInputMappingInstructionsCanvas__uget_fontHeight(this), GameInputMappingInstructionsCanvas__uget_anchor(this));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_drawCenterStrings_6__hOAIUIU(GameInputMappingInstructionsCanvas__uget_drawStringUtil(this), l_graphics, GameInputMappingInstructionsCanvas__uget_instructions(this), jm_getLastWidth_0(GameInputMappingInstructionsCanvas__uget_displayInfo(this)), GameInputMappingInstructionsCanvas__uget_fontHeight(this), l_halfWidth, ji((3 * GameInputMappingInstructionsCanvas__uget_fontHeight(this))));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	GameCommandCanvas__m_paint_1__hO(this, l_graphics);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_graphics = p_graphics;
+        jm_process_1__hO(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics);
+        if (jexc != 0) { return 0; }
+        jm_paint_1__hO(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this), l_graphics);
+        if (jexc != 0) { return 0; }
+        long l_halfWidth = jm_getLastHalfWidth_0(GameInputMappingInstructionsCanvas__uget_displayInfo(this));
+        if (jexc != 0) { return 0; }
+        long l_beginWidth = (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), GameInputMappingInstructionsCanvas__uget_TITLE(this)), 1));
+        if (jexc != 0) { return 0; }
+        jm_setColor_1__hU(l_graphics, GameInputMappingInstructionsCanvas__uget_foregroundColor(this));
+        if (jexc != 0) { return 0; }
+        jm_drawString_4__hSIUI(l_graphics, GameInputMappingInstructionsCanvas__uget_TITLE(this), ji(l_halfWidth - l_beginWidth), GameInputMappingInstructionsCanvas__uget_fontHeight(this), GameInputMappingInstructionsCanvas__uget_anchor(this));
+        if (jexc != 0) { return 0; }
+        jm_drawCenterStrings_6__hOAIUIU(GameInputMappingInstructionsCanvas__uget_drawStringUtil(this), l_graphics, GameInputMappingInstructionsCanvas__uget_instructions(this), jm_getLastWidth_0(GameInputMappingInstructionsCanvas__uget_displayInfo(this)), GameInputMappingInstructionsCanvas__uget_fontHeight(this), l_halfWidth, ji(3 * GameInputMappingInstructionsCanvas__uget_fontHeight(this)));
+        if (jexc != 0) { return 0; }
+        GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 

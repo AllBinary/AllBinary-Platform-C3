@@ -1,60 +1,62 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.logic.io.path
+
 // jclass AbPathData extends Object
 // jfield AbPathData EXTENSION_SEP SEPARATORCHAR SEPARATOR
 long AbPathData__sinit = 0;
 long AbPathData__sv_instance = 0;
 fn long AbPathData__sget_instance() {
-	AbPathData__clinit();
-	return AbPathData__sv_instance;
+    AbPathData__clinit();
+    return AbPathData__sv_instance;
 }
 fn long AbPathData__sset_instance(long v) {
-	AbPathData__clinit();
-	AbPathData__sv_instance = v;
-	return v;
+    AbPathData__clinit();
+    AbPathData__sv_instance = v;
+    return v;
 }
 fn long AbPathData__clinit() {
-	if ((AbPathData__sinit != 0)) {
-		return 0;
-	}
-	AbPathData__sinit = 1;
-	Object__clinit();
-	AbPathData__sv_instance = AbPathData__new_0();
-	return 0;
+    if (AbPathData__sinit != 0) { return 0; }
+    AbPathData__sinit = 1;
+    Object__clinit();
+    AbPathData__sv_instance = AbPathData__new_0();
+    return 0;
 }
 fn long AbPathData__initFields(long this) {
-	AbPathData__uset_EXTENSION_SEP(this, jgetf_PERIOD(CommonSeps__s_getInstance_0()));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	AbPathData__uset_SEPARATORCHAR(this, 47);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	AbPathData__uset_SEPARATOR(this, jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0()));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    AbPathData__uset_EXTENSION_SEP(this, jgetf_PERIOD(CommonSeps__s_getInstance_0()));
+    if (jexc != 0) { return 0; }
+    AbPathData__uset_SEPARATORCHAR(this, 47);
+    if (jexc != 0) { return 0; }
+    AbPathData__uset_SEPARATOR(this, jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0()));
+    if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long AbPathData__s_getInstance_0() {
-	AbPathData__clinit();
-	return AbPathData__sget_instance();
+    AbPathData__clinit();
+        return AbPathData__sget_instance();
 }
 fn long AbPathData__init_0(long this) {
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	AbPathData__initFields(this);
-	return 0;
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    AbPathData__initFields(this);
+    return 0;
 }
 fn long AbPathData__new_0() {
-	AbPathData__clinit();
-	long this = jnew(jcid_AbPathData, jsize_AbPathData);
-	AbPathData__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    AbPathData__clinit();
+    long this = jnew(jcid_AbPathData, jsize_AbPathData);
+    AbPathData__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 

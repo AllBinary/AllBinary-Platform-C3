@@ -1,54 +1,58 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.ai
+
 // jclass SpinnerAI extends BasicAI
 // jfield SpinnerAI isEven direction
 long SpinnerAI__sinit = 0;
 fn long SpinnerAI__clinit() {
-	if ((SpinnerAI__sinit != 0)) {
-		return 0;
-	}
-	SpinnerAI__sinit = 1;
-	BasicAI__clinit();
-	return 0;
+    if (SpinnerAI__sinit != 0) { return 0; }
+    SpinnerAI__sinit = 1;
+    BasicAI__clinit();
+    return 0;
 }
 fn long SpinnerAI__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long SpinnerAI__init_3(long this, long p_direction, long p_ownerLayerInterface, long p_gameInput) {
-	long l_direction = p_direction;
-	long l_ownerLayerInterface = p_ownerLayerInterface;
-	long l_gameInput = p_gameInput;
-	BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	SpinnerAI__initFields(this);
-	SpinnerAI__uset_direction(this, l_direction);
-	return 0;
+    long l_direction = p_direction;
+    long l_ownerLayerInterface = p_ownerLayerInterface;
+    long l_gameInput = p_gameInput;
+        BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
+        if (jexc != 0) { return 0; }
+        SpinnerAI__initFields(this);
+        SpinnerAI__uset_direction(this, l_direction);
+    return 0;
 }
 fn long SpinnerAI__new_3(long p_direction, long p_ownerLayerInterface, long p_gameInput) {
-	SpinnerAI__clinit();
-	long this = jnew(jcid_SpinnerAI, jsize_SpinnerAI);
-	SpinnerAI__init_3(this, p_direction, p_ownerLayerInterface, p_gameInput);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    SpinnerAI__clinit();
+    long this = jnew(jcid_SpinnerAI, jsize_SpinnerAI);
+    SpinnerAI__init_3(this, p_direction, p_ownerLayerInterface, p_gameInput);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long SpinnerAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
-	long l_allBinaryLayerManager = p_allBinaryLayerManager;
-	if (jt(SpinnerAI__uget_isEven(this))) {
-		BasicAI__m_processKeyAI_1__hI(this, jr_aget(SpinnerAI__uget_direction(this), 0));
-		if ((jexc != 0)) {
-			return 0;
-		}
-		SpinnerAI__uset_isEven(this, 0);
-	} else {
-		BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1());
-		if ((jexc != 0)) {
-			return 0;
-		}
-		SpinnerAI__uset_isEven(this, 1);
-	}
-	return 0;
+    long l_allBinaryLayerManager = p_allBinaryLayerManager;
+        if (jt(SpinnerAI__uget_isEven(this))) {
+            BasicAI__m_processKeyAI_1__hI(this, jr_aget(SpinnerAI__uget_direction(this), 0));
+            if (jexc != 0) { return 0; }
+            SpinnerAI__uset_isEven(this, 0);
+        } else {
+            BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1());
+            if (jexc != 0) { return 0; }
+            SpinnerAI__uset_isEven(this, 1);
+        }
+    return 0;
 }
 

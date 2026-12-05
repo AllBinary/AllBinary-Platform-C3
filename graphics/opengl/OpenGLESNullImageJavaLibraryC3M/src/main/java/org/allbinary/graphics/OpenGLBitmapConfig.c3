@@ -1,35 +1,43 @@
+// 
+// AllBinary Open License Version 1 
+// Copyright (c) 2026 AllBinary 
+// 
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// 
+// Created By: Travis Berthelot 
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.graphics
+
 // jclass OpenGLBitmapConfig extends Object
 // jfield OpenGLBitmapConfig bitmapConfig
 long OpenGLBitmapConfig__sinit = 0;
 fn long OpenGLBitmapConfig__clinit() {
-	if ((OpenGLBitmapConfig__sinit != 0)) {
-		return 0;
-	}
-	OpenGLBitmapConfig__sinit = 1;
-	Object__clinit();
-	return 0;
+    if (OpenGLBitmapConfig__sinit != 0) { return 0; }
+    OpenGLBitmapConfig__sinit = 1;
+    Object__clinit();
+    return 0;
 }
 fn long OpenGLBitmapConfig__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long OpenGLBitmapConfig__init_1(long this, long p_bitmapConfig) {
-	long l_bitmapConfig = p_bitmapConfig;
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	OpenGLBitmapConfig__initFields(this);
-	OpenGLBitmapConfig__uset_bitmapConfig(this, l_bitmapConfig);
-	return 0;
+    long l_bitmapConfig = p_bitmapConfig;
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    OpenGLBitmapConfig__initFields(this);
+        OpenGLBitmapConfig__uset_bitmapConfig(this, l_bitmapConfig);
+    return 0;
 }
 fn long OpenGLBitmapConfig__new_1(long p_bitmapConfig) {
-	OpenGLBitmapConfig__clinit();
-	long this = jnew(jcid_OpenGLBitmapConfig, jsize_OpenGLBitmapConfig);
-	OpenGLBitmapConfig__init_1(this, p_bitmapConfig);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    OpenGLBitmapConfig__clinit();
+    long this = jnew(jcid_OpenGLBitmapConfig, jsize_OpenGLBitmapConfig);
+    OpenGLBitmapConfig__init_1(this, p_bitmapConfig);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 

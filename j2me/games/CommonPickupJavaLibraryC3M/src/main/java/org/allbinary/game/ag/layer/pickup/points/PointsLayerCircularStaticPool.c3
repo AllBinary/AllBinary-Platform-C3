@@ -1,51 +1,53 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.game.ag.layer.pickup.points
+
 // jclass PointsLayerCircularStaticPool extends AllBinaryLayerCircularPool
 long PointsLayerCircularStaticPool__sinit = 0;
 fn long PointsLayerCircularStaticPool__clinit() {
-	if ((PointsLayerCircularStaticPool__sinit != 0)) {
-		return 0;
-	}
-	PointsLayerCircularStaticPool__sinit = 1;
-	AllBinaryLayerCircularPool__clinit();
-	return 0;
+    if (PointsLayerCircularStaticPool__sinit != 0) { return 0; }
+    PointsLayerCircularStaticPool__sinit = 1;
+    AllBinaryLayerCircularPool__clinit();
+    return 0;
 }
 fn long PointsLayerCircularStaticPool__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long PointsLayerCircularStaticPool__init_2(long this, long p_allbinaryLayerFactoryInterface, long p_total) {
-	long l_allbinaryLayerFactoryInterface = p_allbinaryLayerFactoryInterface;
-	long l_total = p_total;
-	AllBinaryLayerCircularPool__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	PointsLayerCircularStaticPool__initFields(this);
-	AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_allbinaryLayerFactoryInterface = p_allbinaryLayerFactoryInterface;
+    long l_total = p_total;
+    AllBinaryLayerCircularPool__init_0(this);
+    if (jexc != 0) { return 0; }
+    PointsLayerCircularStaticPool__initFields(this);
+        AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long PointsLayerCircularStaticPool__new_2(long p_allbinaryLayerFactoryInterface, long p_total) {
-	PointsLayerCircularStaticPool__clinit();
-	long this = jnew(jcid_PointsLayerCircularStaticPool, jsize_PointsLayerCircularStaticPool);
-	PointsLayerCircularStaticPool__init_2(this, p_allbinaryLayerFactoryInterface, p_total);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    PointsLayerCircularStaticPool__clinit();
+    long this = jnew(jcid_PointsLayerCircularStaticPool, jsize_PointsLayerCircularStaticPool);
+    PointsLayerCircularStaticPool__init_2(this, p_allbinaryLayerFactoryInterface, p_total);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long PointsLayerCircularStaticPool__m_visit_1__pO(long this, long p_sourceLayerInterface) {
-	long l_sourceLayerInterface = p_sourceLayerInterface;
-	long l_pointsLayer = jm_getNextInstance_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	long l_scoreableInterface = l_sourceLayerInterface;
-	jm_visit_1__hO(l_pointsLayer, l_scoreableInterface);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_sourceLayerInterface = p_sourceLayerInterface;
+        long l_pointsLayer = jm_getNextInstance_0(this);
+        if (jexc != 0) { return 0; }
+        long l_scoreableInterface = l_sourceLayerInterface;
+        jm_visit_1__hO(l_pointsLayer, l_scoreableInterface);
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 

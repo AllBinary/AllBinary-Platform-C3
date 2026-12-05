@@ -1,40 +1,46 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.media.audio
+
 // jclass CompositeSound extends Sound
 long CompositeSound__sinit = 0;
 fn long CompositeSound__clinit() {
-	if ((CompositeSound__sinit != 0)) {
-		return 0;
-	}
-	CompositeSound__sinit = 1;
-	Sound__clinit();
-	return 0;
+    if (CompositeSound__sinit != 0) { return 0; }
+    CompositeSound__sinit = 1;
+    Sound__clinit();
+    return 0;
 }
 fn long CompositeSound__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long CompositeSound__init_1(long this, long p_resource) {
-	long l_resource = p_resource;
-	Sound__init_1(this, l_resource);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	CompositeSound__initFields(this);
-	return 0;
+    long l_resource = p_resource;
+        Sound__init_1(this, l_resource);
+        if (jexc != 0) { return 0; }
+        CompositeSound__initFields(this);
+    return 0;
 }
 fn long CompositeSound__new_1(long p_resource) {
-	CompositeSound__clinit();
-	long this = jnew(jcid_CompositeSound, jsize_CompositeSound);
-	CompositeSound__init_1(this, p_resource);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    CompositeSound__clinit();
+    long this = jnew(jcid_CompositeSound, jsize_CompositeSound);
+    CompositeSound__init_1(this, p_resource);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long CompositeSound__m_init_0(long this) {
-	jm_setPlayerP_1__hO(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this)), 570));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        jm_setPlayerP_1__hO(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this)), 570));
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 

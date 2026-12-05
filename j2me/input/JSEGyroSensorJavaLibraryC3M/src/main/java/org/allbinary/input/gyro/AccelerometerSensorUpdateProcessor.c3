@@ -1,59 +1,57 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.input.gyro
+
 // jclass AccelerometerSensorUpdateProcessor extends Processor
 long AccelerometerSensorUpdateProcessor__sinit = 0;
 fn long AccelerometerSensorUpdateProcessor__clinit() {
-	if ((AccelerometerSensorUpdateProcessor__sinit != 0)) {
-		return 0;
-	}
-	AccelerometerSensorUpdateProcessor__sinit = 1;
-	Processor__clinit();
-	return 0;
+    if (AccelerometerSensorUpdateProcessor__sinit != 0) { return 0; }
+    AccelerometerSensorUpdateProcessor__sinit = 1;
+    Processor__clinit();
+    return 0;
 }
 fn long AccelerometerSensorUpdateProcessor__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long AccelerometerSensorUpdateProcessor__init_0(long this) {
-	Processor__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return AccelerometerSensorUpdateProcessor__initFields(this);
+    Processor__init_0(this);
+    if (jexc != 0) { return 0; }
+    return AccelerometerSensorUpdateProcessor__initFields(this);
 }
 fn long AccelerometerSensorUpdateProcessor__new_0() {
-	AccelerometerSensorUpdateProcessor__clinit();
-	long this = jnew(jcid_AccelerometerSensorUpdateProcessor, jsize_AccelerometerSensorUpdateProcessor);
-	AccelerometerSensorUpdateProcessor__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    AccelerometerSensorUpdateProcessor__clinit();
+    long this = jnew(jcid_AccelerometerSensorUpdateProcessor, jsize_AccelerometerSensorUpdateProcessor);
+    AccelerometerSensorUpdateProcessor__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long AccelerometerSensorUpdateProcessor__m_process_0(long this) {
-	long l_sensorFeatureFactory = SensorFeatureFactory__s_getInstance_0();
-	if ((jexc != 0)) {
-		return 0;
-	}
-	if (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory)))) {
-		jm_setCompleteMotionGestureInputEventListener_1__hO(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0());
-		if ((jexc != 0)) {
-			return 0;
-		}
-	} else if (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory)))) {
-		jm_setCompleteMotionGestureInputEventListener_1__hO(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0());
-		if ((jexc != 0)) {
-			return 0;
-		}
-	} else if (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(l_sensorFeatureFactory)))) {
-		jm_setCompleteMotionGestureInputEventListener_1__hU(AccelerometerSensorFactory__s_getInstance_0(), NoCompleteMotionGestureInputEventListener__s_getInstance_0());
-		if ((jexc != 0)) {
-			return 0;
-		}
-	} else {
-		jthrow(Exception__new_1(jr_str("Sensor Feature Not Set")));
-		if ((jexc != 0)) {
-			return 0;
-		}
-	}
-	return 0;
+        long l_sensorFeatureFactory = SensorFeatureFactory__s_getInstance_0();
+        if (jexc != 0) { return 0; }
+        if (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory)))) {
+            jm_setCompleteMotionGestureInputEventListener_1__hO(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0());
+            if (jexc != 0) { return 0; }
+        } else if (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory)))) {
+            jm_setCompleteMotionGestureInputEventListener_1__hO(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0());
+            if (jexc != 0) { return 0; }
+        } else if (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(l_sensorFeatureFactory)))) {
+            jm_setCompleteMotionGestureInputEventListener_1__hU(AccelerometerSensorFactory__s_getInstance_0(), NoCompleteMotionGestureInputEventListener__s_getInstance_0());
+            if (jexc != 0) { return 0; }
+        } else {
+            jthrow(Exception__new_1(jr_str("Sensor Feature Not Set")));
+            if (jexc != 0) { return 0; }
+        }
+    return 0;
 }
 

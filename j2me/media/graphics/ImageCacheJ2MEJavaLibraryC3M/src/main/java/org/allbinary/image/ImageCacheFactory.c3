@@ -1,50 +1,58 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.image
+
 // jclass ImageCacheFactory extends Object
 long ImageCacheFactory__sinit = 0;
 long ImageCacheFactory__sv_IMAGE_CACHE = 0;
 fn long ImageCacheFactory__sget_IMAGE_CACHE() {
-	ImageCacheFactory__clinit();
-	return ImageCacheFactory__sv_IMAGE_CACHE;
+    ImageCacheFactory__clinit();
+    return ImageCacheFactory__sv_IMAGE_CACHE;
 }
 fn long ImageCacheFactory__sset_IMAGE_CACHE(long v) {
-	ImageCacheFactory__clinit();
-	ImageCacheFactory__sv_IMAGE_CACHE = v;
-	return v;
+    ImageCacheFactory__clinit();
+    ImageCacheFactory__sv_IMAGE_CACHE = v;
+    return v;
 }
 fn long ImageCacheFactory__clinit() {
-	if ((ImageCacheFactory__sinit != 0)) {
-		return 0;
-	}
-	ImageCacheFactory__sinit = 1;
-	Object__clinit();
-	ImageCacheFactory__sv_IMAGE_CACHE = ImageCache__new_0();
-	return 0;
+    if (ImageCacheFactory__sinit != 0) { return 0; }
+    ImageCacheFactory__sinit = 1;
+    Object__clinit();
+    ImageCacheFactory__sv_IMAGE_CACHE = ImageCache__new_0();
+    return 0;
 }
 fn long ImageCacheFactory__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long ImageCacheFactory__init_0(long this) {
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return ImageCacheFactory__initFields(this);
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    return ImageCacheFactory__initFields(this);
 }
 fn long ImageCacheFactory__new_0() {
-	ImageCacheFactory__clinit();
-	long this = jnew(jcid_ImageCacheFactory, jsize_ImageCacheFactory);
-	ImageCacheFactory__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    ImageCacheFactory__clinit();
+    long this = jnew(jcid_ImageCacheFactory, jsize_ImageCacheFactory);
+    ImageCacheFactory__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long ImageCacheFactory__s_getInstance_0() {
-	ImageCacheFactory__clinit();
-	return ImageCacheFactory__sget_IMAGE_CACHE();
+    ImageCacheFactory__clinit();
+        return ImageCacheFactory__sget_IMAGE_CACHE();
 }
 fn long ImageCacheFactory__s_init_0() {
-	ImageCacheFactory__clinit();
-	return 0;
+    ImageCacheFactory__clinit();
+    return 0;
 }
 

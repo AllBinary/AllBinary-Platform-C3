@@ -1,43 +1,51 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.logic.system.os
+
 // jclass NoOperatingSystem extends GenericOperatingSystem
 long NoOperatingSystem__sinit = 0;
 long NoOperatingSystem__sv_NO_OPERATING_SYSTEM = 0;
 fn long NoOperatingSystem__sget_NO_OPERATING_SYSTEM() {
-	NoOperatingSystem__clinit();
-	return NoOperatingSystem__sv_NO_OPERATING_SYSTEM;
+    NoOperatingSystem__clinit();
+    return NoOperatingSystem__sv_NO_OPERATING_SYSTEM;
 }
 fn long NoOperatingSystem__sset_NO_OPERATING_SYSTEM(long v) {
-	NoOperatingSystem__clinit();
-	NoOperatingSystem__sv_NO_OPERATING_SYSTEM = v;
-	return v;
+    NoOperatingSystem__clinit();
+    NoOperatingSystem__sv_NO_OPERATING_SYSTEM = v;
+    return v;
 }
 fn long NoOperatingSystem__clinit() {
-	if ((NoOperatingSystem__sinit != 0)) {
-		return 0;
-	}
-	NoOperatingSystem__sinit = 1;
-	GenericOperatingSystem__clinit();
-	NoOperatingSystem__sv_NO_OPERATING_SYSTEM = GenericOperatingSystem__new_0();
-	return 0;
+    if (NoOperatingSystem__sinit != 0) { return 0; }
+    NoOperatingSystem__sinit = 1;
+    GenericOperatingSystem__clinit();
+    NoOperatingSystem__sv_NO_OPERATING_SYSTEM = GenericOperatingSystem__new_0();
+    return 0;
 }
 fn long NoOperatingSystem__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long NoOperatingSystem__init_0(long this) {
-	GenericOperatingSystem__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	NoOperatingSystem__initFields(this);
-	return 0;
+    GenericOperatingSystem__init_0(this);
+    if (jexc != 0) { return 0; }
+    NoOperatingSystem__initFields(this);
+    return 0;
 }
 fn long NoOperatingSystem__new_0() {
-	NoOperatingSystem__clinit();
-	long this = jnew(jcid_NoOperatingSystem, jsize_NoOperatingSystem);
-	NoOperatingSystem__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    NoOperatingSystem__clinit();
+    long this = jnew(jcid_NoOperatingSystem, jsize_NoOperatingSystem);
+    NoOperatingSystem__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 

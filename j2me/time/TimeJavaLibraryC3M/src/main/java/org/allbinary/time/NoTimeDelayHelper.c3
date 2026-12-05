@@ -1,59 +1,67 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.time
+
 // jclass NoTimeDelayHelper extends TimeDelayHelper
 long NoTimeDelayHelper__sinit = 0;
 long NoTimeDelayHelper__sv_SINGLETON = 0;
 fn long NoTimeDelayHelper__sget_SINGLETON() {
-	NoTimeDelayHelper__clinit();
-	return NoTimeDelayHelper__sv_SINGLETON;
+    NoTimeDelayHelper__clinit();
+    return NoTimeDelayHelper__sv_SINGLETON;
 }
 fn long NoTimeDelayHelper__sset_SINGLETON(long v) {
-	NoTimeDelayHelper__clinit();
-	NoTimeDelayHelper__sv_SINGLETON = v;
-	return v;
+    NoTimeDelayHelper__clinit();
+    NoTimeDelayHelper__sv_SINGLETON = v;
+    return v;
 }
 fn long NoTimeDelayHelper__clinit() {
-	if ((NoTimeDelayHelper__sinit != 0)) {
-		return 0;
-	}
-	NoTimeDelayHelper__sinit = 1;
-	TimeDelayHelper__clinit();
-	NoTimeDelayHelper__sv_SINGLETON = NoTimeDelayHelper__new_0();
-	return 0;
+    if (NoTimeDelayHelper__sinit != 0) { return 0; }
+    NoTimeDelayHelper__sinit = 1;
+    TimeDelayHelper__clinit();
+    NoTimeDelayHelper__sv_SINGLETON = NoTimeDelayHelper__new_0();
+    return 0;
 }
 fn long NoTimeDelayHelper__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long NoTimeDelayHelper__init_0(long this) {
-	TimeDelayHelper__init_1(this, 0);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	NoTimeDelayHelper__initFields(this);
-	return 0;
+        TimeDelayHelper__init_1(this, 0);
+        if (jexc != 0) { return 0; }
+        NoTimeDelayHelper__initFields(this);
+    return 0;
 }
 fn long NoTimeDelayHelper__new_0() {
-	NoTimeDelayHelper__clinit();
-	long this = jnew(jcid_NoTimeDelayHelper, jsize_NoTimeDelayHelper);
-	NoTimeDelayHelper__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    NoTimeDelayHelper__clinit();
+    long this = jnew(jcid_NoTimeDelayHelper, jsize_NoTimeDelayHelper);
+    NoTimeDelayHelper__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long NoTimeDelayHelper__m_isTimeTNT_0(long this) {
-	return 1;
+        return 1;
 }
 fn long NoTimeDelayHelper__m_isTimeSinceTNT_1__pI(long this, long p_delay) {
-	long l_delay = p_delay;
-	return 1;
+    long l_delay = p_delay;
+        return 1;
 }
 fn long NoTimeDelayHelper__m_isTime_1__pL(long this, long p_currentTime) {
-	long l_currentTime = p_currentTime;
-	return 1;
+    long l_currentTime = p_currentTime;
+        return 1;
 }
 fn long NoTimeDelayHelper__m_isTimeSince_2__pIL(long this, long p_delay, long p_currentTime) {
-	long l_delay = p_delay;
-	long l_currentTime = p_currentTime;
-	return 1;
+    long l_delay = p_delay;
+    long l_currentTime = p_currentTime;
+        return 1;
 }
 
