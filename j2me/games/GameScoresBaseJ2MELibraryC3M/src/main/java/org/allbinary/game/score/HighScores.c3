@@ -64,7 +64,7 @@ fn long HighScores__m_getTotal_0(long this) {
 }
 fn long HighScores__m_addHighScore_1__pO(long this, long p_newHighScore) {
     long l_newHighScore = p_newHighScore;
-        jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
+        jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
         if (jexc != 0) { return 0; }
     return 0;
 }

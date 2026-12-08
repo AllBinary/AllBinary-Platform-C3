@@ -45,7 +45,7 @@ fn long AllBinaryRendererBase3__m_update_1__pO(long this, long p_gl) {
             long l_openGLESImage = jm_removeAt_1__hI(AllBinaryRendererBase3__uget_list(this), 0);
             if (jexc != 0) { break; }
             if (jt(jb(l_openGLESImage != 0))) {
-                jm_set_1__hO(l_openGLESImage, l_gl);
+                jm_set_1__hO__xGL10(l_openGLESImage, l_gl);
                 if (jexc != 0) { break; }
             }
         }
@@ -54,7 +54,7 @@ fn long AllBinaryRendererBase3__m_update_1__pO(long this, long p_gl) {
 }
 fn long AllBinaryRendererBase3__m_add_1__pO(long this, long p_image) {
     long l_image = p_image;
-        jm_add_1__hO(AllBinaryRendererBase3__uget_list(this), l_image);
+        jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(this), l_image);
         if (jexc != 0) { return 0; }
     return 0;
 }

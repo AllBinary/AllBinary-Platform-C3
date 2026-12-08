@@ -43,12 +43,12 @@ fn long J2MEGameInputMapping__m_init_1__pO(long this, long p_abeClientInformatio
         if (jexc != 0) { return 0; }
         jm_init_0(J2MEKeyFactory__s_getInstance_0());
         if (jexc != 0) { return 0; }
-        PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation);
+        PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
         if (jexc != 0) { return 0; }
         if (jt(jb(jt(jb(jm_getTotalMapped_0(this) == 0)) || jt(jm_isDefaultNew_0(this))))) {
             jm_addMapping_1__hU(jm_getInputMapping_0(this), jm_getDefault_0(this));
             if (jexc != 0) { return 0; }
-            jm_save_1__hO(this, l_abeClientInformation);
+            jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
             if (jexc != 0) { return 0; }
         }
     return 0;

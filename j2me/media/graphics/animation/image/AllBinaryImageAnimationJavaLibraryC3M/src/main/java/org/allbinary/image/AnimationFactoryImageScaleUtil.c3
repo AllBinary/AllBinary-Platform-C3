@@ -69,7 +69,7 @@ fn long AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(long this, long 
             } else {
                 long l_scaledWidth = jr_d2i((jd2f(jd(jf(l_scaleX) * jf(jd2f(jl2d(l_width)))))));
                 long l_scaledHeight = jr_d2i((jd2f(jd(jf(l_scaleY) * jf(jd2f(jl2d(l_height)))))));
-                l_scaledImage = jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight);
+                l_scaledImage = jm_scale_3__hOII__xImage_int_int(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight);
                 if (jexc != 0) { return 0; }
             }
         } else {

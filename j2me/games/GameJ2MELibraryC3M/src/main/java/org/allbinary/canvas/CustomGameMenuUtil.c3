@@ -41,7 +41,7 @@ fn long CustomGameMenuUtil__s_add_1__pO(long p_canvas) {
     long l_canvas = p_canvas;
         long l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0();
         if (jexc != 0) { return 0; }
-        if (jt(AppletUtil__s_isAppletLoader_1__hO(l_canvas))) {
+        if (jt(AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas))) {
         } else if (jt(J2MEUtil__s_isHTML_0())) {
         } else {
             jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory));

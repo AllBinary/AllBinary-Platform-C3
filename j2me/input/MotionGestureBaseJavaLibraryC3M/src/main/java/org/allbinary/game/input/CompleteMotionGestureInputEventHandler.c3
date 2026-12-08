@@ -57,8 +57,8 @@ fn long CompleteMotionGestureInputEventHandler__new_0() {
 }
 fn long CompleteMotionGestureInputEventHandler__m_addListener_1__pO(long this, long p_completeMotionGestureInputEventListener) {
     long l_completeMotionGestureInputEventListener = p_completeMotionGestureInputEventListener;
-        if (jt(jnot(jm_contains_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener)))) {
-            jm_add_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener);
+        if (jt(jnot(jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener)))) {
+            jm_add_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener);
             if (jexc != 0) { return 0; }
         }
     return 0;
@@ -72,9 +72,9 @@ fn long CompleteMotionGestureInputEventHandler__m_removeAllListeners_0(long this
 }
 fn long CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(long this, long p_eventListenerInterface) {
     long l_eventListenerInterface = p_eventListenerInterface;
-        jm_remove_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface);
+        jm_remove_1__hO__xEventListenerInterface(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface);
         if (jexc != 0) { return 0; }
-        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -89,7 +89,7 @@ fn long CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(long this, lon
             while (true) {
                 long l_completeMotionGestureInputEventListener = jr_aget(jgetf_objectArray(CompleteMotionGestureInputEventHandler__uget_list(this)), l_index);
                 if (jexc != 0) { break; }
-                jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListener, l_eventObject);
+                jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListener, l_eventObject);
                 if (jexc != 0) { break; }
                 break;
             }
@@ -103,7 +103,7 @@ fn long CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(long this, lon
             }
         }
         if (jexc != 0) { return 0; }
-        BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+        BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -111,7 +111,7 @@ fn long CompleteMotionGestureInputEventHandler__m_process_2__pOO(long this, long
     long l_eventObject = p_eventObject;
     long l_eventListenerInterface = p_eventListenerInterface;
         long l_completeMotionGestureInputEventListenerInterface = l_eventListenerInterface;
-        jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListenerInterface, l_eventObject);
+        jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListenerInterface, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }

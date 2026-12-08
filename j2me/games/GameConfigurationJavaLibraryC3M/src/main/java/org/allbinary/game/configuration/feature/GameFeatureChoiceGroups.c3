@@ -76,7 +76,7 @@ fn long GameFeatureChoiceGroups__m_get_0(long this) {
 fn long GameFeatureChoiceGroups__m_add_2__pSO(long this, long p_name, long p_list) {
     long l_name = p_name;
     long l_list = p_list;
-        jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);
+        jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);
         if (jexc != 0) { return 0; }
     return 0;
 }

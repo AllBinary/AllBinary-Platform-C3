@@ -61,16 +61,16 @@ fn long FileStreamFactory__m_getFileInputStreamInstance_2__pSS(long this, long p
     long l_fileName = p_fileName;
         long l_FILEABPATH = AbPath__new_2(l_path, l_fileName);
         if (jexc != 0) { return 0; }
-        long l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+        long l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
         if (jexc != 0) { return 0; }
-        return AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+        return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
 }
 fn long FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(long this, long p_path, long p_fileName) {
     long l_path = p_path;
     long l_fileName = p_fileName;
         long l_FILEABPATH = AbPath__new_2(l_path, l_fileName);
         if (jexc != 0) { return 0; }
-        long l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+        long l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
         if (jexc != 0) { return 0; }
         if (jt(jm_exists_0(l_file))) {
             jm_delete_0(l_file);
@@ -78,14 +78,14 @@ fn long FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(long this, long 
             jm_createNewFile_0(l_file);
             if (jexc != 0) { return 0; }
         }
-        return AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+        return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
 }
 fn long FileStreamFactory__m_delete_2__pSS(long this, long p_path, long p_fileName) {
     long l_path = p_path;
     long l_fileName = p_fileName;
         long l_FILEABPATH = AbPath__new_2(l_path, l_fileName);
         if (jexc != 0) { return 0; }
-        long l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+        long l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH);
         if (jexc != 0) { return 0; }
         jm_delete_0(l_file);
         if (jexc != 0) { return 0; }

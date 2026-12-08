@@ -37,7 +37,7 @@ fn long GameInputMapping__init_2(long this, long p_name, long p_gameKey) {
     GameInputMapping__initFields(this);
         jm_setName_1__hS(this, l_name);
         if (jexc != 0) { return 0; }
-        jm_setGameKey_1__hO(this, l_gameKey);
+        jm_setGameKey_1__hO__xGameKey(this, l_gameKey);
         if (jexc != 0) { return 0; }
     return 0;
 }

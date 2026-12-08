@@ -54,13 +54,13 @@ fn long InGameMenuBehavior__s_getInstance_0() {
 fn long InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(long this, long p_allBinaryGameCanvas, long p_displayChangeEvent) {
     long l_allBinaryGameCanvas = p_allBinaryGameCanvas;
     long l_displayChangeEvent = p_displayChangeEvent;
-        jm_updateMenuFromEvent_1__hO(l_allBinaryGameCanvas, l_displayChangeEvent);
+        jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent(l_allBinaryGameCanvas, l_displayChangeEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long InGameMenuBehavior__m_initSpecialPaint_1__pO(long this, long p_allBinaryGameCanvas) {
     long l_allBinaryGameCanvas = p_allBinaryGameCanvas;
-        jm_setNonBotPaintableP_1__hO(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas));
+        jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas));
         if (jexc != 0) { return 0; }
     return 0;
 }

@@ -61,8 +61,8 @@ fn long LayerManagerEventHandler__new_0() {
 }
 fn long LayerManagerEventHandler__m_addListener_1__pO(long this, long p_layerManagerEventListener) {
     long l_layerManagerEventListener = p_layerManagerEventListener;
-        if (jt(jnot(jm_contains_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)))) {
-            jm_add_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener);
+        if (jt(jnot(jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener)))) {
+            jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener);
             if (jexc != 0) { return 0; }
         }
     return 0;
@@ -76,9 +76,9 @@ fn long LayerManagerEventHandler__m_removeAllListeners_0(long this) {
 }
 fn long LayerManagerEventHandler__m_removeListener_1__pO(long this, long p_eventListenerInterface) {
     long l_eventListenerInterface = p_eventListenerInterface;
-        jm_remove_1__hO(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface);
+        jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface);
         if (jexc != 0) { return 0; }
-        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -93,7 +93,7 @@ fn long LayerManagerEventHandler__m_fireEvent_1__pO(long this, long p_eventObjec
             while (true) {
                 long l_layerManagerEventListener = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index);
                 if (jexc != 0) { break; }
-                jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
+                jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject);
                 if (jexc != 0) { break; }
                 break;
             }
@@ -107,7 +107,7 @@ fn long LayerManagerEventHandler__m_fireEvent_1__pO(long this, long p_eventObjec
             }
         }
         if (jexc != 0) { return 0; }
-        BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+        BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -122,7 +122,7 @@ fn long LayerManagerEventHandler__m_fireDeleteEvent_1__pO(long this, long p_even
             while (true) {
                 long l_layerManagerEventListener = jr_aget(jgetf_objectArray(LayerManagerEventHandler__uget_list(this)), l_index);
                 if (jexc != 0) { break; }
-                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
+                jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject);
                 if (jexc != 0) { break; }
                 break;
             }
@@ -145,7 +145,7 @@ fn long LayerManagerEventHandler__m_fireDeleteEvent_1__pO(long this, long p_even
                 l_eventListenerInterface = jr_aget(jgetf_objectArray(l_eventListenerInterfaceList), l_listenerIndex);
                 if (jexc != 0) { break; }
                 l_layerManagerEventListenerInterface = (l_eventListenerInterface);
-                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject);
+                jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject);
                 if (jexc != 0) { break; }
                 break;
             }
@@ -165,7 +165,7 @@ fn long LayerManagerEventHandler__m_process_2__pOO(long this, long p_eventObject
     long l_eventObject = p_eventObject;
     long l_eventListenerInterface = p_eventListenerInterface;
         long l_layerManagerEventListenerInterface = (l_eventListenerInterface);
-        jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject);
+        jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }

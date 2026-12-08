@@ -70,7 +70,7 @@ fn long UpDownVectorAI__m_processAI_1__pO(long this, long p_allBinaryLayerManage
             UpDownVectorAI__uset_index(this, ji(UpDownVectorAI__uget_index(this) + 1));
         } else {
             UpDownVectorAI__uset_index(this, 0);
-            jm_processAI_1__hO(this, l_allBinaryLayerManager);
+            jm_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
             if (jexc != 0) { return 0; }
         }
     return 0;

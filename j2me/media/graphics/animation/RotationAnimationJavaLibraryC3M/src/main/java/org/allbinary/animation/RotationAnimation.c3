@@ -81,15 +81,15 @@ fn long RotationAnimation__m_setFrame_1__pI(long this, long p_index) {
 }
 fn long RotationAnimation__m_setFrameByDirection_1__pO(long this, long p_direction) {
     long l_direction = p_direction;
-        long l_angle = jm_getFrameAngle_1__hO(RotationAnimation__uget_directionUtil(this), l_direction);
+        long l_angle = jm_getFrameAngle_1__hO__xDirection(RotationAnimation__uget_directionUtil(this), l_direction);
         if (jexc != 0) { return 0; }
-        jm_adjustFrameToAngle_1__hO(this, l_angle);
+        jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long RotationAnimation__m_setFrameToAngle_1__pO(long this, long p_angle) {
     long l_angle = p_angle;
-        jm_adjustFrameToAngle_1__hO(this, l_angle);
+        jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
         if (jexc != 0) { return 0; }
     return 0;
 }

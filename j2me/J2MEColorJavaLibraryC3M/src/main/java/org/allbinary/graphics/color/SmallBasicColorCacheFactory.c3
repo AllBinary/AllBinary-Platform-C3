@@ -91,7 +91,7 @@ fn long SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(long this, long p_co
         long l_ALPHA_MASK = ji(0xFF000000);
         l_basicColor = jm_createInstanceAN_3__hIIS(BasicColorFactory__s_getInstance_0(), (l_colorAsInt & l_ALPHA_MASK), (l_colorAsInt & 0x00FFFFFF), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
         if (jexc != 0) { return 0; }
-        jm_add_1__hO(this, l_basicColor);
+        jm_add_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
         return l_basicColor;
 }

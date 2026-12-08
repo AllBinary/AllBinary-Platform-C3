@@ -32,7 +32,7 @@ fn long GameScrollMenuPaintable__init_4(long this, long p_mainDemoStatePaintable
         BasicGameDemoPaintable__init_3(this, l_mainDemoStatePaintable, l_ownershipPaintable, l_helpPaintableInterface);
         if (jexc != 0) { return 0; }
         GameScrollMenuPaintable__initFields(this);
-        jm_setColor_1__hO(this, l_basicColor);
+        jm_setColor_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
         jm_addListenerInterface_1__hO(ColorChangeEventHandler__s_getInstance_0(), this);
         if (jexc != 0) { return 0; }
@@ -63,9 +63,9 @@ fn long GameScrollMenuPaintable__m_setColor_1__pO(long this, long p_basicColor) 
         if (jexc != 0) { return 0; }
         long l_scrollSelectionForm = jm_getForm_0(l_formPaintable);
         if (jexc != 0) { return 0; }
-        jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
+        jm_setBasicColorP_1__hO__xBasicColor(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
         if (jexc != 0) { return 0; }
-        jm_setButtonBasicColor_1__hO(l_scrollSelectionForm, l_basicColor);
+        jm_setButtonBasicColor_1__hO__xBasicColor(l_scrollSelectionForm, l_basicColor);
         if (jexc != 0) { return 0; }
         long l_item = 0;
         long l_stringComponent = 0;
@@ -83,7 +83,7 @@ fn long GameScrollMenuPaintable__m_setColor_1__pO(long this, long p_basicColor) 
             l_stringComponent = jm_getLabelStringComponent_0(l_item);
             if (jexc != 0) { break; }
             if (jt(jb(l_stringComponent != 0))) {
-                jm_setForegroundBasicColor_1__hO(l_stringComponent, l_basicColor);
+                jm_setForegroundBasicColor_1__hO__xBasicColor(l_stringComponent, l_basicColor);
                 if (jexc != 0) { break; }
             }
             }

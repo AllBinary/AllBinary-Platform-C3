@@ -32,7 +32,7 @@ fn long ColorFillBasePaintable__init_1(long this, long p_basicColor) {
     Paintable__init_0(this);
     if (jexc != 0) { return 0; }
     ColorFillBasePaintable__initFields(this);
-        jm_setBasicColorP_1__hO(this, l_basicColor);
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
     return 0;
 }

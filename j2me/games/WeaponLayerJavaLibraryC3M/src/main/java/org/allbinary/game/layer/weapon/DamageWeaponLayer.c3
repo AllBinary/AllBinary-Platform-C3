@@ -39,7 +39,7 @@ fn long DamageWeaponLayer__init_11(long this, long p_name, long p_remoteInfo, lo
         WeaponLayer__init_8(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition);
         if (jexc != 0) { return 0; }
         DamageWeaponLayer__initFields(this);
-        jm_setCollidableInferface_1__hO(this, CollidableDamageWeaponBehavior__new_1(1));
+        jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior(this, CollidableDamageWeaponBehavior__new_1(1));
         if (jexc != 0) { return 0; }
     return 0;
 }

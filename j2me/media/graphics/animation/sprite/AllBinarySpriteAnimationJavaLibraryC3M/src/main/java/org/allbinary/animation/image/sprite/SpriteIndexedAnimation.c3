@@ -90,7 +90,7 @@ fn long SpriteIndexedAnimation__m_paintFrame_4__pOIII(long this, long p_graphics
         if (jexc != 0) { return 0; }
         jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y);
         if (jexc != 0) { return 0; }
-        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+        jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -100,13 +100,13 @@ fn long SpriteIndexedAnimation__m_paintXY_3__pOII(long this, long p_graphics, lo
     long l_y = p_y;
         jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y);
         if (jexc != 0) { return 0; }
-        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+        jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long SpriteIndexedAnimation__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+        jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }

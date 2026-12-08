@@ -56,7 +56,7 @@ fn long ScoreHudWidget__m_updateMeasurement_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
         ScoreHudWidget__uset_updateMaxWidth(this, ji(jm_getSize_0(l_font) * 5));
         if (jexc != 0) { return 0; }
-        NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics);
+        NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }

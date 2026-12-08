@@ -35,7 +35,7 @@ fn long VectorAnimationInterfaceFactory__init_3(long this, long p_currentPoints,
     if (jexc != 0) { return 0; }
     VectorAnimationInterfaceFactory__initFields(this);
         VectorAnimationInterfaceFactory__uset_currentPoints(this, l_currentPoints);
-        jm_setBasicColorP_1__hO(this, l_basicColor);
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
         VectorAnimationInterfaceFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory);
     return 0;

@@ -38,7 +38,7 @@ fn long RectangleAdjustedAnimation__init_5(long this, long p_width, long p_heigh
         RectangleAdjustedAnimation__uset_height(this, l_height);
         RectangleAdjustedAnimation__uset_offsetX(this, l_offsetX);
         RectangleAdjustedAnimation__uset_offsetY(this, l_offsetY);
-        jm_setBasicColorP_1__hO(this, l_basicColor);
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -87,7 +87,7 @@ fn long RectangleAdjustedAnimation__m_getBasicColorP_0(long this) {
 }
 fn long RectangleAdjustedAnimation__m_setBasicColorP_1__pO(long this, long p_basicColor) {
     long l_basicColor = p_basicColor;
-        Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+        Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
     return 0;
 }

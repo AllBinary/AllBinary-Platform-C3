@@ -56,7 +56,7 @@ fn long GameMidletEventHandler__m_process_2__pOO(long this, long p_eventObject, 
     long l_eventObject = p_eventObject;
     long l_eventListenerInterface = p_eventListenerInterface;
         long l_gameMidletEventListener = l_eventListenerInterface;
-        jm_onGameEnd_1__hO(l_gameMidletEventListener, l_eventObject);
+        jm_onGameEnd_1__hO__xAllBinaryEventObject(l_gameMidletEventListener, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }

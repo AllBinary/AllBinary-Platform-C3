@@ -73,12 +73,12 @@ fn long CollidableBaseBehavior__m_collide_2__pOO(long this, long p_ownerLayer, l
 fn long CollidableBaseBehavior__m_isCollision_2__pOO(long this, long p_ownerLayer, long p_collisionLayer) {
     long l_ownerLayer = p_ownerLayer;
     long l_collisionLayer = p_collisionLayer;
-        return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
+        return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
 }
 fn long CollidableBaseBehavior__m_isCollisionInterface_2__pOO(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
     long l_ownerLayer = p_ownerLayer;
     long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
-        return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
 }
 fn long CollidableBaseBehavior__m_collideInterface_2__pOO(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
     long l_ownerLayer = p_ownerLayer;

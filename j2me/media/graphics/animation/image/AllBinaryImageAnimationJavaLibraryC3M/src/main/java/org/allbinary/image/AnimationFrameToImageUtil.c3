@@ -63,7 +63,7 @@ fn long AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(long this, lon
         long l_tranlateY = (jishr(l_height, 2));
         jm_translate_2__hII(l_graphics, l_tranlateX, l_tranlateY);
         if (jexc != 0) { return 0; }
-        jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0);
+        jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0);
         if (jexc != 0) { return 0; }
         jm_translate_2__hII(l_graphics, ji(0 - l_tranlateX), ji(0 - l_tranlateY));
         if (jexc != 0) { return 0; }
@@ -77,7 +77,7 @@ fn long AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(long this, long p_wid
         if (jexc != 0) { return 0; }
         long l_graphics = jm_getGraphics_0(l_image);
         if (jexc != 0) { return 0; }
-        jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0);
+        jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0);
         if (jexc != 0) { return 0; }
         return l_image;
 }

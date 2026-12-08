@@ -66,7 +66,7 @@ fn long LifePickedUpLayerInterfaceFactory__s_getInstance_0() {
 }
 fn long LifePickedUpLayerInterfaceFactory__m_process_1__pO(long this, long p_sourceLayerInterface) {
     long l_sourceLayerInterface = p_sourceLayerInterface;
-        jm_visit_1__hO(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
+        jm_visit_1__hO__xAllBinaryLayer(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
         if (jexc != 0) { return 0; }
     return 0;
 }

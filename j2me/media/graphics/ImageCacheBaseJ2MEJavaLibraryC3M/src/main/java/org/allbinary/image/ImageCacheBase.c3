@@ -88,7 +88,7 @@ fn long ImageCacheBase__new_0() {
 }
 fn long ImageCacheBase__m_getImage_1__pO(long this, long p_resourceId) {
     long l_resourceId = p_resourceId;
-        long l_imageCanBeNull = jm_get_1__hO(ImageCacheBase__uget_hashtable(this), l_resourceId);
+        long l_imageCanBeNull = jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(this), l_resourceId);
         if (jexc != 0) { return 0; }
         if (jt(jb(l_imageCanBeNull == 0))) {
             return NullImage__sget_NULL_IMAGE();
@@ -175,7 +175,7 @@ fn long ImageCacheBase__m_createImage_3__pSII(long this, long p_caller, long p_w
 fn long ImageCacheBase__m_createImageFromInputStream_2__pOO(long this, long p_key, long p_inputStream) {
     long l_key = p_key;
     long l_inputStream = p_inputStream;
-        return jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream);
+        return jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(this), l_key, l_inputStream);
 }
 fn long ImageCacheBase__m_toString_0(long this) {
         long l_stringBuffer = StringMaker__new_0();

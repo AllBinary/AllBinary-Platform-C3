@@ -85,7 +85,7 @@ fn long HighScoresCanvasLevelChangeInputProcessor__m_update_0(long this) {
                 if (!jt(jb(l_index < l_size))) { break; }
             long l_anyType = jr_aget(jgetf_objectArray(l_list), l_index);
             if (jexc != 0) { break; }
-            long l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+            long l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
             if (jexc != 0) { break; }
             if (jt(jb(l_key == Canvas__sget_RIGHT()))) {
                 jm_nextGameLevel_0(jm_getGameInfo_0(jm_getHighScoresCanvas_0(this)));
@@ -105,7 +105,7 @@ fn long HighScoresCanvasLevelChangeInputProcessor__m_update_0(long this) {
 }
 fn long HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         long l_width = jm_getLastWidth_0(HighScoresCanvasLevelChangeInputProcessor__uget_displayInfoSingleton(this));
         if (jexc != 0) { return 0; }

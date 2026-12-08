@@ -48,7 +48,7 @@ fn long PopupCommandFormInputProcessor__m_processInput_1__pI(long this, long p_k
 }
 fn long PopupCommandFormInputProcessor__m_processMotionInput_1__pO(long this, long p_motionGestureEvent) {
     long l_motionGestureEvent = p_motionGestureEvent;
-        CommandFormInputProcessor__m_processMotionInput_1__hO(this, l_motionGestureEvent);
+        CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }

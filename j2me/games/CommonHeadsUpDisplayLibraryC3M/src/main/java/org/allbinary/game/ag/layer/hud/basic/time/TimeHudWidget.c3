@@ -69,9 +69,9 @@ fn long TimeHudWidget__m_updateMeasurement_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
         TimeHudWidget__uset_updateMaxWidth(this, ji(jm_getSize_0(l_font) * 5));
         if (jexc != 0) { return 0; }
-        TimeHudWidget__uset_offset(this, ji(jm_stringWidth_1__hS(l_font, TimeHudWidget__uget_TIME_STRING(this)) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 3)));
+        TimeHudWidget__uset_offset(this, ji(jm_stringWidth_1__hS(l_font, TimeHudWidget__uget_TIME_STRING(this)) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 3)));
         if (jexc != 0) { return 0; }
-        BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+        BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }

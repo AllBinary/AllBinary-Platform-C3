@@ -65,15 +65,15 @@ fn long LevelLayersFinder__m_get_1__pO(long this, long p_hashtable) {
         long l_layerHashtableCanBeNull = 0;
         long l_integerCanBeNull = 0;
         long l_cachedIntegerCanBeNull = 0;
-        while (jt(jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))) {
-            l_layerHashtableCanBeNull = jm_get_1__hO(l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration));
+        while (jt(jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))) {
+            l_layerHashtableCanBeNull = jm_get_1__hO__xAny(l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration));
             if (jexc != 0) { break; }
-            l_integerCanBeNull = jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID());
+            l_integerCanBeNull = jm_get_1__hO__xAny(l_layerHashtableCanBeNull, Layer__sget_ID());
             if (jexc != 0) { break; }
             l_cachedIntegerCanBeNull = jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull));
             if (jexc != 0) { break; }
-            if (jt(jnot(jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull)))) {
-                jm_add_1__hO(l_list, l_cachedIntegerCanBeNull);
+            if (jt(jnot(jm_contains_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull)))) {
+                jm_add_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull);
                 if (jexc != 0) { break; }
             }
         }

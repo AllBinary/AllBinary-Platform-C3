@@ -74,7 +74,7 @@ fn long CheatGameInputProcessor__m_update_0(long this) {
                     if (!jt(jb(l_index < l_size))) { break; }
                 long l_anyType = jr_aget(jgetf_objectArray(l_list), l_index);
                 if (jexc != 0) { break; }
-                long l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+                long l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
                 if (jexc != 0) { break; }
                 if (jt(jb(l_key == jm_getId_0(jgetf_LEVEL_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) {
                     jm_strafeLeft_0(CheatGameInputProcessor__sget_inputProcessor());

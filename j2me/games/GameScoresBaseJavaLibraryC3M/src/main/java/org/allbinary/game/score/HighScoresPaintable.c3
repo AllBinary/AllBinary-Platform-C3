@@ -67,7 +67,7 @@ fn long HighScoresPaintable__m_onEvent_1__pO(long this, long p_eventObject) {
 }
 fn long HighScoresPaintable__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         long l_width = jm_getLastWidth_0(HighScoresPaintable__uget_displayInfoSingleton(this));
         if (jexc != 0) { return 0; }

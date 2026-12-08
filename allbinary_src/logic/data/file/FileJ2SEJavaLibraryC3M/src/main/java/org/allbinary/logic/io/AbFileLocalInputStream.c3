@@ -26,7 +26,7 @@ fn long AbFileLocalInputStream__initFields(long this) {
 }
 fn long AbFileLocalInputStream__init_1(long this, long p_file) {
     long l_file = p_file;
-        AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
+        AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)));
         if (jexc != 0) { return 0; }
         AbFileLocalInputStream__initFields(this);
     return 0;

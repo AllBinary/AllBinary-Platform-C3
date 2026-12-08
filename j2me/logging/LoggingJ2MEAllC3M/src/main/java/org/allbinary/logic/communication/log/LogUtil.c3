@@ -67,7 +67,7 @@ fn long LogUtil__m_putL_1__pO(long this, long p_log) {
         if (jexc != 0) { return 0; }
         long l_exception = jm_getThrowable_0(l_log);
         if (jexc != 0) { return 0; }
-        jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception);
+        jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -78,7 +78,7 @@ fn long LogUtil__m_putF_3__pSOS(long this, long p_specialMessage, long p_anyType
         long l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0());
         if (jexc != 0) { return 0; }
         if (jt(jb(jr_classNameOf(l_anyType) != 0))) {
-            l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))));
+            l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))));
             if (jexc != 0) { return 0; }
         }
         long l_message = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage);
@@ -109,14 +109,14 @@ fn long LogUtil__m_put_4__pSOSO(long this, long p_specialMessage, long p_anyType
         long l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0());
         if (jexc != 0) { return 0; }
         if (jt(jb(jr_classNameOf(l_anyType) != 0))) {
-            long l_hashCodeValue = jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType);
+            long l_hashCodeValue = jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType);
             if (jexc != 0) { return 0; }
             long l_hexString = Integer__s_toHexString_1__hI(l_hashCodeValue);
             if (jexc != 0) { return 0; }
             l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)));
             if (jexc != 0) { return 0; }
         }
-        long l_message = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
+        long l_message = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
         if (jexc != 0) { return 0; }
         jr_print(LogUtil__uget_LOG_SUCCESS(this));
         if (jexc != 0) { return 0; }

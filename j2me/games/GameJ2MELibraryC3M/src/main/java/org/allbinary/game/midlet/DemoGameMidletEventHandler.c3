@@ -56,7 +56,7 @@ fn long DemoGameMidletEventHandler__m_process_2__pOO(long this, long p_eventObje
     long l_eventObject = p_eventObject;
     long l_eventListenerInterface = p_eventListenerInterface;
         long l_demoGameMidletEventListener = l_eventListenerInterface;
-        jm_onDemoGameMidletEvent_1__hO(l_demoGameMidletEventListener, l_eventObject);
+        jm_onDemoGameMidletEvent_1__hO__xDemoGameMidletEvent(l_demoGameMidletEventListener, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }

@@ -107,7 +107,7 @@ fn long InputToGameKeyMapping__m_addMapping_1__pO(long this, long p_inputToGameK
             long l_input = jm_getInstance_1__hI(l_inputToGameKeyMapping, l_index);
             if (jexc != 0) { break; }
             if (jt(jb(l_input != jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this))))) {
-                jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO(l_inputToGameKeyMapping, l_input));
+                jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input));
                 if (jexc != 0) { break; }
             }
             }
@@ -129,7 +129,7 @@ fn long InputToGameKeyMapping__m_addAll_2__pOO(long this, long p_input, long p_l
                 if (!jt(jb(l_index >= 0))) { break; }
             long l_mappedToInput = jr_aget(jgetf_objectArray(l_list), l_index);
             if (jexc != 0) { break; }
-            jm_add_2__hOO(this, l_input, l_mappedToInput);
+            jm_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
             if (jexc != 0) { break; }
             }
         }
@@ -139,18 +139,18 @@ fn long InputToGameKeyMapping__m_addAll_2__pOO(long this, long p_input, long p_l
 fn long InputToGameKeyMapping__m_add_2__pOO(long this, long p_input, long p_mappedToInput) {
     long l_input = p_input;
     long l_mappedToInput = p_mappedToInput;
-        InputMapping__m_add_2__hOO(this, l_input, l_mappedToInput);
+        InputMapping__m_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
         if (jexc != 0) { return 0; }
-        jm_set_2__hOO(this, l_input, l_mappedToInput);
+        jm_set_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long InputToGameKeyMapping__m_remove_2__pOO(long this, long p_input, long p_mappedToInput) {
     long l_input = p_input;
     long l_mappedToInput = p_mappedToInput;
-        jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_input)), jr_str(" == ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str("InputToGameKeyMapping::remove"));
+        jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_input)), jr_str(" == ")), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str("InputToGameKeyMapping::remove"));
         if (jexc != 0) { return 0; }
-        InputMapping__m_remove_2__hOO(this, l_input, l_mappedToInput);
+        InputMapping__m_remove_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
         if (jexc != 0) { return 0; }
         jm_set_2__hOU(this, l_input, jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this)));
         if (jexc != 0) { return 0; }
@@ -189,7 +189,7 @@ fn long InputToGameKeyMapping__m_getReverseInstance_1__pI(long this, long p_id) 
                 long l_input = jm_getInstanceById_1__hI(l_inputFactory, l_index);
                 if (jexc != 0) { break; }
                 if (jt(jb(l_input != 0))) {
-                    jm_add_1__hO(l_list, l_input);
+                    jm_add_1__hO__xInput(l_list, l_input);
                     if (jexc != 0) { break; }
                 }
             }
@@ -242,7 +242,7 @@ fn long InputToGameKeyMapping__m_init_1__pO(long this, long p_canvas) {
         while (true) {
             long l_negativePlatformToGameKeyMapping = jr_newArray(0);
             if (jexc != 0) { break; }
-            long l_smallestKey = jm_getSmallestCanvasGameKeyCode_1__hO(this, l_canvas);
+            long l_smallestKey = jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(this, l_canvas);
             if (jexc != 0) { break; }
             if (jt(jb(l_smallestKey < 0))) {
                 l_smallestKey = ji(l_smallestKey - 1);

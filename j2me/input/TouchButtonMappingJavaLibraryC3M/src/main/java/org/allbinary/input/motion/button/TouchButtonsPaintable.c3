@@ -61,7 +61,7 @@ fn long TouchButtonsPaintable__m_paint_1__pO(long this, long p_graphics) {
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
             if (jexc != 0) { break; }
-            jm_paint_1__hO(l_touchButton, l_graphics);
+            jm_paint_1__hO__xGraphics(l_touchButton, l_graphics);
             if (jexc != 0) { break; }
             }
         }
@@ -74,7 +74,7 @@ fn long TouchButtonsPaintable__m_paint_1__pO(long this, long p_graphics) {
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
             if (jexc != 0) { break; }
-            jm_paintHint_1__hO(l_touchButton, l_graphics);
+            jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics);
             if (jexc != 0) { break; }
             }
         }

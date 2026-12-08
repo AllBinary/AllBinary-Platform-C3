@@ -54,7 +54,7 @@ fn long FontDebugFactory__s_getInstance_0() {
 fn long FontDebugFactory__m_setFont_2__pOO(long this, long p_font, long p_graphics) {
     long l_font = p_font;
     long l_graphics = p_graphics;
-        jm_setFont_1__hO(l_graphics, l_font);
+        jm_setFont_1__hO__xFont(l_graphics, l_font);
         if (jexc != 0) { return 0; }
     return 0;
 }

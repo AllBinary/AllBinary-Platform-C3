@@ -43,7 +43,7 @@ fn long KeyValuePersistance__new_1(long p_recordId) {
 }
 fn long KeyValuePersistance__m_loadAll_1__pO(long this, long p_abeClientInformation) {
     long l_abeClientInformation = p_abeClientInformation;
-        jm_loadAllSize_2__hOI(this, l_abeClientInformation, 1);
+        jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, 1);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -52,7 +52,7 @@ fn long KeyValuePersistance__m_loadAllSize_2__pOI(long this, long p_abeClientInf
     long l_size = p_size;
         long l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE();
         while (true) {
-            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
             if (jexc != 0) { break; }
             long l_recordEnum = jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1);
             if (jexc != 0) { break; }
@@ -73,7 +73,7 @@ fn long KeyValuePersistance__m_loadAllSize_2__pOI(long this, long p_abeClientInf
                 if (jexc != 0) { break; }
                 jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, jgetf_LOADING_ID(KeyValuePersistance__uget_persistanceStrings(this))), l_id)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)));
                 if (jexc != 0) { break; }
-                l_recordAsBytes = jm_getRecord_2__hOI(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id);
+                l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id);
                 if (jexc != 0) { break; }
                 if (jt(jb(l_recordAsBytes != 0))) {
                     l_byteArrayInputStream = ByteArrayInputStream__new_1(l_recordAsBytes);
@@ -102,7 +102,7 @@ fn long KeyValuePersistance__m_loadAllSize_2__pOI(long this, long p_abeClientInf
                         }
                     }
                     if (jexc != 0) { break; }
-                    jm_add_1__hO(KeyValuePersistance__uget_valueList(this), l_hashtable);
+                    jm_add_1__hO__xABHashtable(KeyValuePersistance__uget_valueList(this), l_hashtable);
                     if (jexc != 0) { break; }
                     jm_add_1__hU(KeyValuePersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
                     if (jexc != 0) { break; }
@@ -136,9 +136,9 @@ fn long KeyValuePersistance__m_save_2__pOO(long this, long p_abeClientInformatio
     long l_hashtable = p_hashtable;
         long l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE();
         while (true) {
-            jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)));
+            jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)));
             if (jexc != 0) { break; }
-            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
             if (jexc != 0) { break; }
             long l_byteArrayOutputStream = ByteArrayOutputStream__new_0();
             if (jexc != 0) { break; }
@@ -147,7 +147,7 @@ fn long KeyValuePersistance__m_save_2__pOO(long this, long p_abeClientInformatio
             long l_value = 0;
             long l_commonSeps = CommonSeps__s_getInstance_0();
             if (jexc != 0) { break; }
-            long l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+            long l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
             if (jexc != 0) { break; }
             long l_anyType = 0;
             long l_size = jr_alen(l_objectArray);
@@ -160,13 +160,13 @@ fn long KeyValuePersistance__m_save_2__pOO(long this, long p_abeClientInformatio
                     }
                     jfirst_N73961 = false;
                     if (!jt(jb(l_index < l_size))) { break; }
-                jm_writeUTF_1__hO(l_outputStream, jr_aget(l_objectArray, l_index));
+                jm_writeUTF_1__hO__xString(l_outputStream, jr_aget(l_objectArray, l_index));
                 if (jexc != 0) { break; }
                 jm_writeUTF_1__hS(l_outputStream, jgetf_EQUALS(l_commonSeps));
                 if (jexc != 0) { break; }
                 l_anyType = jr_aget(l_objectArray, l_index);
                 if (jexc != 0) { break; }
-                l_value = jm_get_1__hO(l_hashtable, l_anyType);
+                l_value = jm_get_1__hO__xAny(l_hashtable, l_anyType);
                 if (jexc != 0) { break; }
                 jm_writeUTF_1__hS(l_outputStream, l_value);
                 if (jexc != 0) { break; }

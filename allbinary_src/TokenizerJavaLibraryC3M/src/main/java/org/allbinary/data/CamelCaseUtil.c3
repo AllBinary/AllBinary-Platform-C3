@@ -65,7 +65,7 @@ fn long CamelCaseUtil__m_getAsCamelCase_2__pSO(long this, long p_string, long p_
         if (jexc != 0) { return 0; }
         long l_tokenizer = Tokenizer__new_1(jgetf_UNDERSCORE(CamelCaseUtil__uget_commonSeps(this)));
         if (jexc != 0) { return 0; }
-        jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list);
+        jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, l_string, l_list);
         if (jexc != 0) { return 0; }
         long l_size = jm_size_0(l_list);
         if (jexc != 0) { return 0; }

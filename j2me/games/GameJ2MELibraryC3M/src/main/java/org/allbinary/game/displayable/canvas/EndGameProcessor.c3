@@ -54,7 +54,7 @@ fn long EndGameProcessor__m_process_0(long this) {
                     if (jt(jb(l_highScores != NullHighScoresSingletonFactory__s_getInstance_0()))) {
                         jm_selectHighScores_0(l_highScoresBase);
                         if (jexc != 0) { return 0; }
-                        jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores);
+                        jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores);
                         if (jexc != 0) { return 0; }
                         jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)));
                         if (jexc != 0) { return 0; }

@@ -67,13 +67,13 @@ fn long GameConfigurationUtil__s_getInstance_0() {
 fn long GameConfigurationUtil__m_change_2__pOO(long this, long p_gameOptionsForm, long p_gauge) {
     long l_gameOptionsForm = p_gameOptionsForm;
     long l_gauge = p_gauge;
-        jm_update_1__hO(this, l_gauge);
+        jm_update_1__hO__xGameConfigurationGauge(this, l_gauge);
         if (jexc != 0) { return 0; }
         long l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0();
         if (jexc != 0) { return 0; }
         long l_gameConfiguration = jm_getInstanceByName_1__hS(l_gameConfigurationSingleton, jm_getLabel_0(l_gauge));
         if (jexc != 0) { return 0; }
-        jm_updateChallange_2__hOO(this, l_gameOptionsForm, l_gameConfiguration);
+        jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(this, l_gameOptionsForm, l_gameConfiguration);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -103,7 +103,7 @@ fn long GameConfigurationUtil__m_update_1__pO(long this, long p_gauge) {
         if (jexc != 0) { return 0; }
         jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_UPDATE(GameConfigurationUtil__uget_commonStrings(this)));
         if (jexc != 0) { return 0; }
-        jm_setValue_1__hO(l_gameConfiguration, l_value);
+        jm_setValue_1__hO__xInteger(l_gameConfiguration, l_value);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -153,12 +153,12 @@ fn long GameConfigurationUtil__m_updateChallange_2__pOO(long this, long p_gameOp
             if (jexc != 0) { return 0; }
             {
                 long l_index = 0;
-                bool jfirst_N79827 = true;
+                bool jfirst_N80197 = true;
                 while (true) {
-                    if (!jfirst_N79827) {
+                    if (!jfirst_N80197) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N79827 = false;
+                    jfirst_N80197 = false;
                     if (!jt(jb(l_index < l_size))) { break; }
                 long l_item = jm_get_1__hI(l_gameOptionsForm, l_index);
                 if (jexc != 0) { break; }

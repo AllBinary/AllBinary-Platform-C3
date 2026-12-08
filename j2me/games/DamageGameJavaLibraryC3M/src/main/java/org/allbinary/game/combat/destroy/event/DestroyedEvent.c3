@@ -34,7 +34,7 @@ fn long DestroyedEvent__init_1(long this, long p_combatGameCanvas) {
         AllBinaryEventObject__init_1(this, DestroyedEventHandler__s_getInstance_0());
         if (jexc != 0) { return 0; }
         DestroyedEvent__initFields(this);
-        jm_setAllBinaryGameCanvas_1__hO(this, l_combatGameCanvas);
+        jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(this, l_combatGameCanvas);
         if (jexc != 0) { return 0; }
     return 0;
 }

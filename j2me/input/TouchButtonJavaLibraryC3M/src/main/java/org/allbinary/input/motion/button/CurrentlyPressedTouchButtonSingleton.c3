@@ -64,7 +64,7 @@ fn long CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI(long this, long p
 }
 fn long CurrentlyPressedTouchButtonSingleton__m_remove_1__pO(long this, long p_touchButtonInput) {
     long l_touchButtonInput = p_touchButtonInput;
-        return jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+        return jm_remove_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
 }
 fn long CurrentlyPressedTouchButtonSingleton__m_get_1__pI(long this, long p_index) {
     long l_index = p_index;
@@ -72,11 +72,11 @@ fn long CurrentlyPressedTouchButtonSingleton__m_get_1__pI(long this, long p_inde
 }
 fn long CurrentlyPressedTouchButtonSingleton__m_contains_1__pO(long this, long p_touchButtonInput) {
     long l_touchButtonInput = p_touchButtonInput;
-        return jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+        return jm_contains_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
 }
 fn long CurrentlyPressedTouchButtonSingleton__m_add_1__pO(long this, long p_touchButtonInput) {
     long l_touchButtonInput = p_touchButtonInput;
-        jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+        jm_add_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
         if (jexc != 0) { return 0; }
     return 0;
 }

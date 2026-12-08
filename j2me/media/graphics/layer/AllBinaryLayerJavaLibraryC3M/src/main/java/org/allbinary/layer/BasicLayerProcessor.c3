@@ -55,8 +55,8 @@ fn long BasicLayerProcessor__new_0() {
 }
 fn long BasicLayerProcessor__m_add_1__pO(long this, long p_layerInterface) {
     long l_layerInterface = p_layerInterface;
-        if (jt(jnot(jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface)))) {
-            jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface);
+        if (jt(jnot(jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface)))) {
+            jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface);
             if (jexc != 0) { return 0; }
         }
     return 0;

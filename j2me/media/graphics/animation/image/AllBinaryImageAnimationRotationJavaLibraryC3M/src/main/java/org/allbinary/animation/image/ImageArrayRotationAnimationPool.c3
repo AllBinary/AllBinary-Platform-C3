@@ -55,7 +55,7 @@ fn long ImageArrayRotationAnimationPool__s_getInstance_0() {
 }
 fn long ImageArrayRotationAnimationPool__m_remove_1__pO(long this, long p_key) {
     long l_key = p_key;
-        long l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO(this, l_key);
+        long l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO__xAny(this, l_key);
         if (jexc != 0) { return 0; }
         long l_allBinaryImageRotationAnimationInfo = l_key;
         long l_imageArrayRotationAnimationCacheable = (l_cacheableInterface);

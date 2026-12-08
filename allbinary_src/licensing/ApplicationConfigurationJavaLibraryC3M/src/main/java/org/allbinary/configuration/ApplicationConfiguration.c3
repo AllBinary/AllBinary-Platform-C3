@@ -167,7 +167,7 @@ fn long ApplicationConfiguration__m_write_0(long this) {
         {
             long jsave_N73076 = jexc;
             jexc = 0;
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable);
+            jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable);
             if (jexc != 0) { return 0; }
             if (jexc == 0) { jexc = jsave_N73076; }
         }
@@ -179,7 +179,7 @@ fn long ApplicationConfiguration__m_update_1__pO(long this, long p_gameFeature) 
         if (jt(jb(l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0())))) {
             long l_features = Features__s_getInstance_0();
             if (jexc != 0) { return 0; }
-            if (jt(jm_isFeature_1__hO(l_features, l_gameFeature))) {
+            if (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))) {
                 if (jt(jnot(jm_isFullscreen_0(this)))) {
                     jm_setFullscreen_1__hZ(this, 1);
                     if (jexc != 0) { return 0; }

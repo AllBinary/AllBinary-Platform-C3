@@ -69,7 +69,7 @@ fn long CaptionAnimationHelper__m_tick_0(long this) {
 fn long CaptionAnimationHelper__m_update_2__pSO(long this, long p_message, long p_basicColor) {
     long l_message = p_message;
     long l_basicColor = p_basicColor;
-        jm_setBasicColorP_1__hO(CaptionAnimationHelper__uget_textAnimation(this), l_basicColor);
+        jm_setBasicColorP_1__hO__xBasicColor(CaptionAnimationHelper__uget_textAnimation(this), l_basicColor);
         if (jexc != 0) { return 0; }
         jm_setText_1__hS(CaptionAnimationHelper__uget_textAnimation(this), l_message);
         if (jexc != 0) { return 0; }
@@ -82,7 +82,7 @@ fn long CaptionAnimationHelper__m_paintXY_3__pOII(long this, long p_graphics, lo
     long l_graphics = p_graphics;
     long l_x = p_x;
     long l_y = p_y;
-        jm_paintXY_3__hOII(CaptionAnimationHelper__uget_animation(this), l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimationHelper__uget_animation(this), l_graphics, l_x, l_y);
         if (jexc != 0) { return 0; }
     return 0;
 }

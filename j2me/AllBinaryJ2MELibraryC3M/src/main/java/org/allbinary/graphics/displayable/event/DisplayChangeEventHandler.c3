@@ -56,7 +56,7 @@ fn long DisplayChangeEventHandler__m_process_2__pOO(long this, long p_eventObjec
     long l_eventObject = p_eventObject;
     long l_eventListenerInterface = p_eventListenerInterface;
         long l_displayChangeEventListener = (l_eventListenerInterface);
-        jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject);
+        jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(l_displayChangeEventListener, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }

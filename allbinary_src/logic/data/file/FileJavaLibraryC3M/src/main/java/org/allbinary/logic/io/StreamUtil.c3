@@ -93,7 +93,7 @@ fn long StreamUtil__m_getByteArray_3__pOOA(long this, long p_inputStream, long p
         {
             long jsave_N69233 = jexc;
             jexc = 0;
-            jm_close_1__hO(this, l_outputStream);
+            jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream);
             if (jexc != 0) { return 0; }
             if (jexc == 0) { jexc = jsave_N69233; }
         }

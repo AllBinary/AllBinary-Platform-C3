@@ -45,7 +45,7 @@ fn long SingleAnalogControllerVisitor__m_process_2__pOO(long this, long p_allbin
     long l_analogLocationInputProcessor = p_analogLocationInputProcessor;
         long l_analogLocationInput = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this));
         if (jexc != 0) { return 0; }
-        jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput);
+        jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput);
         if (jexc != 0) { return 0; }
     return 0;
 }

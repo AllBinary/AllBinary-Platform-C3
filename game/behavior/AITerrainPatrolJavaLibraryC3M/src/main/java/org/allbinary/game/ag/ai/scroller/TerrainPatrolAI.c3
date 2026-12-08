@@ -38,7 +38,7 @@ fn long TerrainPatrolAI__init_3(long this, long p_hashtable, long p_ownerLayerIn
         PacePatrolAI__init_3(this, l_hashtable, l_ownerLayerInterface, l_gameInput);
         if (jexc != 0) { return 0; }
         TerrainPatrolAI__initFields(this);
-        jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this));
+        jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this));
         if (jexc != 0) { return 0; }
         jm_onTerrainEvent_1__hU(TerrainPatrolAI__uget_terrainEventListener(this), jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), TerrainPatrolAI__uget_CLIFF(this)));
         if (jexc != 0) { return 0; }

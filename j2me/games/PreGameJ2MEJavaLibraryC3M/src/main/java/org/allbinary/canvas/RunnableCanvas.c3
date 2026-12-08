@@ -77,7 +77,7 @@ fn long RunnableCanvas__init_3(long this, long p_commandListener, long p_childNa
         RunnableCanvas__uset_runnableCanvasRefreshHelper(this, RunnableCanvasRefreshHelper__new_1(this));
         if (jexc != 0) { return 0; }
         if (jt(jb(l_commandListener != 0))) {
-            jm_initCommands_1__hO(this, l_commandListener);
+            jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
             if (jexc != 0) { return 0; }
         } else if (jt(l_hasParam)) {
             jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jr_str("commandListener was null"), this, jr_str("initCommands"));

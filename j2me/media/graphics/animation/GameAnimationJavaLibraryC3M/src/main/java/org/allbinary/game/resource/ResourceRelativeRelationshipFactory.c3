@@ -65,9 +65,9 @@ fn long ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2
             l_list = BasicArrayListD__new_0();
             if (jexc != 0) { return 0; }
         }
-        jm_add_1__hO(l_list, l_hardPoint);
+        jm_add_1__hO__xRelativeRelationship(l_list, l_hardPoint);
         if (jexc != 0) { return 0; }
-        jm_put_2__hSO(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list);
+        jm_put_2__hSO__xString_BasicArrayList(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list);
         if (jexc != 0) { return 0; }
     return 0;
 }

@@ -41,7 +41,7 @@ fn long SpecialFireGameInputInterfaceProcessor__new_1(long p_collidableDestroyab
 fn long SpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO(long this, long p_allbinaryLayerManager, long p_gameKeyEvent) {
     long l_allbinaryLayerManager = p_allbinaryLayerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
-        jm_fire_2__hOO(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent);
+        jm_fire_2__hOO__xAllBinaryLayerManager_GameKeyEvent(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }

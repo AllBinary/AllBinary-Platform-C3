@@ -85,7 +85,7 @@ fn long DiveAndDirectionalTrackingAI__m_processAI_1__pO(long this, long p_allBin
             if (jexc != 0) { return 0; }
         }
         if (jt(jnot(DiveAndDirectionalTrackingAI__uget_diveP(this)))) {
-            jm_target_1__hO(this, l_allBinaryLayerManager);
+            jm_target_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
             if (jexc != 0) { return 0; }
         } else {
             jm_dive_0(this);
@@ -159,7 +159,7 @@ fn long DiveAndDirectionalTrackingAI__m_target_1__pO(long this, long p_allBinary
                 jm_horizontalTargeting_1__hI(this, l_y);
                 if (jexc != 0) { return 0; }
             } else {
-                jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager);
+                jm_processAI_1__hO__xAllBinaryLayerManager(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager);
                 if (jexc != 0) { return 0; }
             }
         }
@@ -303,7 +303,7 @@ fn long DiveAndDirectionalTrackingAI__m_onEvent_1__pO(long this, long p_eventObj
 }
 fn long DiveAndDirectionalTrackingAI__m_onMovement_1__pO(long this, long p_trackingEvent) {
     long l_trackingEvent = p_trackingEvent;
-        jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent);
+        jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }

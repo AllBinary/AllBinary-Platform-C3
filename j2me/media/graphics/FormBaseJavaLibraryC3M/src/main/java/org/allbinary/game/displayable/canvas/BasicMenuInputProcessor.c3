@@ -48,7 +48,7 @@ fn long BasicMenuInputProcessor__new_3(long p_gameKeyEventList, long p_playerInp
 }
 fn long BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(long this, long p_motionGestureEvent) {
     long l_motionGestureEvent = p_motionGestureEvent;
-        jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent);
+        jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }

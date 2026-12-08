@@ -57,7 +57,7 @@ fn long AdjustedImageAnimation__m_paintXY_3__pOII(long this, long p_graphics, lo
     long l_graphics = p_graphics;
     long l_x = p_x;
     long l_y = p_y;
-        ImageAnimation__m_paintXY_3__hOII(this, l_graphics, ji(l_x + AdjustedImageAnimation__uget_dx(this)), ji(l_y + AdjustedImageAnimation__uget_dy(this)));
+        ImageAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji(l_x + AdjustedImageAnimation__uget_dx(this)), ji(l_y + AdjustedImageAnimation__uget_dy(this)));
         if (jexc != 0) { return 0; }
     return 0;
 }

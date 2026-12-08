@@ -35,7 +35,7 @@ fn long NoZBasicConstantVelocityMovement__init_2(long this, long p_basicDecimal,
     Movement__init_0(this);
     if (jexc != 0) { return 0; }
     NoZBasicConstantVelocityMovement__initFields(this);
-        jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal);
+        jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this, l_basicDecimal);
         if (jexc != 0) { return 0; }
         NoZBasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties);
     return 0;

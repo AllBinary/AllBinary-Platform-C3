@@ -42,7 +42,7 @@ fn long SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI(lon
     long l_allbinaryLayerManager = p_allbinaryLayerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     long l_yAnalogValue = p_yAnalogValue;
-        jm_rightTrigger_3__hOOI(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue);
+        jm_rightTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int(SpecialAnalogRightTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue);
         if (jexc != 0) { return 0; }
     return 0;
 }

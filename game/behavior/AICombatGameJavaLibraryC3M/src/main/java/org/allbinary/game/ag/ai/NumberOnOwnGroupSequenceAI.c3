@@ -50,14 +50,14 @@ fn long NumberOnOwnGroupSequenceAI__m_processAI_1__pO(long this, long p_allBinar
         long l_index = jm_getIndex_0(this);
         if (jexc != 0) { return 0; }
         if (jt(jb(jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index))) {
-            long l_size = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface);
+            long l_size = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface);
             if (jexc != 0) { return 0; }
             if (jt(jb(jm_intValue_0(jr_aget(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this), l_index)) > l_size))) {
                 jm_next_0(this);
                 if (jexc != 0) { return 0; }
             }
         }
-        SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager);
+        SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
         if (jexc != 0) { return 0; }
     return 0;
 }

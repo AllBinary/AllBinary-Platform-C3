@@ -50,7 +50,7 @@ fn long AbCrypt__m_init_1__pS(long this, long p_keyAsString) {
         if (jexc != 0) { return 0; }
         while (true) {
             while (true) {
-                Security__s_addProvider_1__hO(BouncyCastleProvider__new_0());
+                Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0());
                 if (jexc != 0) { break; }
                 break;
             }
@@ -67,7 +67,7 @@ fn long AbCrypt__m_init_1__pS(long this, long p_keyAsString) {
             if (jexc != 0) { break; }
             long l_keyFactory = SecretKeyFactory__s_getInstance_1__hS(AbCrypt__uget_algorithm(this));
             if (jexc != 0) { break; }
-            long l_secretKey = jm_generateSecret_1__hO(l_keyFactory, l_keySpec);
+            long l_secretKey = jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec);
             if (jexc != 0) { break; }
             long l_cipher = Cipher__s_getInstance_1__hS(AbCrypt__uget_algorithm(this));
             if (jexc != 0) { break; }

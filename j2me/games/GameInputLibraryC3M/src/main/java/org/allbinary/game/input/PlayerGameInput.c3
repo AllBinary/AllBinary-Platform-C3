@@ -46,23 +46,23 @@ fn long PlayerGameInput__new_3(long p_gameKeyEventList, long p_removalGameKeyEve
 }
 fn long PlayerGameInput__m_onPressGameKeyEvent_1__pO(long this, long p_gameKeyEvent) {
     long l_gameKeyEvent = p_gameKeyEvent;
-        jm_add_1__hO(this, l_gameKeyEvent);
+        jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if (jexc != 0) { return 0; }
-        jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+        jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long PlayerGameInput__m_onDownGameKeyEvent_1__pO(long this, long p_gameKeyEvent) {
     long l_gameKeyEvent = p_gameKeyEvent;
-        jm_add_1__hO(this, l_gameKeyEvent);
+        jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long PlayerGameInput__m_onDownKeyEvent_1__pO(long this, long p_gameKeyEvent) {
     long l_gameKeyEvent = p_gameKeyEvent;
-        jm_add_1__hO(this, l_gameKeyEvent);
+        jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if (jexc != 0) { return 0; }
-        jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+        jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -74,7 +74,7 @@ fn long PlayerGameInput__m_onDownKey_1__pO(long this, long p_gameKeyEvent) {
 }
 fn long PlayerGameInput__m_onUpGameKeyEvent_1__pO(long this, long p_gameKeyEvent) {
     long l_gameKeyEvent = p_gameKeyEvent;
-        jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+        jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }

@@ -167,7 +167,7 @@ fn long TitleAnimation__m_paintFrameXY_4__pOIII(long this, long p_graphics, long
     long l_y = p_y;
         jm_setFrame_1__hI(this, l_frame);
         if (jexc != 0) { return 0; }
-        jm_paintXY_3__hOII(this, l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -199,7 +199,7 @@ fn long TitleAnimation__m_paintXY_3__pOII(long this, long p_graphics, long p_ax,
                 jm_setBasicColorP_2__hOO(TitleAnimation__uget_basicSetColorUtil(this), l_graphics, jr_aget(TitleAnimation__uget_basicColorArray(this), l_index));
                 if (jexc != 0) { break; }
             }
-            jm_paintXY_3__hOII(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY);
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY);
             if (jexc != 0) { break; }
             }
         }

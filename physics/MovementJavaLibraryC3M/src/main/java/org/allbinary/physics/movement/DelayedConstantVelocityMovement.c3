@@ -51,7 +51,7 @@ fn long DelayedConstantVelocityMovement__m_init_3__pOII(long this, long p_speedB
 fn long DelayedConstantVelocityMovement__m_process_1__pO(long this, long p_layer) {
     long l_layer = p_layer;
         if (jt(jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) {
-            BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
+            BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer);
             if (jexc != 0) { return 0; }
         }
     return 0;

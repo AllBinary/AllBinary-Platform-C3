@@ -83,11 +83,11 @@ fn long DestroyedLayerProcessor__m_process_1__pO(long this, long p_allBinaryLaye
             if (jexc != 0) { break; }
             if (jt(jb(l_layerInterfaceCanBeNull != 0))) {
                 l_layerInterface = l_layerInterfaceCanBeNull;
-                jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface);
+                jm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface);
                 if (jexc != 0) { break; }
-                l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface);
+                l_destroyedEvent = jm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool, l_layerInterface);
                 if (jexc != 0) { break; }
-                jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent);
+                jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent);
                 if (jexc != 0) { break; }
             } else {
                 long l_commonStrings = CommonStrings__s_getInstance_0();

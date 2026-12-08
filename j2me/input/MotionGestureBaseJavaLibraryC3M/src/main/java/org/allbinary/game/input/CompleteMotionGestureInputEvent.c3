@@ -40,7 +40,7 @@ fn long CompleteMotionGestureInputEvent__init_2(long this, long p_name, long p_m
         jm_setName_1__hS(this, l_name);
         if (jexc != 0) { return 0; }
         while (true) {
-            jm_setMotionGestureInput_1__hO(this, l_motionGestureInput);
+            jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput);
             if (jexc != 0) { break; }
             break;
         }

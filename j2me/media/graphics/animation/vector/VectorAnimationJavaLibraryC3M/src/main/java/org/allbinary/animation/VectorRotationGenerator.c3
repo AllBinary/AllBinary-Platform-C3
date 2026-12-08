@@ -99,7 +99,7 @@ fn long VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(long this, long p_
                 l_index = ji(l_index + l_angleIncrement);
             }
             if (jexc != 0) { break; }
-            long l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
+            long l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
             if (jexc != 0) { break; }
             return l_newPoints;
             break;
@@ -127,7 +127,7 @@ fn long VectorRotationGenerator__m_getListAtAngle_4__pIIOO(long this, long p_wid
         if (jexc != 0) { return 0; }
         jm_translate_2__hII(l_graphicsPipe, ji(0 - (jishr(l_width, 1))), ji(0 - (jishr(l_height, 1))));
         if (jexc != 0) { return 0; }
-        jm_rotateToAngle_1__hO(l_graphicsPipe, l_angle);
+        jm_rotateToAngle_1__hO__xAngle(l_graphicsPipe, l_angle);
         if (jexc != 0) { return 0; }
         jm_translate_2__hII(l_graphicsPipe, (jishr(l_width, 1)), (jishr(l_height, 1)));
         if (jexc != 0) { return 0; }

@@ -146,7 +146,7 @@ fn long PacePatrolAI__m_onMovement_1__pO(long this, long p_trackingEvent) {
     long l_trackingEvent = p_trackingEvent;
         jm_clear_0(PacePatrolAI__uget_trackingList(this));
         if (jexc != 0) { return 0; }
-        jm_add_1__hO(PacePatrolAI__uget_trackingList(this), l_trackingEvent);
+        jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(this), l_trackingEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }

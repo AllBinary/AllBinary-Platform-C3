@@ -53,7 +53,7 @@ fn long DataOutputStreamFactory__s_getInstance_0() {
 }
 fn long DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(long this, long p_file) {
     long l_file = p_file;
-        long l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+        long l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
         if (jexc != 0) { return 0; }
         long l_idOutData = AbDataOutputStream__new_1(l_idFileOutputStream);
         if (jexc != 0) { return 0; }

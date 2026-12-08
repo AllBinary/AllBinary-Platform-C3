@@ -70,15 +70,15 @@ fn long BasicPlayer__m_close_0(long this) {
 }
 fn long BasicPlayer__m_addPlayerListener_1__pO(long this, long p_playerListener) {
     long l_playerListener = p_playerListener;
-        if (jt(jnot(jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)))) {
-            jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
+        if (jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)))) {
+            jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener);
             if (jexc != 0) { return 0; }
         }
     return 0;
 }
 fn long BasicPlayer__m_removePlayerListener_1__pO(long this, long p_playerListener) {
     long l_playerListener = p_playerListener;
-        jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
+        jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener);
         if (jexc != 0) { return 0; }
     return 0;
 }

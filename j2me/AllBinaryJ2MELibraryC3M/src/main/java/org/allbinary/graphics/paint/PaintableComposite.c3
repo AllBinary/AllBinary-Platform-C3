@@ -51,7 +51,7 @@ fn long PaintableComposite__m_paint_1__pO(long this, long p_graphics) {
                 }
                 jfirst_N66519 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
-            jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
+            jm_paint_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
             if (jexc != 0) { break; }
             }
         }
@@ -69,7 +69,7 @@ fn long PaintableComposite__m_paintThreed_1__pO(long this, long p_graphics) {
                 }
                 jfirst_N66722 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
-            jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
+            jm_paintThreed_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
             if (jexc != 0) { break; }
             }
         }

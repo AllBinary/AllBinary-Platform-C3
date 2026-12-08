@@ -61,9 +61,9 @@ fn long GameNotification__m_add_3__pSOO(long this, long p_string, long p_seconds
         if (jt(jnot(jm_contains_1__hS(GameNotification__uget_stringList(this), l_string)))) {
             jm_add_1__hS(GameNotification__uget_stringList(this), l_string);
             if (jexc != 0) { return 0; }
-            jm_add_1__hO(GameNotification__uget_timeList(this), l_seconds);
+            jm_add_1__hO__xInteger(GameNotification__uget_timeList(this), l_seconds);
             if (jexc != 0) { return 0; }
-            jm_add_1__hO(GameNotification__uget_colorList(this), l_basicColor);
+            jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(this), l_basicColor);
             if (jexc != 0) { return 0; }
         }
     return 0;

@@ -33,7 +33,7 @@ fn long ARectangleFilledAnimation__m_paintXY_3__pOII(long this, long p_graphics,
     long l_graphics = p_graphics;
     long l_unusedX = p_unusedX;
     long l_unusedY = p_unusedY;
-        RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, ARectangleFilledAnimation__uget_x(this), ARectangleFilledAnimation__uget_y(this));
+        RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ARectangleFilledAnimation__uget_x(this), ARectangleFilledAnimation__uget_y(this));
         if (jexc != 0) { return 0; }
     return 0;
 }

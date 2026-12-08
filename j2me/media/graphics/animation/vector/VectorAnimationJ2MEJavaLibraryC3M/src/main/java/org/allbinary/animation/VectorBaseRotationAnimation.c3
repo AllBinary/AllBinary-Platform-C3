@@ -37,7 +37,7 @@ fn long VectorBaseRotationAnimation__init_4(long this, long p_angleInfo, long p_
         VectorBaseRotationAnimation__initFields(this);
         jm_setPoints_1__hA(this, l_currentPoints);
         if (jexc != 0) { return 0; }
-        jm_setBasicColorP_1__hO(this, l_basicColor);
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -139,7 +139,7 @@ fn long VectorBaseRotationAnimation__m_getBasicColorP_0(long this) {
 }
 fn long VectorBaseRotationAnimation__m_setBasicColorP_1__pO(long this, long p_basicColor) {
     long l_basicColor = p_basicColor;
-        RotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+        RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
     return 0;
 }

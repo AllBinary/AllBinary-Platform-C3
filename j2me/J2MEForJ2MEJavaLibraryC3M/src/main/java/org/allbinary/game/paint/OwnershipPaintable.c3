@@ -80,7 +80,7 @@ fn long OwnershipPaintable__m_getBasicColorP_0(long this) {
 }
 fn long OwnershipPaintable__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_process_1__hO(OwnershipPaintable__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(OwnershipPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         jm_setColor_1__hI(l_graphics, OwnershipPaintable__uget_color(this));
         if (jexc != 0) { return 0; }

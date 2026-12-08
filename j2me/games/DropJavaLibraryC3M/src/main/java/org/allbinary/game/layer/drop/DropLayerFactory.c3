@@ -70,7 +70,7 @@ fn long DropLayerFactory__m_getRandomInstance_0(long this) {
 }
 fn long DropLayerFactory__m_add_1__pO(long this, long p_layerInterfaceFactoryInterface) {
     long l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface;
-        jm_add_1__hO(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+        jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
         if (jexc != 0) { return 0; }
     return 0;
 }

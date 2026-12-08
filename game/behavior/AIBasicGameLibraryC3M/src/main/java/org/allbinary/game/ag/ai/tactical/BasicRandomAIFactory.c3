@@ -40,13 +40,13 @@ fn long BasicRandomAIFactory__m_getInstance_3__pOOO(long this, long p_hashtable,
     long l_hashtable = p_hashtable;
     long l_ownerLayerInterface = p_ownerLayerInterface;
     long l_gameInput = p_gameInput;
-        long l_visitor = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR());
+        long l_visitor = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR());
         if (jexc != 0) { return 0; }
         if (jt(jb(l_visitor == 0))) {
             jthrow(Exception__new_1(jr_str("No Visitor Provided")));
             if (jexc != 0) { return 0; }
         }
-        long l_inputProbability = jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
+        long l_inputProbability = jm_get_1__hO__xAny(l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
         if (jexc != 0) { return 0; }
         return BasicRandomAI__new_4(l_ownerLayerInterface, l_gameInput, l_inputProbability, l_visitor);
 }

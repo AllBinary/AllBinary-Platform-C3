@@ -81,7 +81,7 @@ fn long TsUtil__m_equalIgnoreCase_2__pSS(long this, long p_a, long p_b) {
 fn long TsUtil__m_equalsNotstring_2__pOO(long this, long p_anyType, long p_object2) {
     long l_anyType = p_anyType;
     long l_object2 = p_object2;
-        return jm_equals_1__hO(l_anyType, l_object2);
+        return jm_equals_1__hO__xAny(l_anyType, l_object2);
 }
 fn long TsUtil__m_toNumberFromChar_1__pC(long this, long p_value) {
     long l_value = p_value;

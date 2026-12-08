@@ -63,7 +63,7 @@ fn long MotionGestureEvent__init_3(long this, long p_source, long p_id, long p_m
         if (jexc != 0) { return 0; }
         MotionGestureEvent__initFields(this);
         MotionGestureEvent__uset_id(this, l_id);
-        jm_setMotionGesture_1__hO(this, l_motionGesture);
+        jm_setMotionGesture_1__hO__xMotionGestureInput(this, l_motionGesture);
         if (jexc != 0) { return 0; }
     return 0;
 }

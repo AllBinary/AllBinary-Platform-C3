@@ -72,7 +72,7 @@ fn long VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerF
                 if (!jt(jb(l_index < l_size))) { break; }
             l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index);
             if (jexc != 0) { break; }
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList);
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList);
             if (jexc != 0) { break; }
             {
                 long l_pointIndex = 0;
@@ -114,7 +114,7 @@ fn long VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(long th
                 if (!jt(jb(l_index < l_size))) { break; }
             l_nextBasicArrayList = jr_aget(jgetf_objectArray(l_vector), l_index);
             if (jexc != 0) { break; }
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList);
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList);
             if (jexc != 0) { break; }
             jr_aset(l_points, l_index, jr_newArray2(jr_alen(l_framePoints), 2));
             if (jexc != 0) { break; }

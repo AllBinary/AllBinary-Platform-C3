@@ -104,7 +104,7 @@ fn long GameConfigurationCentral__m_load_1__pO(long this, long p_abeClientInform
             if (jexc != 0) { break; }
             jm_clear_0(l_keyValuePersistance);
             if (jexc != 0) { break; }
-            jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation);
+            jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation);
             if (jexc != 0) { break; }
             long l_list = jm_getIds_0(l_keyValuePersistance);
             if (jexc != 0) { break; }
@@ -113,7 +113,7 @@ fn long GameConfigurationCentral__m_load_1__pO(long this, long p_abeClientInform
                 if (jexc != 0) { break; }
                 long l_anyType = jm_getName_0(GameConfigurationCentral__uget_SCALE(this));
                 if (jexc != 0) { break; }
-                long l_value = jm_get_1__hO(l_hashtable, l_anyType);
+                long l_value = jm_get_1__hO__xAny(l_hashtable, l_anyType);
                 if (jexc != 0) { break; }
                 jm_setValue_1__hU(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))));
                 if (jexc != 0) { break; }

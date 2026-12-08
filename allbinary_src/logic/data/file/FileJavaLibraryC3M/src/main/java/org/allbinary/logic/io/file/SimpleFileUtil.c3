@@ -98,14 +98,14 @@ fn long SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(long this, long p_in
             if (jexc != 0) { break; }
             l_byteArray = jm_getByteArray_3__hOOA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1);
             if (jexc != 0) { break; }
-            jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
+            jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
             if (jexc != 0) { break; }
             break;
         }
         if (jexc != 0 && (jr_catch(jcid_Exception))) {
             long l_e = jexc;
             jexc = 0;
-            jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
+            jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream);
             if (jexc != 0) { return 0; }
             jm_put_4__hSOSU(SimpleFileUtil__uget_logUtil(this), jgetf_EXCEPTION(SimpleFileUtil__uget_commonStrings(this)), this, jgetf_ADD(SimpleFileUtil__uget_commonStrings(this)), l_e);
             if (jexc != 0) { return 0; }

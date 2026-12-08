@@ -53,7 +53,7 @@ fn long LivesHudWidget__new_4(long p_animationInterface, long p_lifeInterface, l
 }
 fn long LivesHudWidget__m_updateMeasurement_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+        BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
         if (jexc != 0) { return 0; }
         long l_maxLives = jm_getMaxlives_0(jm_getLifeInterface_0(this));
         if (jexc != 0) { return 0; }
@@ -75,7 +75,7 @@ fn long LivesHudWidget__m_updateMeasurement_1__pO(long this, long p_graphics) {
 }
 fn long LivesHudWidget__m_onDisplayChangeEvent_1__pO(long this, long p_displayChangeEvent) {
     long l_displayChangeEvent = p_displayChangeEvent;
-        BasicHud__m_onDisplayChangeEvent_1__hO(this, l_displayChangeEvent);
+        BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this, l_displayChangeEvent);
         if (jexc != 0) { return 0; }
         LivesHudWidget__uset_myFontProcessor(this, LivesHudWidget__uget_updateMyFontProcessor(this));
     return 0;
@@ -89,7 +89,7 @@ fn long LivesHudWidget__m_setX_1__pI(long this, long p_x) {
 }
 fn long LivesHudWidget__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         {
             long l_index = jm_get_0(jm_getLifeInterface_0(this));
@@ -97,7 +97,7 @@ fn long LivesHudWidget__m_paint_1__pO(long this, long p_graphics) {
             while (true) {
                 jfirst_N70275 = false;
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
-            jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
+            jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
             if (jexc != 0) { break; }
             }
         }

@@ -48,7 +48,7 @@ fn long ImmediateCommandFormInputProcessor__new_4(long p_gameKeyEventList, long 
 fn long ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(long this, long p_gameKeyEvent) {
     long l_gameKeyEvent = p_gameKeyEvent;
         while (true) {
-            CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent);
+            CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
             if (jexc != 0) { break; }
             if (jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)))) {
                 jm_processInputList_0(this);
@@ -70,7 +70,7 @@ fn long ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(long thi
 fn long ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(long this, long p_gameKeyEvent) {
     long l_gameKeyEvent = p_gameKeyEvent;
         while (true) {
-            CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent);
+            CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
             if (jexc != 0) { break; }
             if (jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)))) {
                 jm_processInputList_0(this);
@@ -92,7 +92,7 @@ fn long ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(long this
 fn long ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(long this, long p_gameKeyEvent) {
     long l_gameKeyEvent = p_gameKeyEvent;
         while (true) {
-            CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent);
+            CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
             if (jexc != 0) { break; }
             if (jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)))) {
                 jm_processInputList_0(this);
@@ -114,7 +114,7 @@ fn long ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(long this, 
 fn long ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(long this, long p_motionGestureEvent) {
     long l_motionGestureEvent = p_motionGestureEvent;
         while (true) {
-            CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent);
+            CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
             if (jexc != 0) { break; }
             if (jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this)))) {
                 jm_processInputList_0(this);

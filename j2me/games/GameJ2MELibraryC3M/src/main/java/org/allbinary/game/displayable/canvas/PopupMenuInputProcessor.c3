@@ -121,7 +121,7 @@ fn long PopupMenuInputProcessor__m_processMotionInputs_0(long this) {
         if (jt(jb(l_lastIndex >= 0))) {
             long l_motionGestureEvent = jr_aget(jgetf_objectArray(PopupMenuInputProcessor__uget_motionGestureEventList(this)), l_lastIndex);
             if (jexc != 0) { return 0; }
-            jm_processMotionInput_1__hO(this, l_motionGestureEvent);
+            jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
             if (jexc != 0) { return 0; }
         }
         jm_clear_0(PopupMenuInputProcessor__uget_motionGestureEventList(this));

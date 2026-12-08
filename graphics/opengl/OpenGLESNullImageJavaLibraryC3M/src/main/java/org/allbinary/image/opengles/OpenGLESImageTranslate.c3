@@ -56,7 +56,7 @@ fn long OpenGLESImageTranslate__m_translate_4__pOODD(long this, long p_gl, long 
     long l_openGLESImage = p_openGLESImage;
     long l_x = p_x;
     long l_y = p_y;
-        jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y);
+        jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y);
         if (jexc != 0) { return 0; }
     return 0;
 }

@@ -67,13 +67,13 @@ fn long CompositeGroup__m_add_1__pO(long this, long p_groupInterface) {
         if (jexc != 0) { return 0; }
         jm_putF_3__hSOS(CompositeGroup__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_ADD(l_commonStrings));
         if (jexc != 0) { return 0; }
-        jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface);
+        jm_add_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long CompositeGroup__m_isInGroup_1__pO(long this, long p_groupInterface) {
     long l_groupInterface = p_groupInterface;
-        if (jt(jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface))) {
+        if (jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface))) {
             return 1;
         } else {
             return 0;

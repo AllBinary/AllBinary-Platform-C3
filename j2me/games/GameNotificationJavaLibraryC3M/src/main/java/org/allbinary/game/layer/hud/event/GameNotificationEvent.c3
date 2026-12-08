@@ -41,7 +41,7 @@ fn long GameNotificationEvent__init_5(long this, long p_anyType, long p_string, 
         jm_setString_1__hS(this, l_string);
         if (jexc != 0) { return 0; }
         GameNotificationEvent__uset_seconds(this, l_seconds);
-        jm_setBasicColorP_1__hO(this, l_basicColor);
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
         GameNotificationEvent__uset_removeable(this, l_permanent);
     return 0;

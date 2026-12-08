@@ -42,9 +42,9 @@ fn long BufferedIOUtil__s_copy_2__pOO(long p_backupFile, long p_backupFileBak) {
     long l_backupFileBak = p_backupFileBak;
         long l_line = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if (jexc != 0) { return 0; }
-        long l_tmpOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFileBak)));
+        long l_tmpOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFileBak)));
         if (jexc != 0) { return 0; }
-        long l_tmpIn = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFile)));
+        long l_tmpIn = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFile)));
         if (jexc != 0) { return 0; }
         while (jt(jm_ready_0(l_tmpIn))) {
             l_line = jm_readLine_0(l_tmpIn);

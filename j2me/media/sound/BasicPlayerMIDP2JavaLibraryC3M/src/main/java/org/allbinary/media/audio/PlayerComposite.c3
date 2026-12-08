@@ -52,13 +52,13 @@ fn long PlayerComposite__new_2(long p_player, long p_repeatTime) {
 }
 fn long PlayerComposite__m_addPlayerListener_1__pO(long this, long p_playerListener) {
     long l_playerListener = p_playerListener;
-        jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+        jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long PlayerComposite__m_removePlayerListener_1__pO(long this, long p_playerListener) {
     long l_playerListener = p_playerListener;
-        jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+        jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -86,7 +86,7 @@ fn long PlayerComposite__m_getTimeBase_0(long this) {
 }
 fn long PlayerComposite__m_setTimeBase_1__pO(long this, long p_timeBase) {
     long l_timeBase = p_timeBase;
-        jm_setTimeBase_1__hO((PlayerComposite__uget_player(this)), l_timeBase);
+        jm_setTimeBase_1__hO__xTimeBase((PlayerComposite__uget_player(this)), l_timeBase);
         if (jexc != 0) { return 0; }
     return 0;
 }

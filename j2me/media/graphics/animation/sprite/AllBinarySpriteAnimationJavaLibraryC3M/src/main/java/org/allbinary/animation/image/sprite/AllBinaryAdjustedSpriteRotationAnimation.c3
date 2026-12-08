@@ -51,7 +51,7 @@ fn long AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(long this, l
     long l_y = p_y;
         jm_setPosition_2__hII(AllBinaryAdjustedSpriteRotationAnimation__uget_sprite(this), ji(l_x + AllBinaryAdjustedSpriteRotationAnimation__uget_dx(this)), ji(l_y + AllBinaryAdjustedSpriteRotationAnimation__uget_dy(this)));
         if (jexc != 0) { return 0; }
-        jm_paint_1__hO(this, l_g);
+        jm_paint_1__hO__xGraphics(this, l_g);
         if (jexc != 0) { return 0; }
     return 0;
 }

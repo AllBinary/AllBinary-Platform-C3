@@ -56,9 +56,9 @@ fn long GameLevelDisplayChangeEventListenersFactory__s_getInstance_0() {
 }
 fn long GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(long this, long p_displayChangeEventListener) {
     long l_displayChangeEventListener = p_displayChangeEventListener;
-        jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener);
+        jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener);
         if (jexc != 0) { return 0; }
-        jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener);
+        jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -74,7 +74,7 @@ fn long GameLevelDisplayChangeEventListenersFactory__m_clear_0(long this) {
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
             l_displayChangeEventListener = jr_aget(jgetf_objectArray(GameLevelDisplayChangeEventListenersFactory__uget_list(this)), l_index);
             if (jexc != 0) { break; }
-            jm_removeListener_1__hO(l_displayChangeEventHandler, l_displayChangeEventListener);
+            jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler, l_displayChangeEventListener);
             if (jexc != 0) { break; }
             }
         }

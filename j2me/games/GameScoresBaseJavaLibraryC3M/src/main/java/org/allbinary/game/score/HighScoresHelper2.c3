@@ -76,7 +76,7 @@ fn long HighScoresHelper2__m_selectHighScores_0(long this) {
             l_index = ji(l_index + 1);
         }
         if (jexc != 0) { return 0; }
-        jm_setSelectedHighScores_1__hO(this, l_highScores);
+        jm_setSelectedHighScores_1__hO__xHighScores(this, l_highScores);
         if (jexc != 0) { return 0; }
     return 0;
 }

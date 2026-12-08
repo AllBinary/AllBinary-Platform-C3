@@ -57,13 +57,13 @@ fn long PathFindingThreadPool__new_3(long p_poolName, long p_numThreads, long p_
 }
 fn long PathFindingThreadPool__m_runTaskWithPriority_1__pO(long this, long p_task) {
     long l_task = p_task;
-        ThreadPool__m_runTaskWithPriority_1__hO(this, l_task);
+        ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long PathFindingThreadPool__m_runTask_1__pO(long this, long p_task) {
     long l_task = p_task;
-        ThreadPool__m_runTask_1__hO(this, l_task);
+        ThreadPool__m_runTask_1__hO__xRunnable(this, l_task);
         if (jexc != 0) { return 0; }
     return 0;
 }

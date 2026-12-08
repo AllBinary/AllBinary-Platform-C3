@@ -42,7 +42,7 @@ fn long GameInputLayerProcessor__m_processAt_3__pOOI(long this, long p_allBinary
     long l_layerInterface = p_layerInterface;
     long l_index = p_index;
         long l_gameInputInterface = l_layerInterface;
-        jm_processInput_1__hO(l_gameInputInterface, l_allBinaryLayerManager);
+        jm_processInput_1__hO__xAllBinaryLayerManager(l_gameInputInterface, l_allBinaryLayerManager);
         if (jexc != 0) { return 0; }
     return 0;
 }

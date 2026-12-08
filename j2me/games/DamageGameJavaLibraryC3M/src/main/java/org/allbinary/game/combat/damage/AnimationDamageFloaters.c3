@@ -97,7 +97,7 @@ fn long AnimationDamageFloaters__m_paint_1__pO(long this, long p_graphics) {
                 if (jt(jb(jm_getFrame_0(l_animationInterface) < ji(jm_getAnimationSize_0(l_animationInterface) - 1)))) {
                     long l_delta = ji(jm_getFrame_0(l_animationInterface) * 20);
                     if (jexc != 0) { break; }
-                    jm_paintXY_3__hOII(l_animationInterface, l_graphics, ji(l_x + AnimationDamageFloaters__uget_dx(this)), ji(ji(l_y - l_delta) + AnimationDamageFloaters__uget_dy(this)));
+                    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, ji(l_x + AnimationDamageFloaters__uget_dx(this)), ji(ji(l_y - l_delta) + AnimationDamageFloaters__uget_dy(this)));
                     if (jexc != 0) { break; }
                     jm_nextFrame_0(l_animationInterface);
                     if (jexc != 0) { break; }

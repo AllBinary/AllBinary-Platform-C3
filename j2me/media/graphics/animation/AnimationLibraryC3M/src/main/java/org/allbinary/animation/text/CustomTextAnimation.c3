@@ -54,15 +54,15 @@ fn long CustomTextAnimation__m_paintXY_3__pOII(long this, long p_graphics, long 
     long l_graphics = p_graphics;
     long l_x = p_x;
     long l_y = p_y;
-        jm_process_1__hO(CustomTextAnimation__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(CustomTextAnimation__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         long l_existingFont = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
         jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), CustomTextAnimation__uget_font(this), l_graphics);
         if (jexc != 0) { return 0; }
-        TextAnimation__m_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y);
+        TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
         if (jexc != 0) { return 0; }
-        jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics);
+        jm_setFont_2__hOO__xFont_Graphics(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -81,7 +81,7 @@ fn long CustomTextAnimation__m_setScale_2__pDD(long this, long p_scaleX, long p_
 fn long CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(long this, long p_text, long p_textChangeListener) {
     long l_text = p_text;
     long l_textChangeListener = p_textChangeListener;
-        TextAnimation__m_setTextWithOnMeasure_2__hSO(this, l_text, l_textChangeListener);
+        TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this, l_text, l_textChangeListener);
         if (jexc != 0) { return 0; }
     return 0;
 }

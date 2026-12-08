@@ -51,7 +51,7 @@ fn long SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionG
             long l_gameKeyCompleteMotionGestureInputEvent = l_completeMotionGestureInputEvent;
             long l_gameKeyEvent = jm_getGameKeyEvent_0(l_gameKeyCompleteMotionGestureInputEvent);
             if (jexc != 0) { break; }
-            jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
             if (jexc != 0) { break; }
             break;
         }

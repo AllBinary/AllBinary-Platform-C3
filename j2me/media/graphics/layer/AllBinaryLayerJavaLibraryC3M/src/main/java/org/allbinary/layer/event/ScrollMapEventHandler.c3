@@ -56,7 +56,7 @@ fn long ScrollMapEventHandler__m_process_2__pOO(long this, long p_eventObject, l
     long l_eventObject = p_eventObject;
     long l_eventListenerInterface = p_eventListenerInterface;
         long l_scrollMapEventListenerInterface = (l_eventListenerInterface);
-        jm_onMoveEvent_1__hO(l_scrollMapEventListenerInterface, l_eventObject);
+        jm_onMoveEvent_1__hO__xScrollMapEvent(l_scrollMapEventListenerInterface, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }

@@ -43,7 +43,7 @@ fn long InputPersistance__new_1(long p_name) {
 }
 fn long InputPersistance__m_loadAll_1__pO(long this, long p_abeClientInformation) {
     long l_abeClientInformation = p_abeClientInformation;
-        long l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+        long l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
         if (jexc != 0) { return 0; }
         long l_recordEnum = jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1);
         if (jexc != 0) { return 0; }
@@ -62,7 +62,7 @@ fn long InputPersistance__m_loadAll_1__pO(long this, long p_abeClientInformation
             if (jexc != 0) { break; }
             l_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0());
             if (jexc != 0) { break; }
-            jm_add_1__hO(InputPersistance__uget_valueList(this), l_hashtable);
+            jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(this), l_hashtable);
             if (jexc != 0) { break; }
             jm_add_1__hU(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
             if (jexc != 0) { break; }
@@ -75,14 +75,14 @@ fn long InputPersistance__m_loadAll_1__pO(long this, long p_abeClientInformation
 fn long InputPersistance__m_save_2__pOO(long this, long p_abeClientInformation, long p_hashtable) {
     long l_abeClientInformation = p_abeClientInformation;
     long l_hashtable = p_hashtable;
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)));
         if (jexc != 0) { return 0; }
-        long l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+        long l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
         if (jexc != 0) { return 0; }
         long l_gameActionInput = 0;
         long l_list = 0;
         long l_input = 0;
-        long l_inputObjectArray = jm_getKeysAsArray_1__hO(InputPersistance__uget_hashtableUtil(this), l_hashtable);
+        long l_inputObjectArray = jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(this), l_hashtable);
         if (jexc != 0) { return 0; }
         long l_size = jr_alen(l_inputObjectArray);
         {

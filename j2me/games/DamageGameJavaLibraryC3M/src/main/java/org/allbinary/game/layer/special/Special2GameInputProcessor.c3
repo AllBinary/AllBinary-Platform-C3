@@ -41,7 +41,7 @@ fn long Special2GameInputProcessor__new_1(long p_collidableDestroyableDamageable
 fn long Special2GameInputProcessor__m_processEvent_2__pOO(long this, long p_allbinaryLayerManager, long p_gameKeyEvent) {
     long l_allbinaryLayerManager = p_allbinaryLayerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
-        jm_special2_2__hOO(Special2GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent);
+        jm_special2_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special2GameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }

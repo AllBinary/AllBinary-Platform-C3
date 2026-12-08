@@ -43,11 +43,11 @@ fn long CollidableCharacterNoDamageBehavior__m_collide_2__pOO(long this, long p_
     long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
         long l_collisionTypeFactory = CollisionTypeFactory__s_getInstance_0();
         if (jexc != 0) { return 0; }
-        long l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+        long l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
         if (jexc != 0) { return 0; }
         if (jt(jb(l_collisionType == jgetf_PICKUP(l_collisionTypeFactory)))) {
             long l_collidableDestroyableDamageableLayer = l_ownerLayer;
-            jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
+            jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
             if (jexc != 0) { return 0; }
         } else {
         }

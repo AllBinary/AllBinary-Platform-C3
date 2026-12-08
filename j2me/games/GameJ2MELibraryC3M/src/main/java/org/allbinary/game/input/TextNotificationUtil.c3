@@ -86,7 +86,7 @@ fn long TextNotificationUtil__m_fire_1__pS(long this, long p_message) {
     long l_message = p_message;
         long l_gameNotificationEvent = GameNotificationEvent__new_5(this, l_message, TextNotificationUtil__uget_TWO(this), jgetf_RED(BasicColorFactory__s_getInstance_0()), TextNotificationUtil__uget_FALSE(this));
         if (jexc != 0) { return 0; }
-        jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent);
+        jm_fireEvent_1__hO__xGameNotificationEvent(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }

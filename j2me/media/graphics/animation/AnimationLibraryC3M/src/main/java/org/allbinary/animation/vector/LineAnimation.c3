@@ -36,7 +36,7 @@ fn long LineAnimation__init_1(long this, long p_basicColor) {
     Animation__init_0(this);
     if (jexc != 0) { return 0; }
     LineAnimation__initFields(this);
-        jm_setBasicColorP_1__hO(this, l_basicColor);
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -99,7 +99,7 @@ fn long LineAnimation__m_getBasicColorP_0(long this) {
 }
 fn long LineAnimation__m_setBasicColorP_1__pO(long this, long p_basicColor) {
     long l_basicColor = p_basicColor;
-        Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+        Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
     return 0;
 }

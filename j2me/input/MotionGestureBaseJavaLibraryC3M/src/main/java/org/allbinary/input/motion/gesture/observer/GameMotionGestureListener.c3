@@ -58,49 +58,49 @@ fn long GameMotionGestureListener__m_onEvent_1__pO(long this, long p_eventObject
 }
 fn long GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO(long this, long p_ev) {
     long l_ev = p_ev;
-        jm_onMotionGestureEvent_1__hO(this, l_ev);
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO(long this, long p_ev) {
     long l_ev = p_ev;
-        jm_onMotionGestureEvent_1__hO(this, l_ev);
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(long this, long p_ev) {
     long l_ev = p_ev;
-        jm_onMotionGestureEvent_1__hO(this, l_ev);
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO(long this, long p_ev) {
     long l_ev = p_ev;
-        jm_onMotionGestureEvent_1__hO(this, l_ev);
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(long this, long p_ev) {
     long l_ev = p_ev;
-        jm_onMotionGestureEvent_1__hO(this, l_ev);
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(long this, long p_ev) {
     long l_ev = p_ev;
-        jm_onMotionGestureEvent_1__hO(this, l_ev);
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(long this, long p_ev) {
     long l_ev = p_ev;
-        jm_onMotionGestureEvent_1__hO(this, l_ev);
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(long this, long p_ev) {
     long l_ev = p_ev;
-        jm_onMotionGestureEvent_1__hO(this, l_ev);
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -146,13 +146,13 @@ fn long GameMotionGestureListener__m_onMotionGestureEvent_1__pO(long this, long 
             long l_motionGestureInput = jm_getMotionGesture_0(l_ev);
             if (jexc != 0) { break; }
             if (jt(jb(l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())))) {
-                jm_onPressedMotionGestureEvent_1__hO(this, l_ev);
+                jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev);
                 if (jexc != 0) { break; }
             } else if (jt(jb(l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())))) {
-                jm_released_1__hO(this, l_ev);
+                jm_released_1__hO__xMotionGestureEvent(this, l_ev);
                 if (jexc != 0) { break; }
             } else {
-                jm_add_1__hO(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput);
+                jm_add_1__hO__xMotionGestureInput(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput);
                 if (jexc != 0) { break; }
                 jm_onMotionGestureCompleted_1__hO(GameMotionGestureListener__uget_signed(this), GameMotionGestureListener__uget_motionGestureCollection(this));
                 if (jexc != 0) { break; }

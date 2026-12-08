@@ -36,7 +36,7 @@ fn long KeyPressesAI__init_3(long this, long p_hashtable, long p_ownerLayerInter
         KeyPressesAI__initFields(this);
         KeyPressesAI__uset_keys(this, jr_newArray(jm_size_0(l_hashtable)));
         if (jexc != 0) { return 0; }
-        long l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+        long l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
         if (jexc != 0) { return 0; }
         long l_size = jr_alen(l_objectArray);
         {
@@ -48,7 +48,7 @@ fn long KeyPressesAI__init_3(long this, long p_hashtable, long p_ownerLayerInter
                 }
                 jfirst_N71134 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
-            jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)));
+            jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)));
             if (jexc != 0) { break; }
             }
         }

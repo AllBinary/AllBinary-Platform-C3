@@ -60,7 +60,7 @@ fn long ImageScaleUtil__m_createImage2_7__pOODDDDZ(long this, long p_imageCache,
     long l_scaleNominatorY = p_scaleNominatorY;
     long l_scaleDenominatorY = p_scaleDenominatorY;
     long l_cached = p_cached;
-        return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
+        return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
 }
 fn long ImageScaleUtil__m_createImage3_8__pOODDDDZZ(long this, long p_imageCache, long p_originalImage, long p_scaleNominatorX, long p_scaleDenominatorX, long p_scaleNominatorY, long p_scaleDenominatorY, long p_cached, long p_mutable) {
     long l_imageCache = p_imageCache;

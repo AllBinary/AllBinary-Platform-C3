@@ -138,7 +138,7 @@ fn long SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII(long this, long
             while (true) {
                 jfirst_N70184 = false;
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
-            jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y);
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y);
             if (jexc != 0) { break; }
             }
         }
@@ -156,7 +156,7 @@ fn long SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(long th
             while (true) {
                 jfirst_N70423 = false;
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
-            jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z);
+            jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z);
             if (jexc != 0) { break; }
             }
         }
@@ -171,7 +171,7 @@ fn long SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO(long 
             while (true) {
                 jfirst_N70690 = false;
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
-            jm_setFrameByDirection_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction);
+            jm_setFrameByDirection_1__hO__xDirection(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction);
             if (jexc != 0) { break; }
             }
         }
@@ -186,7 +186,7 @@ fn long SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO(long this
             while (true) {
                 jfirst_N70873 = false;
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
-            jm_setFrameToAngle_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle);
+            jm_setFrameToAngle_1__hO__xAngle(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle);
             if (jexc != 0) { break; }
             }
         }
@@ -233,7 +233,7 @@ fn long SimultaneousCompoundRotationAnimation__m_set_1__pO(long this, long p_gl)
             while (true) {
                 jfirst_N71547 = false;
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
-            jm_set_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
+            jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
             if (jexc != 0) { break; }
             }
         }

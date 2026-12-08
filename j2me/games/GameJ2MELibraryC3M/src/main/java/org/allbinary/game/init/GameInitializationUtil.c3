@@ -62,7 +62,7 @@ fn long GameInitializationUtil__m_initDemo_3__pOOO(long this, long p_abeClientIn
             long l_features = Features__s_getInstance_0();
             if (jexc != 0) { return 0; }
             if (jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory)))) {
-                jm_initGame_3__hOOO(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface);
+                jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface);
                 if (jexc != 0) { return 0; }
             } else if (jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(l_mainFeatureFactory)))) {
                 long l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0();

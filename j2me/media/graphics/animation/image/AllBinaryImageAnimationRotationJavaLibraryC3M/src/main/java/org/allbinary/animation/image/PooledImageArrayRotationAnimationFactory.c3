@@ -63,7 +63,7 @@ fn long PooledImageArrayRotationAnimationFactory__init_7(long this, long p_image
         PooledImageArrayRotationAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory);
         long l_totalAngle = jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0());
         if (jexc != 0) { return 0; }
-        long l_imageArray = jm_generate_3__hOII(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle);
+        long l_imageArray = jm_generate_3__hOII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle);
         if (jexc != 0) { return 0; }
         PooledImageArrayRotationAnimationFactory__uset_allBinaryImageRotationAnimationInfo(this, ImageArrayRotationAnimationInfo__new_5(l_imageArray, l_angleIncrement, l_totalAngle, l_dx, l_dy));
         if (jexc != 0) { return 0; }

@@ -48,7 +48,7 @@ fn long PaintableLayerComposite__m_paint_1__pO(long this, long p_graphics) {
             while (true) {
                 jfirst_N67620 = false;
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
-            jm_paint_1__hO(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), l_graphics);
+            jm_paint_1__hO__xGraphics(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), l_graphics);
             if (jexc != 0) { break; }
             }
         }
@@ -66,7 +66,7 @@ fn long PaintableLayerComposite__m_paintThreed_1__pO(long this, long p_graphics)
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
             l_paintableInterface = jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index);
             if (jexc != 0) { break; }
-            jm_paintThreed_1__hO(l_paintableInterface, l_graphics);
+            jm_paintThreed_1__hO__xGraphics(l_paintableInterface, l_graphics);
             if (jexc != 0) { break; }
             }
         }

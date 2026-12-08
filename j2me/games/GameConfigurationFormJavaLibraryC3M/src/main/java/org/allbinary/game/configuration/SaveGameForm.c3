@@ -66,7 +66,7 @@ fn long SaveGameForm__init_4(long this, long p_commandListener, long p_title, lo
         if (jexc != 0) { return 0; }
         jm_appendItem_2__hOO(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str("Name: "), l_timeString, 30, TextField__sget_ANY()));
         if (jexc != 0) { return 0; }
-        jm_initCommands_1__hO(this, l_commandListener);
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -87,7 +87,7 @@ fn long SaveGameForm__m_initCommands_1__pO(long this, long p_cmdListener) {
         if (jexc != 0) { return 0; }
         jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory));
         if (jexc != 0) { return 0; }
-        jm_setCommandListener_1__hO(this, l_cmdListener);
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
         if (jexc != 0) { return 0; }
     return 0;
 }

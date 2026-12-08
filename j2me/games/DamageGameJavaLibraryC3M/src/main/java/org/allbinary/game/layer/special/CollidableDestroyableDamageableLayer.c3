@@ -105,7 +105,7 @@ fn long CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(long thi
 }
 fn long CollidableDestroyableDamageableLayer__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        CollidableCompositeLayer__m_paint_1__hO(this, l_graphics);
+        CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -270,7 +270,7 @@ fn long CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(long this, 
         if (jexc != 0) { return 0; }
         long l_positionStrings = PositionStrings__s_getInstance_0();
         if (jexc != 0) { return 0; }
-        CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer);
+        CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
         if (jexc != 0) { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
         if (jexc != 0) { return 0; }
@@ -330,7 +330,7 @@ fn long CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(long this, 
 fn long CollidableDestroyableDamageableLayer__m_toString_0(long this) {
         long l_stringBuffer = StringMaker__new_0();
         if (jexc != 0) { return 0; }
-        jm_toStringAppend_1__hO(this, l_stringBuffer);
+        jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
         if (jexc != 0) { return 0; }
         return jm_toString_0(l_stringBuffer);
 }

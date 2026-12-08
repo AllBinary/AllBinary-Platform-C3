@@ -58,13 +58,13 @@ fn long GameConfiguration__init_4(long this, long p_name, long p_defaultValue, l
     GameConfiguration__initFields(this);
         jm_setName_1__hS(this, l_name);
         if (jexc != 0) { return 0; }
-        jm_setDefaultValue_1__hO(this, l_defaultValue);
+        jm_setDefaultValue_1__hO__xInteger(this, l_defaultValue);
         if (jexc != 0) { return 0; }
         GameConfiguration__uset_value(this, jm_getDefaultValue_0(this));
         if (jexc != 0) { return 0; }
-        jm_setMinValue_1__hO(this, l_minValue);
+        jm_setMinValue_1__hO__xInteger(this, l_minValue);
         if (jexc != 0) { return 0; }
-        jm_setMaxValue_1__hO(this, l_maxValue);
+        jm_setMaxValue_1__hO__xInteger(this, l_maxValue);
         if (jexc != 0) { return 0; }
         jm_put_2__hSO(jm_getHashtable_0(GameConfigurationSingleton__s_getInstance_0()), jm_getName_0(this), this);
         if (jexc != 0) { return 0; }
@@ -82,7 +82,7 @@ fn long GameConfiguration__m_setValue_1__pO(long this, long p_value) {
         if (jt(jb(GameConfiguration__uget_value(this) != l_value))) {
             long l_oldValue = GameConfiguration__uget_value(this);
             GameConfiguration__uset_value(this, l_value);
-            jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(" value: from: ")), jm_intValue_0(l_oldValue)), jr_str(" to ")), jm_intValue_0(GameConfiguration__uget_value(this))))));
+            jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(" value: from: ")), jm_intValue_0(l_oldValue)), jr_str(" to ")), jm_intValue_0(GameConfiguration__uget_value(this))))));
             if (jexc != 0) { return 0; }
         }
     return 0;

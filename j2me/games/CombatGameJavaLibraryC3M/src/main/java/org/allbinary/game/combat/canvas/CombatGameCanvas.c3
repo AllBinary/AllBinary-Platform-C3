@@ -64,7 +64,7 @@ fn long CombatGameCanvas__m_initApp_1__pO(long this, long p_abeClientInformation
     long l_abeClientInformation = p_abeClientInformation;
         jm_CombatGameCanvas_init_0(this);
         if (jexc != 0) { return 0; }
-        AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation);
+        AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
         if (jexc != 0) { return 0; }
     return 0;
 }

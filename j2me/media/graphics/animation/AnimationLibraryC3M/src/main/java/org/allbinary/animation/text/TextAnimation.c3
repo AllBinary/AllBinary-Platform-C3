@@ -80,9 +80,9 @@ fn long TextAnimation__m_paintXY_3__pOII(long this, long p_graphics, long p_x, l
     long l_graphics = p_graphics;
     long l_x = p_x;
     long l_y = p_y;
-        jm_process_1__hO(TextAnimation__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(TextAnimation__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
-        jm_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y);
+        jm_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
         if (jexc != 0) { return 0; }
     return 0;
 }

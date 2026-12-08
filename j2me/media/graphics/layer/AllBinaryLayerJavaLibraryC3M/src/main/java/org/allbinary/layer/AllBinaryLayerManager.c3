@@ -74,10 +74,10 @@ fn long AllBinaryLayerManager__m_log_0(long this) {
 }
 fn long AllBinaryLayerManager__m_append_1__pO(long this, long p_layerInterface) {
     long l_layerInterface = p_layerInterface;
-        if (jt(jnot(jm_contains_1__hO(this, l_layerInterface)))) {
-            jm_appendProcessors_1__hO(this, l_layerInterface);
+        if (jt(jnot(jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface)))) {
+            jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface);
             if (jexc != 0) { return 0; }
-            LayerManager__m_append_1__hO(this, l_layerInterface);
+            LayerManager__m_append_1__hO__xAllBinaryLayer(this, l_layerInterface);
             if (jexc != 0) { return 0; }
         }
     return 0;
@@ -85,17 +85,17 @@ fn long AllBinaryLayerManager__m_append_1__pO(long this, long p_layerInterface) 
 fn long AllBinaryLayerManager__m_appendAt_2__pOI(long this, long p_layerInterface, long p_index) {
     long l_layerInterface = p_layerInterface;
     long l_index = p_index;
-        if (jt(jnot(jm_contains_1__hO(this, l_layerInterface)))) {
-            jm_appendProcessors_1__hO(this, l_layerInterface);
+        if (jt(jnot(jm_contains_1__hO__xAllBinaryLayer(this, l_layerInterface)))) {
+            jm_appendProcessors_1__hO__xAllBinaryLayer(this, l_layerInterface);
             if (jexc != 0) { return 0; }
-            LayerManager__m_appendAt_2__hOI(this, l_layerInterface, l_index);
+            LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int(this, l_layerInterface, l_index);
             if (jexc != 0) { return 0; }
         }
     return 0;
 }
 fn long AllBinaryLayerManager__m_appendProcessors_1__pO(long this, long p_layerInterface) {
     long l_layerInterface = p_layerInterface;
-        jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface);
+        jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface);
         if (jexc != 0) { return 0; }
         jm_fireEvent_1__hO(AllBinaryLayerManager__uget_layerManagerEventHandler(this), AllBinaryLayerManager__uget_createLayerManagerEvent(this));
         if (jexc != 0) { return 0; }
@@ -108,8 +108,8 @@ fn long AllBinaryLayerManager__m_appendProcessors_1__pO(long this, long p_layerI
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
             l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index);
             if (jexc != 0) { break; }
-            if (jt(jm_isProcessorLayer_1__hO(l_layerProcessorInterface, l_layerInterface))) {
-                jm_append_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
+            if (jt(jm_isProcessorLayer_1__hO__xAllBinaryLayer(l_layerProcessorInterface, l_layerInterface))) {
+                jm_append_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
                 if (jexc != 0) { break; }
             }
             }
@@ -119,7 +119,7 @@ fn long AllBinaryLayerManager__m_appendProcessors_1__pO(long this, long p_layerI
 }
 fn long AllBinaryLayerManager__m_remove_1__pO(long this, long p_layerInterface) {
     long l_layerInterface = p_layerInterface;
-        jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface);
+        jm_setLayerInterface_1__hO__xAllBinaryLayer(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface);
         if (jexc != 0) { return 0; }
         jm_fireDeleteEvent_1__hO(AllBinaryLayerManager__uget_layerManagerEventHandler(this), AllBinaryLayerManager__uget_deleteLayerManagerEvent(this));
         if (jexc != 0) { return 0; }
@@ -132,12 +132,12 @@ fn long AllBinaryLayerManager__m_remove_1__pO(long this, long p_layerInterface) 
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
             l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index);
             if (jexc != 0) { break; }
-            jm_remove_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
+            jm_remove_1__hO__xAllBinaryLayer(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface);
             if (jexc != 0) { break; }
             }
         }
         if (jexc != 0) { return 0; }
-        LayerManager__m_remove_1__hO(this, l_layerInterface);
+        LayerManager__m_remove_1__hO__xAllBinaryLayer(this, l_layerInterface);
         if (jexc != 0) { return 0; }
     return 0;
 }

@@ -60,7 +60,7 @@ fn long BasicArrayListUtil__s_getInstance_0() {
 }
 fn long BasicArrayListUtil__m_getRandom_1__pO(long this, long p_list) {
     long l_list = p_list;
-        long l_i_random = jm_getRandomIndex_1__hO(this, l_list);
+        long l_i_random = jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list);
         if (jexc != 0) { return 0; }
         return jr_aget(jgetf_objectArray(l_list), l_i_random);
 }
@@ -89,7 +89,7 @@ fn long BasicArrayListUtil__m_reverse_1__pO(long this, long p_list) {
             if (jexc != 0) { break; }
             jm_addAt_2__hIU(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex));
             if (jexc != 0) { break; }
-            jm_addAt_2__hIO(l_list, ji(l_secondSwapIndex + 1), l_temp);
+            jm_addAt_2__hIO__xint_Any(l_list, ji(l_secondSwapIndex + 1), l_temp);
             if (jexc != 0) { break; }
             }
         }
@@ -155,7 +155,7 @@ fn long BasicArrayListUtil__s_main_1__pA(long p_args) {
         if (jexc != 0) { return 0; }
         jm_add_1__hS(l_list, jgetf_NINE(l_commonPhoneStrings));
         if (jexc != 0) { return 0; }
-        jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list);
+        jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_list);
         if (jexc != 0) { return 0; }
         jr_println(jm_toString_0(l_list));
         if (jexc != 0) { return 0; }

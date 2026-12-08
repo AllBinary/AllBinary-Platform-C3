@@ -276,7 +276,7 @@ fn long DisplayInfoSingleton__m_add_1__pS(long this, long p_reason) {
         if (jexc != 0) { return 0; }
         jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
         if (jexc != 0) { return 0; }
-        jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this));
+        jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this));
         if (jexc != 0) { return 0; }
         jm_add_1__hS(DisplayInfoSingleton__uget_list(this), l_reason);
         if (jexc != 0) { return 0; }
@@ -425,7 +425,7 @@ fn long DisplayInfoSingleton__m_update_2__pOS(long this, long p_displayable, lon
 fn long DisplayInfoSingleton__m_toString_0(long this) {
         long l_stringBuffer = StringMaker__new_0();
         if (jexc != 0) { return 0; }
-        return jm_toStringAppend_1__hO(this, l_stringBuffer);
+        return jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
 }
 fn long DisplayInfoSingleton__m_toStringAppend_1__pO(long this, long p_stringBuffer) {
     long l_stringBuffer = p_stringBuffer;

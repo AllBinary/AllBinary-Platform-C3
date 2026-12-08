@@ -48,7 +48,7 @@ fn long CommandTextItemArrayFactory__m_getInstance_3__pOOO(long this, long p_vec
     long l_foregroundBasicColor = p_foregroundBasicColor;
         long l_vectorUtil = VectorUtil__s_getInstance_0();
         if (jexc != 0) { return 0; }
-        long l_size = jm_getSize_1__hO(l_vectorUtil, l_vector);
+        long l_size = jm_getSize_1__hO__xAny(l_vectorUtil, l_vector);
         if (jexc != 0) { return 0; }
         jm_clear_0(CommandTextItemArrayFactory__uget_list(this));
         if (jexc != 0) { return 0; }
@@ -64,22 +64,22 @@ fn long CommandTextItemArrayFactory__m_getInstance_3__pOOO(long this, long p_vec
         long l_command = 0;
         {
             long l_index = 0;
-            bool jfirst_N73682 = true;
+            bool jfirst_N73813 = true;
             while (true) {
-                if (!jfirst_N73682) {
+                if (!jfirst_N73813) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73682 = false;
+                jfirst_N73813 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
-            l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index);
+            l_command = jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index);
             if (jexc != 0) { break; }
             if (jt(jb(jm_getPriority_0(l_command) < l_priorityLimit))) {
-                long l_aBoolean = jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command);
+                long l_aBoolean = jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command);
                 if (jexc != 0) { break; }
                 if (jt(jm_booleanValue_0(l_aBoolean))) {
                     l_textItem = CommandTextItem__new_5(l_command, LcduiImageItem__sget_LAYOUT_DEFAULT(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_backgroundBasicColor, l_foregroundBasicColor);
                     if (jexc != 0) { break; }
-                    jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem);
+                    jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(this), l_textItem);
                     if (jexc != 0) { break; }
                 }
             }
@@ -91,12 +91,12 @@ fn long CommandTextItemArrayFactory__m_getInstance_3__pOOO(long this, long p_vec
         long l_size2 = jr_alen(l_textItemArray);
         {
             long l_index = 0;
-            bool jfirst_N74217 = true;
+            bool jfirst_N74348 = true;
             while (true) {
-                if (!jfirst_N74217) {
+                if (!jfirst_N74348) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74217 = false;
+                jfirst_N74348 = false;
                 if (!jt(jb(l_index < l_size2))) { break; }
             jr_aset(l_textItemArray, l_index, jr_aget(jgetf_objectArray(CommandTextItemArrayFactory__uget_list(this)), l_index));
             if (jexc != 0) { break; }

@@ -30,7 +30,7 @@ fn long HealLayerCircularStaticPool__init_2(long this, long p_allbinaryLayerFact
     AllBinaryLayerCircularPool__init_0(this);
     if (jexc != 0) { return 0; }
     HealLayerCircularStaticPool__initFields(this);
-        AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
+        AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this, l_allbinaryLayerFactoryInterface, l_total);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -48,7 +48,7 @@ fn long HealLayerCircularStaticPool__m_visit_1__pO(long this, long p_sourceLayer
         long l_healthInterfaceCompositeInterface = l_sourceLayerInterface;
         long l_healthInterface = jm_getHealthInterface_0(l_healthInterfaceCompositeInterface);
         if (jexc != 0) { return 0; }
-        jm_visit_1__hO(l_healLayer, l_healthInterface);
+        jm_visit_1__hO__xHealthInterface(l_healLayer, l_healthInterface);
         if (jexc != 0) { return 0; }
     return 0;
 }

@@ -70,7 +70,7 @@ fn long MyFormUtil__m_updateMeasurement_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
         long l_TOTAL_CHAR_WIDTH = (jt(jb(jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) && jt(l_isOpenGL))) ? (long)(2) : (long)(3));
         if (jexc != 0) { return 0; }
-        long l_width = MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_TOTAL_CHAR_WIDTH);
+        long l_width = MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_TOTAL_CHAR_WIDTH);
         if (jexc != 0) { return 0; }
         long l_pointFactory = PointFactory__s_getInstance_0();
         if (jexc != 0) { return 0; }

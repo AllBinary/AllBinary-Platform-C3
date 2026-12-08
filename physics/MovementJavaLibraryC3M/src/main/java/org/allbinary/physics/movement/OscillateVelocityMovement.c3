@@ -45,7 +45,7 @@ fn long OscillateVelocityMovement__new_3(long p_speedBasicDecimal, long p_oscill
 }
 fn long OscillateVelocityMovement__m_process_1__pO(long this, long p_layer) {
     long l_layer = p_layer;
-        BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
+        BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer);
         if (jexc != 0) { return 0; }
         if (jt(jb(OscillateVelocityMovement__uget_oscillate(this) < OscillateVelocityMovement__uget_oscillateMin(this)))) {
             OscillateVelocityMovement__uset_oscillatePositive(this, 1);

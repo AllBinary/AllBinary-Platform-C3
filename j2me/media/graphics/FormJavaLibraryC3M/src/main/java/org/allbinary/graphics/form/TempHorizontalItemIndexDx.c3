@@ -45,6 +45,6 @@ fn long TempHorizontalItemIndexDx__m_getDx_4__pIOII(long this, long p_index, lon
     long l_item = p_item;
     long l_dx = p_dx;
     long l_dy = p_dy;
-        return jm_getXTempHorizontalForm_4__hIOII(TempHorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy);
+        return jm_getXTempHorizontalForm_4__hIOII__xint_ABCustomItem_int_int(TempHorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy);
 }
 

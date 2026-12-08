@@ -56,7 +56,7 @@ fn long GameInitializedEventHandler__m_process_2__pOO(long this, long p_eventObj
     long l_eventObject = p_eventObject;
     long l_eventListenerInterface = p_eventListenerInterface;
         long l_gameInitializedListenerInterface = (l_eventListenerInterface);
-        jm_onGameInitialized_1__hO(l_gameInitializedListenerInterface, l_eventObject);
+        jm_onGameInitialized_1__hO__xGameInitializedEvent(l_gameInitializedListenerInterface, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }

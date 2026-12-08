@@ -54,7 +54,7 @@ fn long BasicPersitance__new_1(long p_recordId) {
 }
 fn long BasicPersitance__m_deleteRecoreStore_1__pO(long this, long p_abeClientInformation) {
     long l_abeClientInformation = p_abeClientInformation;
-        RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(this, l_abeClientInformation));
+        RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation));
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -73,7 +73,7 @@ fn long BasicPersitance__m_deleteAll_1__pO(long this, long p_abeClientInformatio
                 if (!jt(jb(l_index < l_size))) { break; }
             long l_integer = jr_aget(jgetf_objectArray(BasicPersitance__uget_idList(this)), l_index);
             if (jexc != 0) { break; }
-            jm_delete_2__hOI(this, l_abeClientInformation, jm_intValue_0(l_integer));
+            jm_delete_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_intValue_0(l_integer));
             if (jexc != 0) { break; }
             }
         }
@@ -89,7 +89,7 @@ fn long BasicPersitance__m_delete_2__pOI(long this, long p_abeClientInformation,
         while (true) {
             jm_putF_3__hSOS(BasicPersitance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_DELETING_WITH_ID(BasicPersitance__uget_persistanceStrings(this))), l_deleteId)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)));
             if (jexc != 0) { break; }
-            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
             if (jexc != 0) { break; }
             jm_deleteRecord_1__hI(l_recordStore, l_deleteId);
             if (jexc != 0) { break; }
@@ -117,7 +117,7 @@ fn long BasicPersitance__m_delete_2__pOI(long this, long p_abeClientInformation,
 }
 fn long BasicPersitance__m_getRecordId_1__pO(long this, long p_abeClientInformation) {
     long l_abeClientInformation = p_abeClientInformation;
-        return jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this));
+        return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this));
 }
 fn long BasicPersitance__m_getList_0(long this) {
         return BasicPersitance__uget_valueList(this);

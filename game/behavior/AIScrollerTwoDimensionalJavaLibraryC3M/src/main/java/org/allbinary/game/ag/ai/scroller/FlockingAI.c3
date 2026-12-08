@@ -69,7 +69,7 @@ fn long FlockingAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
             l_allBinaryLayer = jm_get_1__hI(l_list, l_index);
             if (jexc != 0) { break; }
             if (jt(jb(jm_getType_0(l_allBinaryLayer) != WeaponLayer__s_getStaticType_0()))) {
-                long l_distance = jm_getXYDistance_1__hO(this, l_allBinaryLayer);
+                long l_distance = jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer);
                 if (jexc != 0) { break; }
                 if (jt(jb(l_distance > l_maxDistance))) {
                     l_maxDistance = l_distance;

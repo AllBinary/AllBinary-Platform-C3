@@ -69,7 +69,7 @@ fn long BaseGameInitialization__m_initKeyMapping_2__pOI(long this, long p_abeCli
     long l_abeClientInformation = p_abeClientInformation;
     long l_portion = p_portion;
         if (jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0())))) {
-            jm_init_1__hO(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation);
+            jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation);
             if (jexc != 0) { return 0; }
             jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str("Game Keys"));
             if (jexc != 0) { return 0; }
@@ -93,7 +93,7 @@ fn long BaseGameInitialization__m_init_3__pOOI(long this, long p_abeClientInform
             if (jexc != 0) { return 0; }
             jm_initKey_1__hI(this, jm_getPortion_0(this));
             if (jexc != 0) { return 0; }
-            jm_initKeyMapping_2__hOI(this, l_abeClientInformation, jm_getPortion_0(this));
+            jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_getPortion_0(this));
             if (jexc != 0) { return 0; }
             jm_init_0(GameKeyEventFactory__s_getInstance_0());
             if (jexc != 0) { return 0; }

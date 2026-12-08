@@ -54,7 +54,7 @@ fn long ImageAnimationFactory__m_getInstance_1__pI(long this, long p_instanceId)
         if (jexc != 0) { return 0; }
         long l_openGLUtil = OpenGLUtil__s_getInstance_0();
         if (jexc != 0) { return 0; }
-        l_scaledImage = jm_addImage_1__hO(l_openGLUtil, l_scaledImage);
+        l_scaledImage = jm_addImage_1__hO__xImage(l_openGLUtil, l_scaledImage);
         if (jexc != 0) { return 0; }
         if (jt(jb(jt(jb(jgetf_dx(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)) || jt(jb(jgetf_dy(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0))))) {
             jm_processAdjust_1__hO(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), this);

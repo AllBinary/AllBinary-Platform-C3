@@ -28,7 +28,7 @@ fn long ImageAnimationSingletonInterfaceFactory__init_3(long this, long p_animat
     long l_animationInterface = p_animationInterface;
     long l_width = p_width;
     long l_height = p_height;
-        SingletonAnimationInterfaceFactory__init_1(this, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_animationInterface), AnimationBehavior__s_getInstance_0()));
+        SingletonAnimationInterfaceFactory__init_1(this, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO__xint_int_Animation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_animationInterface), AnimationBehavior__s_getInstance_0()));
         if (jexc != 0) { return 0; }
         ImageAnimationSingletonInterfaceFactory__initFields(this);
     return 0;

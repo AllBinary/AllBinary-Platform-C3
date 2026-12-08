@@ -55,7 +55,7 @@ fn long TrackingEventCircularStaticPool__s_getInstance_0() {
         return TrackingEventCircularStaticPool__sget_instance();
 }
 fn long TrackingEventCircularStaticPool__m_init_0(long this) {
-        jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0());
+        jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0());
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -63,7 +63,7 @@ fn long TrackingEventCircularStaticPool__m_getNextInstance_1__pO(long this, long
     long l_layerInterface = p_layerInterface;
         long l_trackingEvent = jm_getNextInstance_0(TrackingEventCircularStaticPool__uget_EVENT_POOL(this));
         if (jexc != 0) { return 0; }
-        jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent, l_layerInterface);
+        jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_trackingEvent, l_layerInterface);
         if (jexc != 0) { return 0; }
         return l_trackingEvent;
 }

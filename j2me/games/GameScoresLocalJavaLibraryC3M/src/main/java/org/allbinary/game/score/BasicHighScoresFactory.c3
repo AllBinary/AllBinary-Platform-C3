@@ -46,7 +46,7 @@ fn long BasicHighScoresFactory__m_fetchHighScores_2__pOO(long this, long p_gameI
     long l_highScoresResultsListener = p_highScoresResultsListener;
         jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this), jr_str("Getting Local HighScores"), this, BasicHighScoresFactory__uget_FETCH(this));
         if (jexc != 0) { return 0; }
-        jm_fetchHighScoresPreload_3__hOOZ(this, l_gameInfo, l_highScoresResultsListener, 1);
+        jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this, l_gameInfo, l_highScoresResultsListener, 1);
         if (jexc != 0) { return 0; }
     return 0;
 }

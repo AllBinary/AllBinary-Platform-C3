@@ -61,14 +61,14 @@ fn long HashtableUtil__m_putAll_2__pOO(long this, long p_fromHashtable, long p_h
         if (jexc != 0) { return 0; }
         long l_keyCanBeNull = 0;
         long l_valueCanBeNull = 0;
-        while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
-            l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
+        while (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
+            l_keyCanBeNull = jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
             if (jexc != 0) { break; }
-            l_valueCanBeNull = jm_get_1__hO(l_hashtable, l_keyCanBeNull);
+            l_valueCanBeNull = jm_get_1__hO__xAny(l_hashtable, l_keyCanBeNull);
             if (jexc != 0) { break; }
             if (jt(jb(l_valueCanBeNull == 0))) {
             } else {
-                jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
+                jm_put_2__hOO__xAny_Any(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
                 if (jexc != 0) { break; }
             }
         }
@@ -82,8 +82,8 @@ fn long HashtableUtil__m_getKeysAsArray_1__pO(long this, long p_hashtable) {
         long l_index = 0;
         long l_enumeration = jm_keys_0(l_hashtable);
         if (jexc != 0) { return 0; }
-        while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
-            jr_aset(l_objectArray, jr_postinc(&l_index), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+        while (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
+            jr_aset(l_objectArray, jr_postinc(&l_index), jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
             if (jexc != 0) { break; }
         }
         if (jexc != 0) { return 0; }
@@ -95,8 +95,8 @@ fn long HashtableUtil__m_getKeysAsList_1__pO(long this, long p_hashtable) {
         if (jexc != 0) { return 0; }
         long l_enumeration = jm_keys_0(l_hashtable);
         if (jexc != 0) { return 0; }
-        while (jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
-            jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+        while (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))) {
+            jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
             if (jexc != 0) { break; }
         }
         if (jexc != 0) { return 0; }

@@ -46,7 +46,7 @@ fn long CommonGameInitialization__m_init_3__pOOI(long this, long p_abeClientInfo
     long l_abeClientInformation = p_abeClientInformation;
     long l_commandListener = p_commandListener;
     long l_level = p_level;
-        BaseGameInitialization__m_init_3__hOOI(this, l_abeClientInformation, l_commandListener, l_level);
+        BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(this, l_abeClientInformation, l_commandListener, l_level);
         if (jexc != 0) { return 0; }
         long l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0();
         if (jexc != 0) { return 0; }

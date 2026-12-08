@@ -40,7 +40,7 @@ fn long DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO(long this, lo
     long l_hashtable = p_hashtable;
     long l_ownerLayerInterface = p_ownerLayerInterface;
     long l_gameInput = p_gameInput;
-        long l_visitorCanBeNull = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR());
+        long l_visitorCanBeNull = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR());
         if (jexc != 0) { return 0; }
         if (jt(jb(l_visitorCanBeNull == 0))) {
             l_visitorCanBeNull = ThrustAIVisitorFactory__s_getInstance_0();
@@ -50,7 +50,7 @@ fn long DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO(long this, lo
         if (jexc != 0) { return 0; }
         jm_put_2__hUU(l_hashtable2, BasicAI__sget_AI_VISITOR(), LastKeyAIVisitorFactory__s_getInstance_0());
         if (jexc != 0) { return 0; }
-        long l_artificialIntelligenceInterface = jm_getInstance_3__hOOO(BasicRandomAIFactory__new_0(), l_hashtable2, l_ownerLayerInterface, l_gameInput);
+        long l_artificialIntelligenceInterface = jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput(BasicRandomAIFactory__new_0(), l_hashtable2, l_ownerLayerInterface, l_gameInput);
         if (jexc != 0) { return 0; }
         return DiveAndDirectionalTrackingAI__new_4(l_ownerLayerInterface, l_artificialIntelligenceInterface, l_gameInput, l_visitorCanBeNull);
 }

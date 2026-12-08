@@ -42,7 +42,7 @@ fn long OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_proce
     long l_layerInterface = p_layerInterface;
     long l_index = p_index;
         long l_artificialIntelligenceCompositeInterface = l_layerInterface;
-        jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
+        jm_processAI_1__hO__xAllBinaryLayerManager(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
         if (jexc != 0) { return 0; }
     return 0;
 }

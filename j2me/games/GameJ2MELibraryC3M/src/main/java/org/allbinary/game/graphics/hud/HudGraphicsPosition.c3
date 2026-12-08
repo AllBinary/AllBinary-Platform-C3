@@ -46,7 +46,7 @@ fn long HudGraphicsPosition__init_2(long this, long p_point, long p_anchor) {
     HudGraphicsPosition__initFields(this);
         jm_setAnchor_1__hI(this, l_anchor);
         if (jexc != 0) { return 0; }
-        jm_setPoint_1__hO(this, l_point);
+        jm_setPoint_1__hO__xGPoint(this, l_point);
         if (jexc != 0) { return 0; }
     return 0;
 }

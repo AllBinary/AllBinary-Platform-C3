@@ -50,11 +50,11 @@ fn long GameInput__new_2(long p_gameKeyEventList, long p_removalGameKeyEventList
 }
 fn long GameInput__m_add_1__pO(long this, long p_gameKeyEvent) {
     long l_gameKeyEvent = p_gameKeyEvent;
-        if (jt(jb(jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) && jt(jm_contains_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent))))) {
+        if (jt(jb(jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) && jt(jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent))))) {
             return 0;
         }
         if (jt(jb(l_gameKeyEvent != 0))) {
-            jm_add_1__hO(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent);
+            jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent);
             if (jexc != 0) { return 0; }
         } else {
             jm_putF_3__hSOS(GameInput__uget_logUtil(this), jr_str("Danger Passed Null GameKeyEvent"), this, jgetf_ADD(GameInput__uget_commonStrings(this)));
@@ -64,13 +64,13 @@ fn long GameInput__m_add_1__pO(long this, long p_gameKeyEvent) {
 }
 fn long GameInput__m_addForRemoval_1__pO(long this, long p_gameKeyEvent) {
     long l_gameKeyEvent = p_gameKeyEvent;
-        jm_add_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
+        jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long GameInput__m_isForRemoval_1__pO(long this, long p_gameKeyEvent) {
     long l_gameKeyEvent = p_gameKeyEvent;
-        return jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
+        return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
 }
 fn long GameInput__m_clear_0(long this) {
         jm_clear_0(GameInput__uget_gameKeyEventList(this));

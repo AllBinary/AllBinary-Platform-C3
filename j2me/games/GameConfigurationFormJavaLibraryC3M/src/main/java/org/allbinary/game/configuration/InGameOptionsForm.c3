@@ -73,7 +73,7 @@ fn long InGameOptionsForm__init_4(long this, long p_commandListener, long p_titl
         if (jexc != 0) { return 0; }
         jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE());
         if (jexc != 0) { return 0; }
-        jm_initCommands_1__hO(this, l_commandListener);
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -92,7 +92,7 @@ fn long InGameOptionsForm__m_initCommands_1__pO(long this, long p_cmdListener) {
         if (jexc != 0) { return 0; }
         jm_addCommand_1__hO(this, InGameOptionsForm__sget_DEFAULT());
         if (jexc != 0) { return 0; }
-        jm_setCommandListener_1__hO(this, l_cmdListener);
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
         if (jexc != 0) { return 0; }
     return 0;
 }

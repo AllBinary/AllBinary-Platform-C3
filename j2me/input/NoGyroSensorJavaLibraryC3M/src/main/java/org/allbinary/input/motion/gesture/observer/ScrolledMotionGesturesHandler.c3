@@ -56,7 +56,7 @@ fn long ScrolledMotionGesturesHandler__m_process_2__pOO(long this, long p_eventO
     long l_eventObject = p_eventObject;
     long l_eventListenerInterface = p_eventListenerInterface;
         long l_baseMotionGestureEventListener = l_eventListenerInterface;
-        jm_onScrolledMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject);
+        jm_onScrolledMotionGestureEvent_1__hO__xMotionGestureEvent(l_baseMotionGestureEventListener, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }

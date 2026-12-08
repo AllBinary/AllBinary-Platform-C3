@@ -72,11 +72,11 @@ fn long BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO
     long l_magnitudeBasicDecimal = p_magnitudeBasicDecimal;
     long l_direction = p_direction;
     long l_otherDirection = p_otherDirection;
-        long l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction);
+        long l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction);
         if (jexc != 0) { return 0; }
-        long l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
+        long l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
         if (jexc != 0) { return 0; }
-        jm_setVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
+        jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -84,11 +84,11 @@ fn long BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(long this, l
     long l_magnitude = p_magnitude;
     long l_direction = p_direction;
     long l_otherDirection = p_otherDirection;
-        long l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction);
+        long l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction);
         if (jexc != 0) { return 0; }
-        long l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
+        long l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
         if (jexc != 0) { return 0; }
-        jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle);
+        jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -96,11 +96,11 @@ fn long BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO
     long l_magnitudeBasicDecimal = p_magnitudeBasicDecimal;
     long l_direction = p_direction;
     long l_otherDirection = p_otherDirection;
-        long l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction);
+        long l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction);
         if (jexc != 0) { return 0; }
-        long l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
+        long l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
         if (jexc != 0) { return 0; }
-        jm_addVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
+        jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -108,11 +108,11 @@ fn long BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(long this, l
     long l_magnitude = p_magnitude;
     long l_direction = p_direction;
     long l_otherDirection = p_otherDirection;
-        long l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction);
+        long l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction);
         if (jexc != 0) { return 0; }
-        long l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
+        long l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
         if (jexc != 0) { return 0; }
-        jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle);
+        jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -122,7 +122,7 @@ fn long BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(long this, 
     long l_otherAngle = p_otherAngle;
         long l_magnitude = jm_getUnscaled_0(l_magnitudeBasicDecimal);
         if (jexc != 0) { return 0; }
-        jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle);
+        jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -132,7 +132,7 @@ fn long BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(long this, 
     long l_otherAngle = p_otherAngle;
         long l_magnitude = jm_getUnscaled_0(l_magnitudeBasicDecimal);
         if (jexc != 0) { return 0; }
-        jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle);
+        jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle);
         if (jexc != 0) { return 0; }
     return 0;
 }

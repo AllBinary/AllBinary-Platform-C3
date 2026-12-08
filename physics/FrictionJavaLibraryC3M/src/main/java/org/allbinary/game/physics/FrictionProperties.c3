@@ -40,7 +40,7 @@ fn long FrictionProperties__new_0() {
 fn long FrictionProperties__m_friction_2__pOI(long this, long p_velocityProperties, long p_nominator) {
     long l_velocityProperties = p_velocityProperties;
     long l_nominator = p_nominator;
-        jm_reduce_3__hOII(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0());
+        jm_reduce_3__hOII__xVelocityProperties_int_int(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0());
         if (jexc != 0) { return 0; }
     return 0;
 }

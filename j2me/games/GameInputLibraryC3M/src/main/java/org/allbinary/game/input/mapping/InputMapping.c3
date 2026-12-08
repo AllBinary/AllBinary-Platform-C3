@@ -71,30 +71,30 @@ fn long InputMapping__m_remove_2__pOO(long this, long p_input, long p_mappedToIn
         if (jexc != 0) { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_START_LABEL(CommonLabels__s_getInstance_0()));
         if (jexc != 0) { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input));
         if (jexc != 0) { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str(" == "));
         if (jexc != 0) { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput));
         if (jexc != 0) { return 0; }
         jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("InputMapping::remove"));
         if (jexc != 0) { return 0; }
-        long l_list = jm_getMappedInput_1__hO(this, l_input);
+        long l_list = jm_getMappedInput_1__hO__xInput(this, l_input);
         if (jexc != 0) { return 0; }
-        if (jt(jm_contains_1__hO(l_list, l_mappedToInput))) {
-            jm_remove_1__hO(l_list, l_mappedToInput);
+        if (jt(jm_contains_1__hO__xInput(l_list, l_mappedToInput))) {
+            jm_remove_1__hO__xInput(l_list, l_mappedToInput);
             if (jexc != 0) { return 0; }
-            jm_remove_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);
+            jm_remove_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput);
             if (jexc != 0) { return 0; }
             jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
             if (jexc != 0) { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("Removed: "));
             if (jexc != 0) { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input));
             if (jexc != 0) { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str(" == "));
             if (jexc != 0) { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput));
             if (jexc != 0) { return 0; }
             jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("InputMapping::remove"));
             if (jexc != 0) { return 0; }
@@ -103,11 +103,11 @@ fn long InputMapping__m_remove_2__pOO(long this, long p_input, long p_mappedToIn
             if (jexc != 0) { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str("Not Deleted: "));
             if (jexc != 0) { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input));
             if (jexc != 0) { return 0; }
             jm_append_1__hS(l_stringBuffer, jr_str(" == "));
             if (jexc != 0) { return 0; }
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput));
             if (jexc != 0) { return 0; }
             jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("InputMapping::remove"));
             if (jexc != 0) { return 0; }
@@ -123,28 +123,28 @@ fn long InputMapping__m_addMapping_1__pO(long this, long p_inputToGameKeyMapping
 fn long InputMapping__m_add_2__pOO(long this, long p_input, long p_mappedToInput) {
     long l_input = p_input;
     long l_mappedToInput = p_mappedToInput;
-        long l_list = jm_getMappedInput_1__hO(this, l_input);
+        long l_list = jm_getMappedInput_1__hO__xInput(this, l_input);
         if (jexc != 0) { return 0; }
-        if (jt(jnot(jm_contains_1__hO(l_list, l_mappedToInput)))) {
-            jm_add_1__hO(l_list, l_mappedToInput);
+        if (jt(jnot(jm_contains_1__hO__xInput(l_list, l_mappedToInput)))) {
+            jm_add_1__hO__xInput(l_list, l_mappedToInput);
             if (jexc != 0) { return 0; }
-            jm_add_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);
+            jm_add_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput);
             if (jexc != 0) { return 0; }
         }
     return 0;
 }
 fn long InputMapping__m_isMapped_1__pO(long this, long p_input) {
     long l_input = p_input;
-        return jm_contains_1__hO(InputMapping__uget_mappedList(this), l_input);
+        return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input);
 }
 fn long InputMapping__m_getMappedInput_1__pO(long this, long p_id) {
     long l_id = p_id;
-        long l_mappingInputCanBeNullList = jm_get_1__hO(InputMapping__uget_hashtable(this), l_id);
+        long l_mappingInputCanBeNullList = jm_get_1__hO__xInput(InputMapping__uget_hashtable(this), l_id);
         if (jexc != 0) { return 0; }
         if (jt(jb(l_mappingInputCanBeNullList == 0))) {
             long l_list = BasicArrayListD__new_0();
             if (jexc != 0) { return 0; }
-            jm_put_2__hOO(InputMapping__uget_hashtable(this), l_id, l_list);
+            jm_put_2__hOO__xInput_BasicArrayList(InputMapping__uget_hashtable(this), l_id, l_list);
             if (jexc != 0) { return 0; }
             return l_list;
         }

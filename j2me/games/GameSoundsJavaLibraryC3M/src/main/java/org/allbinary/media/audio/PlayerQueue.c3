@@ -58,8 +58,8 @@ fn long PlayerQueue__new_1(long p_max) {
 fn long PlayerQueue__m_add_1__pO(long this, long p_sound) {
     long l_sound = p_sound;
         while (true) {
-            if (jt(jnot(jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound)))) {
-                jm_add_1__hO(PlayerQueue__uget_list(this), l_sound);
+            if (jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound)))) {
+                jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound);
                 if (jexc != 0) { break; }
             }
             break;

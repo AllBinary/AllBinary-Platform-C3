@@ -42,7 +42,7 @@ fn long GameCanvasNonBotPaintable__new_1(long p_gameCanvas) {
 }
 fn long GameCanvasNonBotPaintable__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_nonBotPaint_1__hO(GameCanvasNonBotPaintable__uget_gameCanvas(this), l_graphics);
+        jm_nonBotPaint_1__hO__xGraphics(GameCanvasNonBotPaintable__uget_gameCanvas(this), l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }

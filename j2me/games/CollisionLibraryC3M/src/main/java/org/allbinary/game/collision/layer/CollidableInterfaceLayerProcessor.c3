@@ -42,7 +42,7 @@ fn long CollidableInterfaceLayerProcessor__m_processAt_3__pOOI(long this, long p
     long l_layerInterface = p_layerInterface;
     long l_index = p_index;
         long l_collidableInterfaceCompositeInterface = l_layerInterface;
-        if (jt(jm_isCollidable_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface))) {
+        if (jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface))) {
             jm_process_3__hUOI(AllBinaryCollisionManager__s_getInstance_0(), jm_getLayerManager_0(this), l_collidableInterfaceCompositeInterface, l_index);
             if (jexc != 0) { return 0; }
         }

@@ -57,12 +57,12 @@ fn long NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(long this, lon
                 }
                 jfirst_N71220 = false;
                 if (!jt(jb(l_index < jr_alen(l_integerArray)))) { break; }
-            long l_integerCanBeNull = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index));
+            long l_integerCanBeNull = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index));
             if (jexc != 0) { break; }
             if (jt(jb(l_integerCanBeNull == 0))) {
                 break;
             }
-            jm_add_1__hO(l_list, l_integerCanBeNull);
+            jm_add_1__hO__xAny(l_list, l_integerCanBeNull);
             if (jexc != 0) { break; }
             }
         }

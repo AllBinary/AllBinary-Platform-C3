@@ -57,7 +57,7 @@ fn long MotionGestureConfiguration__new_0() {
 fn long MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(long this, long p_list, long p_commandAction) {
     long l_list = p_list;
     long l_commandAction = p_commandAction;
-        jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
+        jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
         if (jexc != 0) { return 0; }
     return 0;
 }

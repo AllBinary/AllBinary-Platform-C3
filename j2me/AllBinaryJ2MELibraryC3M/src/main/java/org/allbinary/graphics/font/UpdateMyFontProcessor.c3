@@ -42,7 +42,7 @@ fn long UpdateMyFontProcessor__new_1(long p_keyValueDrawCharArray) {
 }
 fn long UpdateMyFontProcessor__m_process_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_updateMeasurement_1__hO(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics);
+        jm_updateMeasurement_1__hO__xGraphics(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }

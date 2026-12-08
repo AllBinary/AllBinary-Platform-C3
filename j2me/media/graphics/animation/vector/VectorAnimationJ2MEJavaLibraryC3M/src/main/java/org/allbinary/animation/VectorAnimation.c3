@@ -64,7 +64,7 @@ fn long VectorAnimation__init_3(long this, long p_currentPoints, long p_basicCol
         VectorAnimation__initFields(this);
         jm_setPoints_1__hA(this, l_currentPoints);
         if (jexc != 0) { return 0; }
-        jm_setBasicColorP_1__hO(this, l_basicColor);
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -81,7 +81,7 @@ fn long VectorAnimation__m_setBasicColorP_1__pO(long this, long p_basicColor) {
         if (jt(jb(jt(jb(jm_getBasicColorP_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor)))))) {
             l_changed = 1;
         }
-        IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+        IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
         if (jt(l_changed)) {
             jm_updateModifiers_0(this);
@@ -95,7 +95,7 @@ fn long VectorAnimation__m_changeBasicColor_1__pO(long this, long p_basicColor) 
         if (jt(jb(jt(jb(jm_getChangeBasicColor_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor)))))) {
             l_changed = 1;
         }
-        IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor);
+        IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
         if (jt(l_changed)) {
             jm_updateModifiers_0(this);
@@ -200,7 +200,7 @@ fn long VectorAnimation__m_paintXY_3__pOII(long this, long p_graphics, long p_x,
     long l_y = p_y;
         jm_setBasicColorP_2__hOU(VectorAnimation__uget_basicSetColorUtil(this), l_graphics, VectorAnimation__uget_basicColor(this));
         if (jexc != 0) { return 0; }
-        jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y);
+        jm_paintVectors_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
         if (jexc != 0) { return 0; }
     return 0;
 }

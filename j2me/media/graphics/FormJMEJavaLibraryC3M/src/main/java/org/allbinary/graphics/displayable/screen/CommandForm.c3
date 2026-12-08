@@ -105,9 +105,9 @@ fn long CommandForm__m_getSourceId_0(long this) {
 }
 fn long CommandForm__m_addCommand_1__pO(long this, long p_command) {
     long l_command = p_command;
-        jm_push_1__hO(CommandForm__uget_commandStack(this), l_command);
+        jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command);
         if (jexc != 0) { return 0; }
-        Form__m_addCommand_1__hO(this, l_command);
+        Form__m_addCommand_1__hO__xCommand(this, l_command);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -123,7 +123,7 @@ fn long CommandForm__m_removeAllCommands_0(long this) {
                 }
                 jfirst_N77903 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
-            Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this)));
+            Form__m_removeCommand_1__hO__xCommand(this, jm_pop_0(CommandForm__uget_commandStack(this)));
             if (jexc != 0) { break; }
             }
         }

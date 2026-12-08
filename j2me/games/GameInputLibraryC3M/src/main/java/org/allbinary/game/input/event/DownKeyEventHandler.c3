@@ -97,7 +97,7 @@ fn long DownKeyEventHandler__m_removeAllListeners_0(long this) {
 }
 fn long DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(long this, long p_eventListenerInterface) {
     long l_eventListenerInterface = p_eventListenerInterface;
-        DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
+        DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
         if (jexc != 0) { return 0; }
         {
             long l_index = ji(jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1);
@@ -108,7 +108,7 @@ fn long DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(long this, lon
                 }
                 jfirst_N67652 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
-            jm_removeListenerSingleThreaded_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             if (jexc != 0) { break; }
             }
         }
@@ -117,7 +117,7 @@ fn long DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(long this, lon
 }
 fn long DownKeyEventHandler__m_removeListener_1__pO(long this, long p_eventListenerInterface) {
     long l_eventListenerInterface = p_eventListenerInterface;
-        DownKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface);
+        DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
         if (jexc != 0) { return 0; }
         {
             long l_index = ji(jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1);
@@ -128,7 +128,7 @@ fn long DownKeyEventHandler__m_removeListener_1__pO(long this, long p_eventListe
                 }
                 jfirst_N67884 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
-            jm_removeListener_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+            jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
             if (jexc != 0) { break; }
             }
         }

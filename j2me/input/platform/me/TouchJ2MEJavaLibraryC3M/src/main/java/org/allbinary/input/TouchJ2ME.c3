@@ -37,7 +37,7 @@ fn long TouchJ2ME__init_0(long this) {
     TouchJ2ME__initFields(this);
         long l_motionGesturesHandler = jm_getMotionGesturesHandler_0(jm_getMotionGestureRecognizer_0(TouchJ2ME__uget_motionRecognizer(this)));
         if (jexc != 0) { return 0; }
-        jm_addListenerInterface_1__hO(l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()));
+        jm_addListenerInterface_1__hO__xGameMotionGestureListener(l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()));
         if (jexc != 0) { return 0; }
     return 0;
 }

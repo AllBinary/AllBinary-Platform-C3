@@ -61,9 +61,9 @@ fn long NumberStringHud__m_updateMeasurement_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
-        NumberStringHud__uset_offset(this, ji(jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO(l_font)));
+        NumberStringHud__uset_offset(this, ji(jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)));
         if (jexc != 0) { return 0; }
-        BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+        BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -104,7 +104,7 @@ fn long NumberStringHud__m_paintXY_3__pOII(long this, long p_graphics, long p_x,
     long l_graphics = p_graphics;
     long l_x = p_x;
     long l_y = p_y;
-        jm_process_1__hO(NumberStringHud__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(NumberStringHud__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         long l_charArray = NumberStringHud__uget_PREPEND_STRING(this);
         long l_len = jr_alen(NumberStringHud__uget_PREPEND_STRING(this));

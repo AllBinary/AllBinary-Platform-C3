@@ -377,7 +377,7 @@ fn long BasicArrayList__m_isEmpty_0(long this) {
 }
 fn long BasicArrayList__m_contains_1__pO(long this, long p_anyType) {
     long l_anyType = p_anyType;
-        return jb(jm_indexOf_1__hO(this, l_anyType) >= 0);
+        return jb(jm_indexOf_1__hO__xAny(this, l_anyType) >= 0);
 }
 fn long BasicArrayList__m_toArray_0(long this) {
         return jm_copyOf_2__hAI(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this));
@@ -412,7 +412,7 @@ fn long BasicArrayList__m_clone_0(long this) {
                 if (!jt(jb(l_index < l_size))) { break; }
             l_anyType = jr_aget(BasicArrayList__uget_objectArray(this), l_index);
             if (jexc != 0) { break; }
-            jm_add_1__hO(l_list, l_anyType);
+            jm_add_1__hO__xAny(l_list, l_anyType);
             if (jexc != 0) { break; }
             }
         }

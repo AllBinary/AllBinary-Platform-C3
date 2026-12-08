@@ -61,7 +61,7 @@ fn long GameNotificationEventHandler__m_removeAllListeners_0(long this) {
         BasicEventHandler__m_removeAllListeners_0(this);
         if (jexc != 0) { return 0; }
         if (jt(jb(l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER()))) {
-            jm_addListenerInterface_1__hO(this, l_eventListenerInterface);
+            jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
             if (jexc != 0) { return 0; }
         }
     return 0;
@@ -77,7 +77,7 @@ fn long GameNotificationEventHandler__m_process_2__pOO(long this, long p_eventOb
             return 0;
         }
         long l_gameNotificationListenerInterface = l_eventListenerInterface;
-        jm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface, l_eventObject);
+        jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(l_gameNotificationListenerInterface, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }

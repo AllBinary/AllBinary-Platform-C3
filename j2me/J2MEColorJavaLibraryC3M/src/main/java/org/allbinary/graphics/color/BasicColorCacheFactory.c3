@@ -57,18 +57,18 @@ fn long BasicColorCacheFactory__new_0() {
 }
 fn long BasicColorCacheFactory__m_add_1__pO(long this, long p_basicDefaultColor) {
     long l_basicDefaultColor = p_basicDefaultColor;
-        jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor);
+        jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long BasicColorCacheFactory__m_getAndOrCreate_1__pO(long this, long p_integer) {
     long l_integer = p_integer;
-        long l_basicColor = jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(this), l_integer);
+        long l_basicColor = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(this), l_integer);
         if (jexc != 0) { return 0; }
         if (jt(jb(l_basicColor == 0))) {
             l_basicColor = jm_createInstance_1__hI(BasicColorFactory__s_getInstance_0(), jm_intValue_0(l_integer));
             if (jexc != 0) { return 0; }
-            jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor);
+            jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor);
             if (jexc != 0) { return 0; }
         }
         return l_basicColor;

@@ -53,7 +53,7 @@ fn long PostGameCommandFactory__s_getInstance_0() {
 }
 fn long PostGameCommandFactory__m_addCommands_1__pO(long this, long p_canvas) {
     long l_canvas = p_canvas;
-        jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
+        jm_addCommands_1__hO__xCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
         if (jexc != 0) { return 0; }
     return 0;
 }

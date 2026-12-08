@@ -68,7 +68,7 @@ fn long SimpleTextPaintable__m_updateMeasurement_1__pO(long this, long p_graphic
 }
 fn long SimpleTextPaintable__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         long l_width = jr_aget(jm_getLast_0(SimpleTextPaintable__uget_displayInfoSingleton(this)), jgetf_WIDTH(SimpleTextPaintable__uget_displayInfoSingleton(this)));
         if (jexc != 0) { return 0; }

@@ -33,7 +33,7 @@ fn long TrackingEvent__init_1(long this, long p_allBinaryLayerInterface) {
         if (jexc != 0) { return 0; }
         TrackingEvent__initFields(this);
         if (jt(jb(l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0()))) {
-            jm_setLayerInterface_1__hO(this, l_allBinaryLayerInterface);
+            jm_setLayerInterface_1__hO__xAllBinaryLayer(this, l_allBinaryLayerInterface);
             if (jexc != 0) { return 0; }
         }
     return 0;
@@ -47,7 +47,7 @@ fn long TrackingEvent__new_1(long p_allBinaryLayerInterface) {
 }
 fn long TrackingEvent__m_init_1__pO(long this, long p_anyType) {
     long l_anyType = p_anyType;
-        jm_setSource_1__hO(this, l_anyType);
+        jm_setSource_1__hO__xAny(this, l_anyType);
         if (jexc != 0) { return 0; }
     return 0;
 }

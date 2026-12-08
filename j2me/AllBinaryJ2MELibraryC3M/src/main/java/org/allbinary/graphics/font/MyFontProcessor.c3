@@ -56,7 +56,7 @@ fn long MyFontProcessor__s_defaultStringWidth_2__pOI(long p_font, long p_size) {
     MyFontProcessor__clinit();
     long l_font = p_font;
     long l_size = p_size;
-        return ji(MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * l_size);
+        return ji(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * l_size);
 }
 fn long MyFontProcessor__s_getInstance_0() {
     MyFontProcessor__clinit();

@@ -73,7 +73,7 @@ fn long LogUtil__m_putL_1__pO(long this, long p_log) {
         if (jexc != 0) { return 0; }
         long l_functionName = jm_getFunctionName_0(l_log);
         if (jexc != 0) { return 0; }
-        jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception);
+        jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -100,7 +100,7 @@ fn long LogUtil__m_put_4__pSOSO(long this, long p_specialMessage, long p_anyType
             l_className = jr_newString1(jr_classNameOf(l_anyType));
             if (jexc != 0) { return 0; }
         }
-        long l_message = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
+        long l_message = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);
         if (jexc != 0) { return 0; }
         jr_print(LogUtil__uget_LOG_SUCCESS(this));
         if (jexc != 0) { return 0; }

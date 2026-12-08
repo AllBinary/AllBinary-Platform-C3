@@ -58,7 +58,7 @@ fn long FileFactory__m_getInstance_1__pS(long this, long p_filePath) {
 fn long FileFactory__m_getInstance_2__pOS(long this, long p_file, long p_childFilePath) {
     long l_file = p_file;
     long l_childFilePath = p_childFilePath;
-        return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath);
+        return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath);
 }
 fn long FileFactory__m_isFile_1__pS(long this, long p_path) {
     long l_path = p_path;

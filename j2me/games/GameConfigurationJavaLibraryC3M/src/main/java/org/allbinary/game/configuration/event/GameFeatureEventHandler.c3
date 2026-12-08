@@ -56,7 +56,7 @@ fn long GameFeatureEventHandler__m_process_2__pOO(long this, long p_eventObject,
     long l_eventObject = p_eventObject;
     long l_eventListenerInterface = p_eventListenerInterface;
         long l_gameFeatureListenerInterface = (l_eventListenerInterface);
-        jm_onGameFeatureChange_1__hO(l_gameFeatureListenerInterface, l_eventObject);
+        jm_onGameFeatureChange_1__hO__xGameFeatureEvent(l_gameFeatureListenerInterface, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }

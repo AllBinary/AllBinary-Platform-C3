@@ -83,7 +83,7 @@ fn long DatabaseEncoder__s_decode_1__pS(long p_value) {
         while (true) {
             long l_tokenizer = Tokenizer__new_1(jgetf_SPACE(CommonSeps__s_getInstance_0()));
             if (jexc != 0) { break; }
-            long l_vector = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0());
+            long l_vector = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_value, BasicArrayListD__new_0());
             if (jexc != 0) { break; }
             long l_size = jm_size_0(l_vector);
             if (jexc != 0) { break; }

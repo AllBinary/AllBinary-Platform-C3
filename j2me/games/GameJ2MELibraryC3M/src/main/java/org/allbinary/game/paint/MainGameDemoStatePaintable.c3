@@ -44,9 +44,9 @@ fn long MainGameDemoStatePaintable__new_2(long p_ownershipPaintableInterface, lo
 }
 fn long MainGameDemoStatePaintable__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_paint_1__hO(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics);
+        jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics);
         if (jexc != 0) { return 0; }
-        jm_paint_1__hO(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics);
+        jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }

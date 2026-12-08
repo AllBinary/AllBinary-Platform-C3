@@ -45,8 +45,8 @@ fn long Advertisements__new_0() {
 }
 fn long Advertisements__m_addPage_1__pO(long this, long p_advertisementProcessorInterface) {
     long l_advertisementProcessorInterface = p_advertisementProcessorInterface;
-        if (jt(jnot(jm_contains_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)))) {
-            jm_add_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface);
+        if (jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)))) {
+            jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface);
             if (jexc != 0) { return 0; }
         }
     return 0;
@@ -97,8 +97,8 @@ fn long Advertisements__m_stopAllPage_0(long this) {
 }
 fn long Advertisements__m_addBanner_1__pO(long this, long p_advertisementProcessorInterface) {
     long l_advertisementProcessorInterface = p_advertisementProcessorInterface;
-        if (jt(jnot(jm_contains_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)))) {
-            jm_add_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface);
+        if (jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)))) {
+            jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface);
             if (jexc != 0) { return 0; }
         }
     return 0;

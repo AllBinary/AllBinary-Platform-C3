@@ -43,7 +43,7 @@ fn long AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO(long p_image,
     AllBinarySpriteRotationAnimationFactory__clinit();
     long l_image = p_image;
     long l_animationBehaviorFactory = p_animationBehaviorFactory;
-        return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0, 0, l_animationBehaviorFactory);
+        return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(l_image, 0, 0, l_animationBehaviorFactory);
 }
 fn long AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO(long p_image, long p_dx, long p_dy, long p_animationBehaviorFactory) {
     AllBinarySpriteRotationAnimationFactory__clinit();

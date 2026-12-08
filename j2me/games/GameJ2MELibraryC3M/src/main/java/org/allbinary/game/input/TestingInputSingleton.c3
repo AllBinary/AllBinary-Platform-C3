@@ -119,7 +119,7 @@ fn long TestingInputSingleton__m_processInput_1__pO(long this, long p_allbinaryL
 }
 fn long TestingInputSingleton__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
+        jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }

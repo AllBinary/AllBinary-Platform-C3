@@ -73,7 +73,7 @@ fn long ExceptionUtil__m_getStackTrace_1__pO(long this, long p_e) {
             if (jexc != 0) { return 0; }
             long l_printStream = PrintStream__new_1(l_byteArrayOutputStream);
             if (jexc != 0) { return 0; }
-            jm_printStackTrace_1__hO(l_e, l_printStream);
+            jm_printStackTrace_1__hO__xPrintStream(l_e, l_printStream);
             if (jexc != 0) { return 0; }
             long l_output = jm_toString_0(l_byteArrayOutputStream);
             if (jexc != 0) { return 0; }

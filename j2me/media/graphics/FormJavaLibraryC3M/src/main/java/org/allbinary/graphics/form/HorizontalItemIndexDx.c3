@@ -45,6 +45,6 @@ fn long HorizontalItemIndexDx__m_getDx_4__pIOII(long this, long p_index, long p_
     long l_item = p_item;
     long l_dx = p_dx;
     long l_dy = p_dy;
-        return jm_getXHorizontalForm_4__hIOII(HorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy);
+        return jm_getXHorizontalForm_4__hIOII__xint_ABCustomItem_int_int(HorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy);
 }
 

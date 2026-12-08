@@ -59,7 +59,7 @@ fn long BasicHud_1__init_4(long this, long p_location, long p_direction, long p_
         if (jexc != 0) { return 0; }
         jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()));
         if (jexc != 0) { return 0; }
-        jm_setBasicColorP_1__hO(this, l_basicColor);
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
         if (jexc != 0) { return 0; }
         BasicHud_1__uset_color(this, jm_intValue_0(l_basicColor));
         if (jexc != 0) { return 0; }
@@ -212,7 +212,7 @@ fn long BasicHud_1__m_paintSSO_4__pOSSI(long this, long p_graphics, long p_strin
     long l_string = p_string;
     long l_string2 = p_string2;
     long l_offset = p_offset;
-        jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
         if (jexc != 0) { return 0; }
@@ -228,7 +228,7 @@ fn long BasicHud_1__m_paintSSOO_5__pOSSII(long this, long p_graphics, long p_str
     long l_string2 = p_string2;
     long l_offset = p_offset;
     long l_offset2 = p_offset2;
-        jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         jm_setColor_1__hI(l_graphics, jm_getColor_0(this));
         if (jexc != 0) { return 0; }
@@ -248,7 +248,7 @@ fn long BasicHud_1__m_paintDXY_9__pOAIIAIIII(long this, long p_graphics, long p_
     long l_len2 = p_len2;
     long l_xOffset = p_xOffset;
     long l_xOffset2 = p_xOffset2;
-        jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
         if (jexc != 0) { return 0; }
@@ -269,7 +269,7 @@ fn long BasicHud_1__m_paintDX_8__pOAIIAIII(long this, long p_graphics, long p_ch
     long l_offset2 = p_offset2;
     long l_len2 = p_len2;
     long l_xOffset = p_xOffset;
-        jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
         if (jexc != 0) { return 0; }
@@ -286,7 +286,7 @@ fn long BasicHud_1__m_paintOffsetAndLength_4__pOAII(long this, long p_graphics, 
     long l_charArray = p_charArray;
     long l_offset = p_offset;
     long l_len = p_len;
-        jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
         if (jexc != 0) { return 0; }
@@ -299,7 +299,7 @@ fn long BasicHud_1__m_paintOffsetAndLength_4__pOAII(long this, long p_graphics, 
 fn long BasicHud_1__m_paintString_2__pOS(long this, long p_graphics, long p_string) {
     long l_graphics = p_graphics;
     long l_string = p_string;
-        jm_process_1__hO(BasicHud_1__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(BasicHud_1__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         jm_setBasicColorP_2__hOO(BasicHud_1__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
         if (jexc != 0) { return 0; }

@@ -90,7 +90,7 @@ fn long CommandFormInputProcessor__m_processCommand_0(long this) {
             jm_run_0(CommandRunnable__new_2(this, l_command));
             if (jexc != 0) { return 0; }
         } else {
-            jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command));
+            jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command));
             if (jexc != 0) { return 0; }
         }
         if (jt(jb(l_command == jgetf_QUIT_COMMAND(GameCommandsFactory__s_getInstance_0())))) {
@@ -156,7 +156,7 @@ fn long CommandFormInputProcessor__m_processMotionInputs_0(long this) {
         if (jt(jb(l_lastIndex >= 0))) {
             long l_motionGestureEvent = jr_aget(jgetf_objectArray(CommandFormInputProcessor__uget_motionGestureEventList(this)), l_lastIndex);
             if (jexc != 0) { return 0; }
-            jm_processMotionInput_1__hO(this, l_motionGestureEvent);
+            jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
             if (jexc != 0) { return 0; }
         }
         jm_clear_0(CommandFormInputProcessor__uget_motionGestureEventList(this));
@@ -172,8 +172,8 @@ fn long CommandFormInputProcessor__m_processMotionInput_1__pO(long this, long p_
         if (jt(jb(l_motionGestureInput == jgetf_RELEASED(l_touchMotionGestureFactory)))) {
             long l_point = jm_getCurrentPoint_0(l_motionGestureEvent);
             if (jexc != 0) { return 0; }
-            if (jt(jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this), l_point))) {
-                long l_index = jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this), l_point);
+            if (jt(jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point))) {
+                long l_index = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point);
                 if (jexc != 0) { return 0; }
                 if (jt(jb(l_index != (-1)))) {
                     jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());

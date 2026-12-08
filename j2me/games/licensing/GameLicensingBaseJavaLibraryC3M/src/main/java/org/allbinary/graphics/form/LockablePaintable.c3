@@ -48,7 +48,7 @@ fn long LockablePaintable__m_paint_4__pOIII(long this, long p_graphics, long p_c
     long l_x = p_x;
     long l_y = p_y;
         if (jt(jb(jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(jb(l_currentIndex >= jm_getLockedIndex_0(this)))))) {
-            jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y);
+            jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, l_x, l_y);
             if (jexc != 0) { return 0; }
         }
     return 0;

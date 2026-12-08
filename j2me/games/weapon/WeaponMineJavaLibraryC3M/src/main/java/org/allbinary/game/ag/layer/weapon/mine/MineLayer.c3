@@ -58,7 +58,7 @@ fn long MineLayer__m_initXYZ_3__pIII(long this, long p_x, long p_y, long p_z) {
     long l_z = p_z;
         jm_setPosition_3__hIII(this, ji(l_x + 5), ji(l_y + 5), l_z);
         if (jexc != 0) { return 0; }
-        jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(this), this);
+        jm_addListener_1__hO__xAllBinaryLayer(MineLayer__uget_viewPositionEventHandler(this), this);
         if (jexc != 0) { return 0; }
         jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0());
         if (jexc != 0) { return 0; }

@@ -64,7 +64,7 @@ fn long BasicGameDemoPaintable__m_setState_1__pI(long this, long p_state) {
 }
 fn long BasicGameDemoPaintable__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_paint_1__hO(jm_getCurrentStatePaintable_0(this), l_graphics);
+        jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(this), l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }

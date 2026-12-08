@@ -92,13 +92,13 @@ fn long CustomTextBox__m_keyPressedByDevice_2__pII(long this, long p_keyCode, lo
     long l_keyCode = p_keyCode;
     long l_deviceId = p_deviceId;
         while (true) {
-            jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hU(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)));
+            jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)));
             if (jexc != 0) { break; }
             long l_platformKeyFactory = PlatformKeyFactory__s_getInstance_0();
             if (jexc != 0) { break; }
             long l_input = jm_getInstanceById_1__hI(CustomTextBox__uget_inputFactory(this), l_keyCode);
             if (jexc != 0) { break; }
-            if (jt(jm_isSubmission_1__hO(l_platformKeyFactory, l_input))) {
+            if (jt(jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input))) {
                 jm_submit_0(this);
                 if (jexc != 0) { break; }
             } else {
@@ -133,9 +133,9 @@ fn long CustomTextBox__m_paint_1__pO(long this, long p_graphics) {
             jm_drawString_4__hUIII(l_graphics, jm_getTitle_0(this), 8, 1, 0);
             if (jexc != 0) { return 0; }
         }
-        jm_paintXY_3__hOII(this, l_graphics, 8, ji(jm_getHeight_0(jm_getFont_0(l_graphics)) + 2));
+        jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, 8, ji(jm_getHeight_0(jm_getFont_0(l_graphics)) + 2));
         if (jexc != 0) { return 0; }
-        GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+        GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -143,7 +143,7 @@ fn long CustomTextBox__m_paintXY_3__pOII(long this, long p_graphics, long p_x, l
     long l_graphics = p_graphics;
     long l_x = p_x;
     long l_y = p_y;
-        jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y);
         if (jexc != 0) { return 0; }
     return 0;
 }

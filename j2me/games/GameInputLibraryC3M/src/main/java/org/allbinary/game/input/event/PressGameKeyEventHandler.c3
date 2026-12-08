@@ -57,8 +57,8 @@ fn long PressGameKeyEventHandler__new_0() {
 }
 fn long PressGameKeyEventHandler__m_addListener_1__pO(long this, long p_playerGameInput) {
     long l_playerGameInput = p_playerGameInput;
-        if (jt(jnot(jm_contains_1__hO(PressGameKeyEventHandler__uget_list(this), l_playerGameInput)))) {
-            jm_add_1__hO(PressGameKeyEventHandler__uget_list(this), l_playerGameInput);
+        if (jt(jnot(jm_contains_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this), l_playerGameInput)))) {
+            jm_add_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this), l_playerGameInput);
             if (jexc != 0) { return 0; }
         }
     return 0;
@@ -72,9 +72,9 @@ fn long PressGameKeyEventHandler__m_removeAllListeners_0(long this) {
 }
 fn long PressGameKeyEventHandler__m_removeListener_1__pO(long this, long p_eventListenerInterface) {
     long l_eventListenerInterface = p_eventListenerInterface;
-        jm_remove_1__hO(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface);
+        jm_remove_1__hO__xEventListenerInterface(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface);
         if (jexc != 0) { return 0; }
-        BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -89,7 +89,7 @@ fn long PressGameKeyEventHandler__m_fireEvent_1__pO(long this, long p_eventObjec
             while (true) {
                 long l_playerGameInput = jr_aget(jgetf_objectArray(PressGameKeyEventHandler__uget_list(this)), l_index);
                 if (jexc != 0) { break; }
-                jm_onPressGameKeyEvent_1__hO(l_playerGameInput, l_eventObject);
+                jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject);
                 if (jexc != 0) { break; }
                 break;
             }
@@ -103,7 +103,7 @@ fn long PressGameKeyEventHandler__m_fireEvent_1__pO(long this, long p_eventObjec
             }
         }
         if (jexc != 0) { return 0; }
-        BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+        BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -111,7 +111,7 @@ fn long PressGameKeyEventHandler__m_process_2__pOO(long this, long p_eventObject
     long l_eventObject = p_eventObject;
     long l_eventListenerInterface = p_eventListenerInterface;
         long l_pressGameKeyEventListenerInterface = (l_eventListenerInterface);
-        jm_onPressGameKeyEvent_1__hO(l_pressGameKeyEventListenerInterface, l_eventObject);
+        jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_pressGameKeyEventListenerInterface, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }

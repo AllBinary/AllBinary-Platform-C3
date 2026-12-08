@@ -53,6 +53,6 @@ fn long ChangedGameFeatureListener__s_getInstance_0() {
 }
 fn long ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(long this, long p_gameConfiguration) {
     long l_gameConfiguration = p_gameConfiguration;
-        return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
+        return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
 }
 

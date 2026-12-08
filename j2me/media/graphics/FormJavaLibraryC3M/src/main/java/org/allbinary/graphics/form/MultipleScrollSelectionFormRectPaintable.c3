@@ -42,7 +42,7 @@ fn long MultipleScrollSelectionFormRectPaintable__new_1(long p_multipleScrollSel
 }
 fn long MultipleScrollSelectionFormRectPaintable__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_fillRect_1__hO(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics);
+        jm_fillRect_1__hO__xGraphics(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }

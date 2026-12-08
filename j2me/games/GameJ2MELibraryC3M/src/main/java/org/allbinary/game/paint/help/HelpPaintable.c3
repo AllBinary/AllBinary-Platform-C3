@@ -92,7 +92,7 @@ fn long HelpPaintable__m_setInputInfoP_1__pA(long this, long p_inputInfo) {
 }
 fn long HelpPaintable__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_process_1__hO(HelpPaintable__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         long l_halfWidth = jm_getLastHalfWidth_0(HelpPaintable__uget_displayInfo(this));
         if (jexc != 0) { return 0; }

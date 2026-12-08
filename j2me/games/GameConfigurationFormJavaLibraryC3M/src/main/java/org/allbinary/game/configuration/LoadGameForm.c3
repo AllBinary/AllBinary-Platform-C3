@@ -39,7 +39,7 @@ fn long LoadGameForm__init_4(long this, long p_commandListener, long p_title, lo
         if (jexc != 0) { return 0; }
         jm_update_0(this);
         if (jexc != 0) { return 0; }
-        jm_initCommands_1__hO(this, l_commandListener);
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -62,7 +62,7 @@ fn long LoadGameForm__m_initCommands_1__pO(long this, long p_cmdListener) {
         if (jexc != 0) { return 0; }
         jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory));
         if (jexc != 0) { return 0; }
-        jm_setCommandListener_1__hO(this, l_cmdListener);
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -72,7 +72,7 @@ fn long LoadGameForm__m_update_0(long this) {
         jm_deleteAll_0(this);
         if (jexc != 0) { return 0; }
         if (jt(jb(jm_size_0(l_list) > 0))) {
-            jm_add_3__hOSI(this, l_list, jr_str("Select A Saved Game"), Choice__sget_EXCLUSIVE());
+            jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_str("Select A Saved Game"), Choice__sget_EXCLUSIVE());
             if (jexc != 0) { return 0; }
             LoadGameForm__uset_areChoices(this, 1);
         } else {
@@ -88,7 +88,7 @@ fn long LoadGameForm__m_add_3__pOSI(long this, long p_list, long p_name, long p_
     long l_list = p_list;
     long l_name = p_name;
     long l_option = p_option;
-        long l_choiceGroup = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option);
+        long l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option);
         if (jexc != 0) { return 0; }
         if (jt(jb(jm_size_0(l_list) > 0))) {
             jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1);
@@ -110,12 +110,12 @@ fn long LoadGameForm__m_getChoiceGroup_3__pOSI(long this, long p_list, long p_na
         if (jexc != 0) { return 0; }
         {
             long l_index = 0;
-            bool jfirst_N80747 = true;
+            bool jfirst_N81117 = true;
             while (true) {
-                if (!jfirst_N80747) {
+                if (!jfirst_N81117) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N80747 = false;
+                jfirst_N81117 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
             long l_anyType = jr_aget(jgetf_objectArray(l_list), l_index);
             if (jexc != 0) { break; }

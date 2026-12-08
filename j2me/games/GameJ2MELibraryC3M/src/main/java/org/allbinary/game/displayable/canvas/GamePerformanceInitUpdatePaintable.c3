@@ -51,7 +51,7 @@ fn long GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO(long this,
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
-        GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2));
+        GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2));
         if (jexc != 0) { return 0; }
         GamePerformanceInitUpdatePaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
         if (jexc != 0) { return 0; }
@@ -67,7 +67,7 @@ fn long GamePerformanceInitUpdatePaintable__m_update_0(long this) {
 }
 fn long GamePerformanceInitUpdatePaintable__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_process_1__hO(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         jm_setColor_1__hI(l_graphics, GamePerformanceInitUpdatePaintable__uget_RED(this));
         if (jexc != 0) { return 0; }

@@ -80,7 +80,7 @@ fn long GameCommandCanvas__init_4(long this, long p_cmdListener, long p_name, lo
         if (jexc != 0) { return 0; }
         GameCommandCanvas__uset_backgroundColor(this, jm_intValue_0(GameCommandCanvas__uget_backgroundBasicColor(this)));
         if (jexc != 0) { return 0; }
-        jm_initCommands_1__hO(this, l_cmdListener);
+        jm_initCommands_1__hO__xCommandListener(this, l_cmdListener);
         if (jexc != 0) { return 0; }
         if (jt(jb(l_cmdListener != NullCommandListener__sget_NULL_COMMAND_LISTENER()))) {
             while (true) {
@@ -112,7 +112,7 @@ fn long GameCommandCanvas__m_updateMeasurement_1__pO(long this, long p_graphics)
         while (true) {
             long l_font = jm_getFont_0(l_graphics);
             if (jexc != 0) { break; }
-            jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(this)));
+            jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(this)));
             if (jexc != 0) { break; }
             GameCommandCanvas__uset_fontHeight(this, jm_getHeight_0(l_font));
             if (jexc != 0) { break; }
@@ -154,7 +154,7 @@ fn long GameCommandCanvas__m_initCommands_1__pO(long this, long p_cmdListener) {
         if (jexc != 0) { return 0; }
         jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()));
         if (jexc != 0) { return 0; }
-        jm_setCommandListener_1__hO(this, l_cmdListener);
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -163,7 +163,7 @@ fn long GameCommandCanvas__m_initMenu_0(long this) {
         if (jexc != 0) { return 0; }
         GameCommandCanvas__uset_menuForm(this, l_form);
         if (jt(jb(l_form != ScrollSelectionFormNoneFactory__s_getInstance_0()))) {
-            jm_setMenuInputProcessor_1__hO(this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, l_form));
+            jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor(this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, l_form));
             if (jexc != 0) { return 0; }
             GameCommandCanvas__uset_menuPaintable(this, FormPaintable__new_1(l_form));
             if (jexc != 0) { return 0; }
@@ -273,9 +273,9 @@ fn long GameCommandCanvas__m_addGameKeyEvent_3__pIIZ(long this, long p_keyCode, 
             if (jt(jb(l_gameKey != jgetf_NONE(GameCommandCanvas__uget_gameKeyFactory(this))))) {
                 long l_gameKeyEvent = jm_getInstanceForInput_2__hOO(GameCommandCanvas__uget_gameKeyEventFactory(this), this, l_gameKey);
                 if (jexc != 0) { break; }
-                jm_fireEvent_1__hO(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_gameKeyEvent);
+                jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_gameKeyEvent);
                 if (jexc != 0) { break; }
-                jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
+                jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
                 if (jexc != 0) { break; }
             } else {
                 jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCommandCanvas__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_ADD_KEY_EVENT(GameCommandCanvas__uget_gameInputStrings(this)));
@@ -302,9 +302,9 @@ fn long GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(long this, long p_keyCod
             if (jt(jb(l_gameKey != jgetf_NONE(GameCommandCanvas__uget_gameKeyFactory(this))))) {
                 long l_gameKeyEvent = jm_getInstanceForInput_2__hOO(GameCommandCanvas__uget_gameKeyEventFactory(this), this, l_gameKey);
                 if (jexc != 0) { break; }
-                jm_fireEvent_1__hO(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_gameKeyEvent);
+                jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_gameKeyEvent);
                 if (jexc != 0) { break; }
-                jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
+                jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
                 if (jexc != 0) { break; }
             } else {
                 jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCommandCanvas__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_REMOVE_KEY_EVENT(GameCommandCanvas__uget_gameInputStrings(this)));
@@ -323,9 +323,9 @@ fn long GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(long this, long p_keyCod
 }
 fn long GameCommandCanvas__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_process_1__hO(GameCommandCanvas__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(GameCommandCanvas__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
-        jm_paint_1__hO(GameCommandCanvas__uget_menuPaintable(this), l_graphics);
+        jm_paint_1__hO__xGraphics(GameCommandCanvas__uget_menuPaintable(this), l_graphics);
         if (jexc != 0) { return 0; }
         jm_repaint_1__hO(GameCommandCanvas__uget_repaintBehavior(this), this);
         if (jexc != 0) { return 0; }

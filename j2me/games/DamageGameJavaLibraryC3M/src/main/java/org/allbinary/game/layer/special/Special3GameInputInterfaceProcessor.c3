@@ -41,7 +41,7 @@ fn long Special3GameInputInterfaceProcessor__new_1(long p_collidableDestroyableD
 fn long Special3GameInputInterfaceProcessor__m_processEvent_2__pOO(long this, long p_allbinaryLayerManager, long p_gameKeyEvent) {
     long l_allbinaryLayerManager = p_allbinaryLayerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
-        jm_special3_2__hOO(Special3GameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent);
+        jm_special3_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special3GameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }

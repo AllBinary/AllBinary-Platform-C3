@@ -51,7 +51,7 @@ fn long NumberLayersSequenceAI__m_processAI_1__pO(long this, long p_allBinaryLay
                 if (jexc != 0) { return 0; }
             }
         }
-        SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager);
+        SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
         if (jexc != 0) { return 0; }
     return 0;
 }

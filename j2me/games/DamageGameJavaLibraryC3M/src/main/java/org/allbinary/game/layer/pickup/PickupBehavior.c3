@@ -94,16 +94,16 @@ fn long PickupBehavior__m_doPickupLayer_1__pO(long this, long p_pickupLayerInter
             long l_pickedUpLayerTypeFactory = PickedUpLayerTypeFactory__s_getInstance_0();
             if (jexc != 0) { break; }
             if (jt(jb(jt(jb(jt(jb(jt(jb(l_pickedUpLayerType == jgetf_BEAM(l_pickedUpLayerTypeFactory))) || jt(jb(l_pickedUpLayerType == jgetf_MINE(l_pickedUpLayerTypeFactory))))) || jt(jb(l_pickedUpLayerType == jgetf_PROJECTILE(l_pickedUpLayerTypeFactory))))) || jt(jb(l_pickedUpLayerType == jgetf_ENHANCEMENT(l_pickedUpLayerTypeFactory)))))) {
-                jm_add_1__hO(this, l_pickedUpLayerInterfaceFactoryInterface);
+                jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface);
                 if (jexc != 0) { break; }
             } else if (jt(jb(jm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface) == jgetf_PART(l_pickedUpLayerTypeFactory)))) {
                 long l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this);
-                jm_addPart_1__hO(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface);
+                jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface);
                 if (jexc != 0) { break; }
             } else if (jt(jb(l_pickedUpLayerType == jgetf_NONE(l_pickedUpLayerTypeFactory)))) {
             } else {
                 long l_pickupProcessorInterface = l_pickedUpLayerInterfaceFactoryInterface;
-                jm_doPickup_1__hO(this, l_pickupProcessorInterface);
+                jm_doPickup_1__hO__xPickupProcessorInterface(this, l_pickupProcessorInterface);
                 if (jexc != 0) { break; }
             }
             jm_setPickedUp_0(l_pickupLayerInterface);
@@ -125,7 +125,7 @@ fn long PickupBehavior__m_add_1__pO(long this, long p_countedPickedUpLayerInterf
     long l_countedPickedUpLayerInterfaceFactoryInterface = p_countedPickedUpLayerInterfaceFactoryInterface;
         long l_partIndex = ji(jm_getId_0(l_countedPickedUpLayerInterfaceFactoryInterface) + PickupBehavior__uget_countedIndex(this));
         if (jexc != 0) { return 0; }
-        jm_addAt_2__hOI(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex);
+        jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex);
         if (jexc != 0) { return 0; }
     return 0;
 }

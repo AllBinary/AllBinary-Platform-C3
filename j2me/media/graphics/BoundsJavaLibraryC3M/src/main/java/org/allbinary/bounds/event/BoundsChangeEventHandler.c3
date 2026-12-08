@@ -56,7 +56,7 @@ fn long BoundsChangeEventHandler__m_process_2__pOO(long this, long p_eventObject
     long l_eventObject = p_eventObject;
     long l_eventListenerInterface = p_eventListenerInterface;
         long l_boundsChangeEventListener = l_eventListenerInterface;
-        jm_onBoundsChangeEvent_1__hO(l_boundsChangeEventListener, l_eventObject);
+        jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent(l_boundsChangeEventListener, l_eventObject);
         if (jexc != 0) { return 0; }
     return 0;
 }

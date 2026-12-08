@@ -63,13 +63,13 @@ fn long BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(long this, l
 }
 fn long BaseChangedGameFeatureListener__m_add_1__pO(long this, long p_gameFeature) {
     long l_gameFeature = p_gameFeature;
-        jm_add_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+        jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long BaseChangedGameFeatureListener__m_remove_1__pO(long this, long p_gameFeature) {
     long l_gameFeature = p_gameFeature;
-        jm_remove_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+        jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -84,17 +84,17 @@ fn long BaseChangedGameFeatureListener__m_setChanged_1__pZ(long this, long p_ini
 }
 fn long BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(long this, long p_gameFeature) {
     long l_gameFeature = p_gameFeature;
-        long l_isChanged = jm_contains_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+        long l_isChanged = jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
         if (jexc != 0) { return 0; }
         long l_stringBuffer = StringMaker__new_0();
         if (jexc != 0) { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str("GameFeature: "));
         if (jexc != 0) { return 0; }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameFeature));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeature(StringUtil__s_getInstance_0(), l_gameFeature));
         if (jexc != 0) { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str(" isFeature: "));
         if (jexc != 0) { return 0; }
-        jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO(Features__s_getInstance_0(), l_gameFeature));
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), l_gameFeature));
         if (jexc != 0) { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str(" isChanged: "));
         if (jexc != 0) { return 0; }

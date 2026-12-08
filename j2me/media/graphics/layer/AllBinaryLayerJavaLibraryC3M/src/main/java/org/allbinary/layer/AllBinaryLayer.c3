@@ -124,7 +124,7 @@ fn long AllBinaryLayer__m_isVisible_0(long this) {
 }
 fn long AllBinaryLayer__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        Layer__m_paint_1__hO(this, l_graphics);
+        Layer__m_paint_1__hO__xGraphics(this, l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -250,7 +250,7 @@ fn long AllBinaryLayer__m_toStringAppend_1__pO(long this, long p_stringBuffer) {
 fn long AllBinaryLayer__m_toString_0(long this) {
         long l_stringBuffer = StringMaker__new_0();
         if (jexc != 0) { return 0; }
-        jm_toStringAppend_1__hO(this, l_stringBuffer);
+        jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
         if (jexc != 0) { return 0; }
         return jm_toString_0(l_stringBuffer);
 }

@@ -47,7 +47,7 @@ fn long BasicPaintablesCanvas__new_4(long p_cmdListener, long p_name, long p_all
 }
 fn long BasicPaintablesCanvas__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics);
+        jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics);
         if (jexc != 0) { return 0; }
         jm_setColor_1__hU(l_graphics, BasicPaintablesCanvas__uget_foregroundColor(this));
         if (jexc != 0) { return 0; }
@@ -60,12 +60,12 @@ fn long BasicPaintablesCanvas__m_paint_1__pO(long this, long p_graphics) {
                 }
                 jfirst_N78999 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
-            jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics);
+            jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics);
             if (jexc != 0) { break; }
             }
         }
         if (jexc != 0) { return 0; }
-        GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+        GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }

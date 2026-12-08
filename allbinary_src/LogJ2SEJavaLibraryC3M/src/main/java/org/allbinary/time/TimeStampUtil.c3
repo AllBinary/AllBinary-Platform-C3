@@ -60,6 +60,6 @@ fn long TimeStampUtil__m_getAsString_0(long this) {
         if (jexc != 0) { return 0; }
         long l_date = jm_getTime_0(l_calendar);
         if (jexc != 0) { return 0; }
-        return jm_format_1__hO(TimeStampUtil__uget_simpleDataFormat(this), l_date);
+        return jm_format_1__hO__xDate(TimeStampUtil__uget_simpleDataFormat(this), l_date);
 }
 

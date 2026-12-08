@@ -41,7 +41,7 @@ fn long AbFileInputStream__new_1(long p_name) {
 fn long AbFileInputStream__s_createFromAbFile_1__pO(long p_file) {
     AbFileInputStream__clinit();
     long l_file = p_file;
-        return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
+        return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)));
 }
 fn long AbFileInputStream__s_createFromFile_1__pO(long p_file) {
     AbFileInputStream__clinit();

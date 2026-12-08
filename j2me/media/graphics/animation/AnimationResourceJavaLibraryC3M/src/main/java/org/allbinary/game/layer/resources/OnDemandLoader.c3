@@ -54,12 +54,12 @@ fn long OnDemandLoader__m_init_3__pOIS(long this, long p_imageCache, long p_leve
             if (jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this)))) {
                 return 0;
             }
-            jm_initAll_2__hOS(this, l_imageCache, l_loadingString);
+            jm_initAll_2__hOS__xImageCache_String(this, l_imageCache, l_loadingString);
             if (jexc != 0) { return 0; }
         } else if (jt(jb(l_level != jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))))) {
             long l_layerPlacementInterfaceBasicArrayListFactoryInterface = jm_getInstance_1__hI(OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(this), l_level);
             if (jexc != 0) { return 0; }
-            jm_initLevel_4__hOOIS(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
+            jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
             if (jexc != 0) { return 0; }
         }
     return 0;

@@ -64,12 +64,12 @@ fn long ImageFactory__m_createImage_3__pSII(long this, long p_caller, long p_wid
 fn long ImageFactory__m_createImageFromInputStream_2__pOO(long this, long p_key, long p_inputStream) {
     long l_key = p_key;
     long l_inputStream = p_inputStream;
-        long l_image = jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream);
+        long l_image = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
         if (jexc != 0) { return 0; }
         return l_image;
 }
 fn long ImageFactory__m_createImageFromInputStream_1__pO(long this, long p_inputStream) {
     long l_inputStream = p_inputStream;
-        return jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream);
+        return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
 }
 

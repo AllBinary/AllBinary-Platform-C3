@@ -85,13 +85,13 @@ fn long IndexedBasicArrayListCache__m_addDefault_0(long this) {
 }
 fn long IndexedBasicArrayListCache__m_addObject_1__pO(long this, long p_anyType) {
     long l_anyType = p_anyType;
-        jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_anyType);
+        jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this), l_anyType);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long IndexedBasicArrayListCache__m_add_1__pO(long this, long p_cacheableInterface) {
     long l_cacheableInterface = p_cacheableInterface;
-        jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface);
+        jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface);
         if (jexc != 0) { return 0; }
     return 0;
 }

@@ -111,31 +111,31 @@ fn long CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0(long t
 }
 fn long CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(long this, long p_touchButtonInput) {
     long l_touchButtonInput = p_touchButtonInput;
-        jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this), l_touchButtonInput);
+        jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this), l_touchButtonInput);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(long this, long p_touchButtonInput) {
     long l_touchButtonInput = p_touchButtonInput;
-        jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this), l_touchButtonInput);
+        jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this), l_touchButtonInput);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(long this, long p_touchButtonInput) {
     long l_touchButtonInput = p_touchButtonInput;
-        jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this), l_touchButtonInput);
+        jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this), l_touchButtonInput);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(long this, long p_touchButtonInput) {
     long l_touchButtonInput = p_touchButtonInput;
-        jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this), l_touchButtonInput);
+        jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this), l_touchButtonInput);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(long this, long p_touchButtonInput) {
     long l_touchButtonInput = p_touchButtonInput;
-        jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this), l_touchButtonInput);
+        jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this), l_touchButtonInput);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -151,7 +151,7 @@ fn long CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI(long this, l
 }
 fn long CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(long this, long p_touchButtonInput) {
     long l_touchButtonInput = p_touchButtonInput;
-        long l_isRemoved = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO(this, l_touchButtonInput);
+        long l_isRemoved = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(this, l_touchButtonInput);
         if (jexc != 0) { return 0; }
         CurrentlyPressedTouchButtonSingletonDebug__uset_listString(this, jm_toString_0(CurrentlyPressedTouchButtonSingletonDebug__uget_list(this)));
         if (jexc != 0) { return 0; }
@@ -161,7 +161,7 @@ fn long CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(long this, lon
 }
 fn long CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(long this, long p_touchButtonInput) {
     long l_touchButtonInput = p_touchButtonInput;
-        CurrentlyPressedTouchButtonSingleton__m_add_1__hO(this, l_touchButtonInput);
+        CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(this, l_touchButtonInput);
         if (jexc != 0) { return 0; }
         CurrentlyPressedTouchButtonSingletonDebug__uset_listString(this, jm_toString_0(CurrentlyPressedTouchButtonSingletonDebug__uget_list(this)));
         if (jexc != 0) { return 0; }

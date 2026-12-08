@@ -49,7 +49,7 @@ fn long SelectableTextItem__m_paintXY_3__pOII(long this, long p_graphics, long p
     long l_graphics = p_graphics;
     long l_x = p_x;
     long l_y = p_y;
-        jm_process_1__hO(SelectableTextItem__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(SelectableTextItem__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         long l_stringComponent = jm_getLabelStringComponent_0(this);
         if (jexc != 0) { return 0; }

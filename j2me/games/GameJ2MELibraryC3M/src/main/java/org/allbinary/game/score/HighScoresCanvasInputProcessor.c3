@@ -48,7 +48,7 @@ fn long HighScoresCanvasInputProcessor__m_close_0(long this) {
 }
 fn long HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(long this, long p_gameKeyEvent) {
     long l_gameKeyEvent = p_gameKeyEvent;
-        PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if (jexc != 0) { return 0; }
         jm_update_0(this);
         if (jexc != 0) { return 0; }
@@ -56,7 +56,7 @@ fn long HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(long this, l
 }
 fn long HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(long this, long p_gameKeyEvent) {
     long l_gameKeyEvent = p_gameKeyEvent;
-        PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if (jexc != 0) { return 0; }
         jm_update_0(this);
         if (jexc != 0) { return 0; }
@@ -64,7 +64,7 @@ fn long HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(long this, lo
 }
 fn long HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(long this, long p_gameKeyEvent) {
     long l_gameKeyEvent = p_gameKeyEvent;
-        PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if (jexc != 0) { return 0; }
         jm_update_0(this);
         if (jexc != 0) { return 0; }

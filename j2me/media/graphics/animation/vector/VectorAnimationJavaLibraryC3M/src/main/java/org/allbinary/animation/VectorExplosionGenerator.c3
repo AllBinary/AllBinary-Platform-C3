@@ -98,7 +98,7 @@ fn long VectorExplosionGenerator__m_getInstance_3__pAIO(long this, long p_points
         if (jexc != 0) { return 0; }
         long l_tempBasicArrayList = jr_aget(jgetf_objectArray(l_pointsBasicArrayList), 0);
         if (jexc != 0) { return 0; }
-        long l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList));
+        long l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList));
         if (jexc != 0) { return 0; }
         return l_newPoints;
 }
@@ -120,7 +120,7 @@ fn long VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(long this, lo
                 if (jexc != 0) { break; }
                 l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO(this, l_tempBasicArrayList, l_points, l_howMuch, l_type);
                 if (jexc != 0) { break; }
-                jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList);
+                jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList);
                 if (jexc != 0) { break; }
                 l_frameIndex = ji(l_frameIndex + 1);
             }
@@ -162,10 +162,10 @@ fn long VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(long this, lon
                 }
             }
             if (jexc != 0) { break; }
-            l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI(l_sectionBasicArrayList, l_howMuch);
+            l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int(l_sectionBasicArrayList, l_howMuch);
             if (jexc != 0) { break; }
             if (jt(jb(l_type == VectorExplosionGenerator__uget_ROTATION(this)))) {
-                l_sectionBasicArrayList = jm_getInstanceList_2__hOI(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch);
+                l_sectionBasicArrayList = jm_getInstanceList_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch);
                 if (jexc != 0) { break; }
             }
             long l_size = jm_size_0(l_sectionBasicArrayList);

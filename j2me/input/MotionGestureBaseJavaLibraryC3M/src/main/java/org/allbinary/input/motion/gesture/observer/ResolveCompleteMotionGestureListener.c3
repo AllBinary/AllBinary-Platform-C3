@@ -35,7 +35,7 @@ fn long ResolveCompleteMotionGestureListener__init_0(long this) {
         if (jexc != 0) { return 0; }
         jm_putF_3__hSOS(ResolveCompleteMotionGestureListener__uget_logUtil(this), jr_str("MotionGesture to CompleteMotionGesture Reciever"), this, jgetf_CONSTRUCTOR(l_commonStrings));
         if (jexc != 0) { return 0; }
-        jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
+        jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -65,10 +65,10 @@ fn long ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(l
                 if (!jt(jb(l_index >= 0))) { break; }
             long l_association = jr_aget(jgetf_objectArray(l_commandActionsList), l_index);
             if (jexc != 0) { break; }
-            if (jt(jb(jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) == 1))) {
+            if (jt(jb(jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association, l_list) == 1))) {
                 long l_completeMotionGestureInputEvent = jm_getCommandAction_0(l_association);
                 if (jexc != 0) { break; }
-                jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent);
+                jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent);
                 if (jexc != 0) { break; }
                 break;
             }

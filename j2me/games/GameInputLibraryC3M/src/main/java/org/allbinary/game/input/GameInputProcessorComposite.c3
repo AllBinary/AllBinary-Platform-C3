@@ -48,7 +48,7 @@ fn long GameInputProcessorComposite__m_update_0(long this) {
         while (true) {
             long l_list = jm_getGameKeyEventList_0(this);
             if (jexc != 0) { break; }
-            jm_onInput_1__hO(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list);
+            jm_onInput_1__hO__xBasicArrayList(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list);
             if (jexc != 0) { break; }
             break;
         }

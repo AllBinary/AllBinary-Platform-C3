@@ -75,7 +75,7 @@ fn long BasicGraphicsPipeline__m_translate_2__pII(long this, long p_x, long p_y)
                 jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji(jm_getX_0(l_secondPoint) + l_x), ji(jm_getY_0(l_secondPoint) + l_y)));
                 if (jexc != 0) { break; }
             } else {
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
                 if (jexc != 0) { break; }
             }
             }
@@ -129,10 +129,10 @@ fn long BasicGraphicsPipeline__m_rotate_1__pI(long this, long p_angle) {
                 if (jexc != 0) { break; }
                 l_point = jm_createXY_2__hII(l_pointFactory, jidiv(ji(l_secondX), 10000), jidiv(ji(l_secondY), 10000));
                 if (jexc != 0) { break; }
-                jm_add_1__hO(l_newBasicArrayList, l_point);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point);
                 if (jexc != 0) { break; }
             } else {
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
                 if (jexc != 0) { break; }
             }
             }
@@ -175,10 +175,10 @@ fn long BasicGraphicsPipeline__m_mirror_1__pI(long this, long p_width) {
                 }
                 l_point = jm_createXY_2__hII(l_pointFactory, l_newX, jm_getY_0(l_secondPoint));
                 if (jexc != 0) { break; }
-                jm_add_1__hO(l_newBasicArrayList, l_point);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point);
                 if (jexc != 0) { break; }
             } else {
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
                 if (jexc != 0) { break; }
             }
             }

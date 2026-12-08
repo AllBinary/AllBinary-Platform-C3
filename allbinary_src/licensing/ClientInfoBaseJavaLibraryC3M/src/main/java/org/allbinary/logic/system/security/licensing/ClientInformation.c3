@@ -110,7 +110,7 @@ fn long ClientInformation__m_toHashtable_0(long this) {
         if (jexc != 0) { return 0; }
         jm_put_2__hSS(l_clientInfoHashtable, jgetf_OS(l_abeClientInformationData), jm_toString_0(l_genericOperatingSystem));
         if (jexc != 0) { return 0; }
-        long l_hardwareInterface = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
+        long l_hardwareInterface = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
         if (jexc != 0) { return 0; }
         long l_hardwareString = jm_toString_0(l_hardwareInterface);
         if (jexc != 0) { return 0; }

@@ -44,15 +44,15 @@ fn long VectorRotationAnimation__new_3(long p_currentPoints, long p_basicColor, 
 }
 fn long VectorRotationAnimation__m_setFrameByDirection_1__pO(long this, long p_direction) {
     long l_direction = p_direction;
-        long l_angle = jm_getFrameAngle_1__hO(VectorRotationAnimation__uget_directionUtil(this), l_direction);
+        long l_angle = jm_getFrameAngle_1__hO__xDirection(VectorRotationAnimation__uget_directionUtil(this), l_direction);
         if (jexc != 0) { return 0; }
-        jm_adjustFrameToAngle_1__hO(this, l_angle);
+        jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long VectorRotationAnimation__m_setFrameToAngle_1__pO(long this, long p_angle) {
     long l_angle = p_angle;
-        jm_adjustFrameToAngle_1__hO(this, l_angle);
+        jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
         if (jexc != 0) { return 0; }
     return 0;
 }
