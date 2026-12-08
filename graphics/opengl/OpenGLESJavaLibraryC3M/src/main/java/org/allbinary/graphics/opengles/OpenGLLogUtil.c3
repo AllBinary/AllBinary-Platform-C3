@@ -1,163 +1,111 @@
+// Generated Code Do Not Modify
 // jpackage org.allbinary.graphics.opengles
+
 // jclass OpenGLLogUtil extends Object
 // jfield OpenGLLogUtil MAX_TEXTURE LOG_ERROR IMAGE
 long OpenGLLogUtil__sinit = 0;
 long OpenGLLogUtil__sv_instance = 0;
 fn long OpenGLLogUtil__sget_instance() {
-	OpenGLLogUtil__clinit();
-	return OpenGLLogUtil__sv_instance;
+    OpenGLLogUtil__clinit();
+    return OpenGLLogUtil__sv_instance;
 }
 fn long OpenGLLogUtil__sset_instance(long v) {
-	OpenGLLogUtil__clinit();
-	OpenGLLogUtil__sv_instance = v;
-	return v;
+    OpenGLLogUtil__clinit();
+    OpenGLLogUtil__sv_instance = v;
+    return v;
 }
 fn long OpenGLLogUtil__clinit() {
-	if ((OpenGLLogUtil__sinit != 0)) {
-		return 0;
-	}
-	OpenGLLogUtil__sinit = 1;
-	Object__clinit();
-	OpenGLLogUtil__sv_instance = OpenGLLogUtil__new_0();
-	return 0;
+    if (OpenGLLogUtil__sinit != 0) { return 0; }
+    OpenGLLogUtil__sinit = 1;
+    Object__clinit();
+    OpenGLLogUtil__sv_instance = OpenGLLogUtil__new_0();
+    return 0;
 }
 fn long OpenGLLogUtil__initFields(long this) {
-	OpenGLLogUtil__uset_MAX_TEXTURE(this, jr_str(" Max Texture Size: "));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	OpenGLLogUtil__uset_LOG_ERROR(this, jr_str("logError"));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	OpenGLLogUtil__uset_IMAGE(this, jr_str(" Image: "));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    OpenGLLogUtil__uset_MAX_TEXTURE(this, jr_str(" Max Texture Size: "));
+    if (jexc != 0) { return 0; }
+    OpenGLLogUtil__uset_LOG_ERROR(this, jr_str("logError"));
+    if (jexc != 0) { return 0; }
+    OpenGLLogUtil__uset_IMAGE(this, jr_str(" Image: "));
+    if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long OpenGLLogUtil__init_0(long this) {
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return OpenGLLogUtil__initFields(this);
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    return OpenGLLogUtil__initFields(this);
 }
 fn long OpenGLLogUtil__new_0() {
-	OpenGLLogUtil__clinit();
-	long this = jnew(jcid_OpenGLLogUtil, jsize_OpenGLLogUtil);
-	OpenGLLogUtil__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    OpenGLLogUtil__clinit();
+    long this = jnew(jcid_OpenGLLogUtil, jsize_OpenGLLogUtil);
+    OpenGLLogUtil__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long OpenGLLogUtil__s_getInstance_0() {
-	OpenGLLogUtil__clinit();
-	return OpenGLLogUtil__sget_instance();
+    OpenGLLogUtil__clinit();
+        return OpenGLLogUtil__sget_instance();
 }
 fn long OpenGLLogUtil__m_logError_1__pO(long this, long p_gl) {
-	long l_gl = p_gl;
-	long l_error = jm_glGetError_0(l_gl);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	if (jt(jb((l_error != GL10__sget_GL_NO_ERROR())))) {
-		long l_stringBuffer = StringMaker__new_0();
-		if ((jexc != 0)) {
-			return 0;
-		}
-		jm_append_1__hS(l_stringBuffer, jgetf_GL_ERROR_LABEL(OpenGLStrings__s_getInstance_0()));
-		if ((jexc != 0)) {
-			return 0;
-		}
-		jm_appendint_1__hI(l_stringBuffer, l_error);
-		if ((jexc != 0)) {
-			return 0;
-		}
-		if (jt(jb((l_error == 1281)))) {
-			jm_append_1__hS(l_stringBuffer, OpenGLLogUtil__uget_MAX_TEXTURE(this));
-			if ((jexc != 0)) {
-				return 0;
-			}
-			long l_maxTextureSize = jr_newArray(1);
-			if ((jexc != 0)) {
-				return 0;
-			}
-			jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0);
-			if ((jexc != 0)) {
-				return 0;
-			}
-			jm_appendint_1__hI(l_stringBuffer, jr_aget(l_maxTextureSize, 0));
-			if ((jexc != 0)) {
-				return 0;
-			}
-		}
-		if (jt(jb((l_error == 1280)))) {
-			PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, jgetf_SET(OpenGLStrings__s_getInstance_0()));
-			if ((jexc != 0)) {
-				return 0;
-			}
-		} else {
-			ForcedLogUtil__s_log_2__hSO(jm_toString_0(l_stringBuffer), this);
-			if ((jexc != 0)) {
-				return 0;
-			}
-		}
-	}
-	return 0;
+    long l_gl = p_gl;
+        long l_error = jm_glGetError_0(l_gl);
+        if (jexc != 0) { return 0; }
+        if (jt(jb(l_error != GL10__sget_GL_NO_ERROR()))) {
+            long l_stringBuffer = StringMaker__new_0();
+            if (jexc != 0) { return 0; }
+            jm_append_1__hS(l_stringBuffer, jgetf_GL_ERROR_LABEL(OpenGLStrings__s_getInstance_0()));
+            if (jexc != 0) { return 0; }
+            jm_appendint_1__hI(l_stringBuffer, l_error);
+            if (jexc != 0) { return 0; }
+            if (jt(jb(l_error == 1281))) {
+                jm_append_1__hS(l_stringBuffer, OpenGLLogUtil__uget_MAX_TEXTURE(this));
+                if (jexc != 0) { return 0; }
+                long l_maxTextureSize = jr_newArray(1);
+                if (jexc != 0) { return 0; }
+                jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0);
+                if (jexc != 0) { return 0; }
+                jm_appendint_1__hI(l_stringBuffer, jr_aget(l_maxTextureSize, 0));
+                if (jexc != 0) { return 0; }
+            }
+            if (jt(jb(l_error == 1280))) {
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, jgetf_SET(OpenGLStrings__s_getInstance_0()));
+                if (jexc != 0) { return 0; }
+            } else {
+                ForcedLogUtil__s_log_2__hSO(jm_toString_0(l_stringBuffer), this);
+                if (jexc != 0) { return 0; }
+            }
+        }
+    return 0;
 }
 fn long OpenGLLogUtil__m_logError_2__pOO(long this, long p_gl, long p_image) {
-	long l_gl = p_gl;
-	long l_image = p_image;
-	long l_error = jm_glGetError_0(l_gl);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	if (jt(jb((l_error != GL10__sget_GL_NO_ERROR())))) {
-		long l_stringBuffer = StringMaker__new_0();
-		if ((jexc != 0)) {
-			return 0;
-		}
-		jm_append_1__hS(l_stringBuffer, jgetf_GL_ERROR_LABEL(OpenGLStrings__s_getInstance_0()));
-		if ((jexc != 0)) {
-			return 0;
-		}
-		jm_appendint_1__hI(l_stringBuffer, l_error);
-		if ((jexc != 0)) {
-			return 0;
-		}
-		if (jt(jb((l_error == 1281)))) {
-			jm_append_1__hS(l_stringBuffer, OpenGLLogUtil__uget_MAX_TEXTURE(this));
-			if ((jexc != 0)) {
-				return 0;
-			}
-			long l_maxTextureSize = jr_newArray(1);
-			if ((jexc != 0)) {
-				return 0;
-			}
-			jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0);
-			if ((jexc != 0)) {
-				return 0;
-			}
-			jm_appendint_1__hI(l_stringBuffer, jr_aget(l_maxTextureSize, 0));
-			if ((jexc != 0)) {
-				return 0;
-			}
-		}
-		jm_append_1__hS(l_stringBuffer, OpenGLLogUtil__uget_IMAGE(this));
-		if ((jexc != 0)) {
-			return 0;
-		}
-		jm_append_1__hS(l_stringBuffer, jm_toString_0(l_image));
-		if ((jexc != 0)) {
-			return 0;
-		}
-		PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, OpenGLLogUtil__uget_LOG_ERROR(this));
-		if ((jexc != 0)) {
-			return 0;
-		}
-	}
-	return 0;
+    long l_gl = p_gl;
+    long l_image = p_image;
+        long l_error = jm_glGetError_0(l_gl);
+        if (jexc != 0) { return 0; }
+        if (jt(jb(l_error != GL10__sget_GL_NO_ERROR()))) {
+            long l_stringBuffer = StringMaker__new_0();
+            if (jexc != 0) { return 0; }
+            jm_append_1__hS(l_stringBuffer, jgetf_GL_ERROR_LABEL(OpenGLStrings__s_getInstance_0()));
+            if (jexc != 0) { return 0; }
+            jm_appendint_1__hI(l_stringBuffer, l_error);
+            if (jexc != 0) { return 0; }
+            if (jt(jb(l_error == 1281))) {
+                jm_append_1__hS(l_stringBuffer, OpenGLLogUtil__uget_MAX_TEXTURE(this));
+                if (jexc != 0) { return 0; }
+                long l_maxTextureSize = jr_newArray(1);
+                if (jexc != 0) { return 0; }
+                jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0);
+                if (jexc != 0) { return 0; }
+                jm_appendint_1__hI(l_stringBuffer, jr_aget(l_maxTextureSize, 0));
+                if (jexc != 0) { return 0; }
+            }
+            jm_append_1__hS(l_stringBuffer, OpenGLLogUtil__uget_IMAGE(this));
+            if (jexc != 0) { return 0; }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_image));
+            if (jexc != 0) { return 0; }
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, OpenGLLogUtil__uget_LOG_ERROR(this));
+            if (jexc != 0) { return 0; }
+        }
+    return 0;
 }
 

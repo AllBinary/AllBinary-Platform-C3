@@ -1,181 +1,153 @@
+// 
+// AllBinary Open License Version 1 
+// Copyright (c) 2025 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot 
+//   
+// Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.racetrack
+
 // jclass NullRaceTrackGeographicMap extends Object implements RaceTrackGeographicMapInterface
 long NullRaceTrackGeographicMap__sinit = 0;
 long NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = 0;
 fn long NullRaceTrackGeographicMap__sget_NULL_RACE_TRACK_GEOGRAPHIC_MAP() {
-	NullRaceTrackGeographicMap__clinit();
-	return NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP;
+    NullRaceTrackGeographicMap__clinit();
+    return NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP;
 }
 fn long NullRaceTrackGeographicMap__sset_NULL_RACE_TRACK_GEOGRAPHIC_MAP(long v) {
-	NullRaceTrackGeographicMap__clinit();
-	NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = v;
-	return v;
+    NullRaceTrackGeographicMap__clinit();
+    NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = v;
+    return v;
 }
 fn long NullRaceTrackGeographicMap__clinit() {
-	if ((NullRaceTrackGeographicMap__sinit != 0)) {
-		return 0;
-	}
-	NullRaceTrackGeographicMap__sinit = 1;
-	Object__clinit();
-	NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = NullRaceTrackGeographicMap__new_0();
-	return 0;
+    if (NullRaceTrackGeographicMap__sinit != 0) { return 0; }
+    NullRaceTrackGeographicMap__sinit = 1;
+    Object__clinit();
+    NullRaceTrackGeographicMap__sv_NULL_RACE_TRACK_GEOGRAPHIC_MAP = NullRaceTrackGeographicMap__new_0();
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__init_0(long this) {
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return NullRaceTrackGeographicMap__initFields(this);
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    return NullRaceTrackGeographicMap__initFields(this);
 }
 fn long NullRaceTrackGeographicMap__new_0() {
-	NullRaceTrackGeographicMap__clinit();
-	long this = jnew(jcid_NullRaceTrackGeographicMap, jsize_NullRaceTrackGeographicMap);
-	NullRaceTrackGeographicMap__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    NullRaceTrackGeographicMap__clinit();
+    long this = jnew(jcid_NullRaceTrackGeographicMap, jsize_NullRaceTrackGeographicMap);
+    NullRaceTrackGeographicMap__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long NullRaceTrackGeographicMap__m_getId_0(long this) {
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getName_0(long this) {
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_reset_0(long this) {
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0(long this) {
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA(long this, long p_layer, long p_currentCellPositionArray, long p_cellPositionArray) {
-	long l_layer = p_layer;
-	long l_currentCellPositionArray = p_currentCellPositionArray;
-	long l_cellPositionArray = p_cellPositionArray;
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_layer = p_layer;
+    long l_currentCellPositionArray = p_currentCellPositionArray;
+    long l_cellPositionArray = p_cellPositionArray;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getCellPositionAtXY_2__pII(long this, long p_x, long p_y) {
-	long l_x = p_x;
-	long l_y = p_y;
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_x = p_x;
+    long l_y = p_y;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getCellPositionAtXYNoThrow_2__pII(long this, long p_x, long p_y) {
-	long l_x = p_x;
-	long l_y = p_y;
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_x = p_x;
+    long l_y = p_y;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(long this, long p_cellTypeId) {
-	long l_cellTypeId = p_cellTypeId;
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_cellTypeId = p_cellTypeId;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII(long this, long p_x, long p_y) {
-	long l_x = p_x;
-	long l_y = p_y;
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_x = p_x;
+    long l_y = p_y;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO(long this, long p_geographicMapCellPosition) {
-	long l_geographicMapCellPosition = p_geographicMapCellPosition;
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_geographicMapCellPosition = p_geographicMapCellPosition;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getGeographicMapCellPositionFactory_0(long this) {
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getGeographicMapCellPositionFactoryInterface_0(long this) {
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getForegroundBasicColor_0(long this) {
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getBackgroundBasicColor_0(long this) {
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getRaceTrackInfo_0(long this) {
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(long this, long p_aRaceTrackInfo) {
-	long l_aRaceTrackInfo = p_aRaceTrackInfo;
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_aRaceTrackInfo = p_aRaceTrackInfo;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_getRaceTrackData_0(long this) {
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO(long this, long p_raceTrackData) {
-	long l_raceTrackData = p_raceTrackData;
-	jthrow(RuntimeException__new_0());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_raceTrackData = p_raceTrackData;
+        jthrow(RuntimeException__new_0());
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 

@@ -1,95 +1,83 @@
+//
+// AllBinary Open License Version 1
+// Copyright (c) 2011 AllBinary
+// 
+// By agreeing to this license you and any business entity you represent are
+// legally bound to the AllBinary Open License Version 1 legal agreement.
+// 
+// You may obtain the AllBinary Open License Version 1 legal agreement from
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// 
+// Created By: Travis Berthelot
+//  
+// Generated Code Do Not Modify
 // jpackage org.allbinary.media.graphics.geography.map.racetrack
+
 // jclass RaceTracksPathPrinter extends Object
 long RaceTracksPathPrinter__sinit = 0;
 fn long RaceTracksPathPrinter__clinit() {
-	if ((RaceTracksPathPrinter__sinit != 0)) {
-		return 0;
-	}
-	RaceTracksPathPrinter__sinit = 1;
-	Object__clinit();
-	return 0;
+    if (RaceTracksPathPrinter__sinit != 0) { return 0; }
+    RaceTracksPathPrinter__sinit = 1;
+    Object__clinit();
+    return 0;
 }
 fn long RaceTracksPathPrinter__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long RaceTracksPathPrinter__init_0(long this) {
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return RaceTracksPathPrinter__initFields(this);
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    return RaceTracksPathPrinter__initFields(this);
 }
 fn long RaceTracksPathPrinter__new_0() {
-	RaceTracksPathPrinter__clinit();
-	long this = jnew(jcid_RaceTracksPathPrinter, jsize_RaceTracksPathPrinter);
-	RaceTracksPathPrinter__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    RaceTracksPathPrinter__clinit();
+    long this = jnew(jcid_RaceTracksPathPrinter, jsize_RaceTracksPathPrinter);
+    RaceTracksPathPrinter__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long RaceTracksPathPrinter__m_printPath_1__pO(long this, long p_list) {
-	long l_list = p_list;
-	long l_size = jm_size_0(l_list);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	{
-		long l_index = 0;
-		bool jfirst_N67053 = true;
-		while (true) {
-			if ((!jfirst_N67053)) {
-				l_index = ji((l_index + 1));
-			}
-			jfirst_N67053 = false;
-			if ((!jt(jb((l_index < l_size))))) {
-				break;
-			}
-			long l_anyType = jm_get_1__hI(l_list, l_index);
-			if ((jexc != 0)) {
-				break;
-			}
-			PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("pathList.add(cellPositionFactory.getInstance")), jm_toString_0(l_anyType)), jr_str(");"))), this, jr_str("printPath"));
-			if ((jexc != 0)) {
-				break;
-			}
-		}
-	}
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_list = p_list;
+        long l_size = jm_size_0(l_list);
+        if (jexc != 0) { return 0; }
+        {
+            long l_index = 0;
+            bool jfirst_N67053 = true;
+            while (true) {
+                if (!jfirst_N67053) {
+                    l_index = ji(l_index + 1);
+                }
+                jfirst_N67053 = false;
+                if (!jt(jb(l_index < l_size))) { break; }
+            long l_anyType = jm_get_1__hI(l_list, l_index);
+            if (jexc != 0) { break; }
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("pathList.add(cellPositionFactory.getInstance")), jm_toString_0(l_anyType)), jr_str(");"))), this, jr_str("printPath"));
+            if (jexc != 0) { break; }
+            }
+        }
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long RaceTracksPathPrinter__m_printPaths_1__pO(long this, long p_list) {
-	long l_list = p_list;
-	long l_size = jm_size_0(l_list);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	{
-		long l_index = 0;
-		bool jfirst_N67383 = true;
-		while (true) {
-			if ((!jfirst_N67383)) {
-				l_index = ji((l_index + 1));
-			}
-			jfirst_N67383 = false;
-			if ((!jt(jb((l_index < l_size))))) {
-				break;
-			}
-			jr_println(jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(" Path ")), l_index), jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))));
-			if ((jexc != 0)) {
-				break;
-			}
-			jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index));
-			if ((jexc != 0)) {
-				break;
-			}
-		}
-	}
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_list = p_list;
+        long l_size = jm_size_0(l_list);
+        if (jexc != 0) { return 0; }
+        {
+            long l_index = 0;
+            bool jfirst_N67383 = true;
+            while (true) {
+                if (!jfirst_N67383) {
+                    l_index = ji(l_index + 1);
+                }
+                jfirst_N67383 = false;
+                if (!jt(jb(l_index < l_size))) { break; }
+            jr_println(jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(" Path ")), l_index), jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))));
+            if (jexc != 0) { break; }
+            jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index));
+            if (jexc != 0) { break; }
+            }
+        }
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 
