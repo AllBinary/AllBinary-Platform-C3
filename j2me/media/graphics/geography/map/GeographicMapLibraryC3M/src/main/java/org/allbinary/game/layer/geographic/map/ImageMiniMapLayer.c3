@@ -57,7 +57,7 @@ fn long ImageMiniMapLayer__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_drawImage_4__hOUUI(l_graphics, ImageMiniMapLayer__uget_image(this), ImageMiniMapLayer__uget_x(this), ImageMiniMapLayer__uget_y(this), ImageMiniMapLayer__uget_anchor(this));
         if (jexc != 0) { return 0; }
-        jm_paintDots_1__hO(this, l_graphics);
+        jm_paintDots_1__hO__xGraphics(this, l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }

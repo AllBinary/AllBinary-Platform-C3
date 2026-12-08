@@ -1,97 +1,83 @@
+// 
+// AllBinary Open License Version 1 
+// Copyright (c) 2006 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot 
+//   
+// Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.waypoint
+
 // jclass WaypointInfoHudPaintable extends SelectionHudPaintable
 // jfield WaypointInfoHudPaintable keyvalueDrawString rtsLayerP textLine2Y
 long WaypointInfoHudPaintable__sinit = 0;
 fn long WaypointInfoHudPaintable__clinit() {
-	if ((WaypointInfoHudPaintable__sinit != 0)) {
-		return 0;
-	}
-	WaypointInfoHudPaintable__sinit = 1;
-	SelectionHudPaintable__clinit();
-	return 0;
+    if (WaypointInfoHudPaintable__sinit != 0) { return 0; }
+    WaypointInfoHudPaintable__sinit = 1;
+    SelectionHudPaintable__clinit();
+    return 0;
 }
 fn long WaypointInfoHudPaintable__initFields(long this) {
-	WaypointInfoHudPaintable__uset_rtsLayerP(this, NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER());
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    WaypointInfoHudPaintable__uset_rtsLayerP(this, NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER());
+    if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long WaypointInfoHudPaintable__init_0(long this) {
-	SelectionHudPaintable__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	WaypointInfoHudPaintable__initFields(this);
-	WaypointInfoHudPaintable__uset_keyvalueDrawString(this, KeyValueDrawString__new_2(jr_str("Owner: "), WaypointInfoHudPaintable__uget_textX(this)));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    SelectionHudPaintable__init_0(this);
+    if (jexc != 0) { return 0; }
+    WaypointInfoHudPaintable__initFields(this);
+        WaypointInfoHudPaintable__uset_keyvalueDrawString(this, KeyValueDrawString__new_2(jr_str("Owner: "), WaypointInfoHudPaintable__uget_textX(this)));
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long WaypointInfoHudPaintable__new_0() {
-	WaypointInfoHudPaintable__clinit();
-	long this = jnew(jcid_WaypointInfoHudPaintable, jsize_WaypointInfoHudPaintable);
-	WaypointInfoHudPaintable__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    WaypointInfoHudPaintable__clinit();
+    long this = jnew(jcid_WaypointInfoHudPaintable, jsize_WaypointInfoHudPaintable);
+    WaypointInfoHudPaintable__init_0(this);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long WaypointInfoHudPaintable__m_updateMeasurement_1__pO(long this, long p_graphics) {
-	long l_graphics = p_graphics;
-	SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	long l_font = jm_getFont_0(l_graphics);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	WaypointInfoHudPaintable__uset_textLine2Y(this, (ji((WaypointInfoHudPaintable__uget_y(this) + jm_getHeight_0(l_font)))));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_graphics = p_graphics;
+        SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
+        if (jexc != 0) { return 0; }
+        long l_font = jm_getFont_0(l_graphics);
+        if (jexc != 0) { return 0; }
+        WaypointInfoHudPaintable__uset_textLine2Y(this, (ji(WaypointInfoHudPaintable__uget_y(this) + jm_getHeight_0(l_font))));
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long WaypointInfoHudPaintable__m_updateSelectionInfo_0(long this) {
-	long l_rtsLayer = WaypointInfoHudPaintable__uget_rtsLayerP(this);
-	jm_setName_1__hS(this, jm_getName_0(l_rtsLayer));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_setAnimationInterface_1__hU(this, jm_getVerticleBuildAnimationInterface_0(l_rtsLayer));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_update_1__hS(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), jm_getName_0(jm_getParentLayer_0(l_rtsLayer)));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+        long l_rtsLayer = WaypointInfoHudPaintable__uget_rtsLayerP(this);
+        jm_setName_1__hS(this, jm_getName_0(l_rtsLayer));
+        if (jexc != 0) { return 0; }
+        jm_setAnimationInterface_1__hU(this, jm_getVerticleBuildAnimationInterface_0(l_rtsLayer));
+        if (jexc != 0) { return 0; }
+        jm_update_1__hS(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), jm_getName_0(jm_getParentLayer_0(l_rtsLayer)));
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 fn long WaypointInfoHudPaintable__m_setRtsLayer_1__pO(long this, long p_rtsLayer) {
-	long l_rtsLayer = p_rtsLayer;
-	WaypointInfoHudPaintable__uset_rtsLayerP(this, l_rtsLayer);
-	return 0;
+    long l_rtsLayer = p_rtsLayer;
+        WaypointInfoHudPaintable__uset_rtsLayerP(this, l_rtsLayer);
+    return 0;
 }
 fn long WaypointInfoHudPaintable__m_getRtsLayer_0(long this) {
-	return WaypointInfoHudPaintable__uget_rtsLayerP(this);
+        return WaypointInfoHudPaintable__uget_rtsLayerP(this);
 }
 fn long WaypointInfoHudPaintable__m_paint_1__pO(long this, long p_graphics) {
-	long l_graphics = p_graphics;
-	SelectionHudPaintable__m_paint_1__hO(this, l_graphics);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	jm_paintXY_3__hOUU(jm_getAnimationInterface_0(this), l_graphics, WaypointInfoHudPaintable__uget_imageX(this), WaypointInfoHudPaintable__uget_y(this));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return 0;
+    long l_graphics = p_graphics;
+        SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
+        if (jexc != 0) { return 0; }
+        jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this));
+        if (jexc != 0) { return 0; }
+        jm_paintXY_3__hOUU(jm_getAnimationInterface_0(this), l_graphics, WaypointInfoHudPaintable__uget_imageX(this), WaypointInfoHudPaintable__uget_y(this));
+        if (jexc != 0) { return 0; }
+    return 0;
 }
 

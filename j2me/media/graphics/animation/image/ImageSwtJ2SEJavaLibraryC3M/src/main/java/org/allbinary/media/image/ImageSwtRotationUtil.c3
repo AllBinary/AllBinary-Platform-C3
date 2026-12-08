@@ -92,14 +92,14 @@ fn long ImageSwtRotationUtil__m_rotateImage_4__pOOOI(long this, long p_originalS
     long l_newSwtImage = p_newSwtImage;
     long l_gc = p_gc;
     long l_totalAngle = p_totalAngle;
-        return jm_getRotatedImage2_4__hOOOI(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
+        return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
 }
 fn long ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(long this, long p_bufferedImage, long p_newSwtImage, long p_gc, long p_totalAngle) {
     long l_bufferedImage = p_bufferedImage;
     long l_newSwtImage = p_newSwtImage;
     long l_gc = p_gc;
     long l_totalAngle = p_totalAngle;
-        return jm_getRotatedImage2_4__hOOOI(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
+        return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
 }
 fn long ImageSwtRotationUtil__m_getRotatedImages_3__pOII(long this, long p_bufferedImage, long p_numberOfFrames, long p_totalAngle) {
     long l_bufferedImage = p_bufferedImage;
@@ -119,7 +119,7 @@ fn long ImageSwtRotationUtil__m_getRotatedImages_3__pOII(long this, long p_buffe
                 jfirst_N76621 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
             l_angle = ji((jidiv(l_totalAngle, l_size)) * l_index);
-            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(this, l_bufferedImage, l_angle));
+            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this, l_bufferedImage, l_angle));
             if (jexc != 0) { break; }
             }
         }

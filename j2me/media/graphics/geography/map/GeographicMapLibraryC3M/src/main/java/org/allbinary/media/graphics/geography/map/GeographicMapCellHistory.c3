@@ -110,7 +110,7 @@ fn long GeographicMapCellHistory__m_trackAll_1__pO(long this, long p_list) {
                 if (!jt(jb(l_index < l_size))) { break; }
             l_geographicMapCellPosition = jm_get_1__hI(l_list, l_index);
             if (jexc != 0) { break; }
-            jm_track_1__hO(this, l_geographicMapCellPosition);
+            jm_track_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition);
             if (jexc != 0) { break; }
             }
         }
@@ -119,8 +119,8 @@ fn long GeographicMapCellHistory__m_trackAll_1__pO(long this, long p_list) {
 }
 fn long GeographicMapCellHistory__m_track_1__pO(long this, long p_geographicMapCellPosition) {
     long l_geographicMapCellPosition = p_geographicMapCellPosition;
-        if (jt(jnot(jm_contains_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)))) {
-            jm_add_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
+        if (jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)))) {
+            jm_add_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
             if (jexc != 0) { return 0; }
             jm_add_1__hU(GeographicMapCellHistory__uget_visitedList(this), jgetf_FALSE(GeographicMapCellHistory__uget_booleanFactory(this)));
             if (jexc != 0) { return 0; }
@@ -136,7 +136,7 @@ fn long GeographicMapCellHistory__m_getVisited_0(long this) {
 fn long GeographicMapCellHistory__m_getAfterIfNotLast_1__pO(long this, long p_geographicMapCellPosition) {
     long l_geographicMapCellPosition = p_geographicMapCellPosition;
         long l_localList = GeographicMapCellHistory__uget_list(this);
-        long l_index = jm_indexOf_1__hO(l_localList, l_geographicMapCellPosition);
+        long l_index = jm_indexOf_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition);
         if (jexc != 0) { return 0; }
         if (jt(jb(jm_size_0(l_localList) > ji(l_index + 1)))) {
             return jm_get_1__hI(l_localList, ji(l_index + 1));
@@ -211,8 +211,8 @@ fn long GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(long this, long
                 if (!jt(jb(l_index < l_size))) { break; }
             l_geographicMapCellPosition = jm_get_1__hI(l_pathList, l_index);
             if (jexc != 0) { break; }
-            if (jt(jnot(jm_contains_1__hO(l_localList, l_geographicMapCellPosition)))) {
-                jm_add_1__hO(l_inPathButNotTrackedList, l_geographicMapCellPosition);
+            if (jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition)))) {
+                jm_add_1__hO__xGeographicMapCellPosition(l_inPathButNotTrackedList, l_geographicMapCellPosition);
                 if (jexc != 0) { break; }
             }
             }
@@ -222,7 +222,7 @@ fn long GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(long this, long
 }
 fn long GeographicMapCellHistory__m_isVisited_1__pO(long this, long p_geographicMapCellPosition) {
     long l_geographicMapCellPosition = p_geographicMapCellPosition;
-        long l_index = jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
+        long l_index = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
         if (jexc != 0) { return 0; }
         if (jt(jb(l_index != (-1)))) {
             long l_value = jm_get_1__hI(GeographicMapCellHistory__uget_visitedList(this), l_index);
@@ -236,7 +236,7 @@ fn long GeographicMapCellHistory__m_isVisited_1__pO(long this, long p_geographic
 }
 fn long GeographicMapCellHistory__m_visit_1__pO(long this, long p_geographicMapCellPosition) {
     long l_geographicMapCellPosition = p_geographicMapCellPosition;
-        long l_index = jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
+        long l_index = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition);
         if (jexc != 0) { return 0; }
         long l_value = 0;
         if (jt(jb(l_index != (-1)))) {
@@ -244,7 +244,7 @@ fn long GeographicMapCellHistory__m_visit_1__pO(long this, long p_geographicMapC
             if (jexc != 0) { return 0; }
             long l_TRUE = jgetf_TRUE(GeographicMapCellHistory__uget_booleanFactory(this));
             if (jt(jb(l_value != l_TRUE))) {
-                jm_set_2__hIO(GeographicMapCellHistory__uget_visitedList(this), l_index, l_TRUE);
+                jm_set_2__hIO__xint_Boolean(GeographicMapCellHistory__uget_visitedList(this), l_index, l_TRUE);
                 if (jexc != 0) { return 0; }
                 GeographicMapCellHistory__uset_totalVisited(this, ji(GeographicMapCellHistory__uget_totalVisited(this) + 1));
                 return 1;
@@ -298,7 +298,7 @@ fn long GeographicMapCellHistory__m_reset_0(long this) {
                 }
                 jfirst_N77356 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
-            jm_set_2__hIO(l_localVisitedList, l_index, l_localFalseBoolean);
+            jm_set_2__hIO__xint_Boolean(l_localVisitedList, l_index, l_localFalseBoolean);
             if (jexc != 0) { break; }
             }
         }
@@ -319,7 +319,7 @@ fn long GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO(long 
             if (jexc != 0) { return 0; }
         }
         long l_height = ji(2 * GeographicMapCellHistory__uget_fontHeight(this));
-        jm_paintXY_3__hOII(GeographicMapCellHistory__uget_animation(this), l_graphics, ji(l_x + GeographicMapCellHistory__uget_halfWidth(this)), ji(l_y + (l_height)));
+        jm_paintXY_3__hOII__xGraphics_int_int(GeographicMapCellHistory__uget_animation(this), l_graphics, ji(l_x + GeographicMapCellHistory__uget_halfWidth(this)), ji(l_y + (l_height)));
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -327,7 +327,7 @@ fn long GeographicMapCellHistory__m_paintNotVisited_2__pOO(long this, long p_gra
     long l_graphics = p_graphics;
     long l_geographicMapInterface = p_geographicMapInterface;
         while (true) {
-            jm_process_1__hO(GeographicMapCellHistory__uget_myFontProcessor(this), l_graphics);
+            jm_process_1__hO__xGraphics(GeographicMapCellHistory__uget_myFontProcessor(this), l_graphics);
             if (jexc != 0) { break; }
             jm_setColor_1__hI(l_graphics, GeographicMapCellHistory__uget_RED(this));
             if (jexc != 0) { break; }

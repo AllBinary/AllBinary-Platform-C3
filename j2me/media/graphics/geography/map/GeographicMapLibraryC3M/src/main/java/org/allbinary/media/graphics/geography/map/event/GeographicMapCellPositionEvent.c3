@@ -45,7 +45,7 @@ fn long GeographicMapCellPositionEvent__new_2(long p_anyType, long p_geographicM
 }
 fn long GeographicMapCellPositionEvent__m_init_1__pO(long this, long p_anyType) {
     long l_anyType = p_anyType;
-        jm_setSource_1__hO(this, l_anyType);
+        jm_setSource_1__hO__xAny(this, l_anyType);
         if (jexc != 0) { return 0; }
     return 0;
 }

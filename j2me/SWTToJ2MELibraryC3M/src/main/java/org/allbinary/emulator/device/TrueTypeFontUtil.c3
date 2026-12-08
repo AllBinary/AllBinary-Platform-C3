@@ -82,7 +82,7 @@ fn long TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(long this, long p_gl, long 
                     if (jexc != 0) { break; }
                     jm_setName_1__hS(l_image, jgetf_FONT_ATLAS(l_canvasStrings));
                     if (jexc != 0) { break; }
-                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
                     if (jexc != 0) { break; }
                 } else if (jt(jm_isTextureSizeValid_1__hI(l_openGLCapabilities, 512))) {
                     long l_FONT_ATLAS_512 = jr_str("/font_512.png");
@@ -90,7 +90,7 @@ fn long TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(long this, long p_gl, long 
                     if (jexc != 0) { break; }
                     jm_setName_1__hS(l_image, jgetf_FONT_ATLAS(l_canvasStrings));
                     if (jexc != 0) { break; }
-                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
                     if (jexc != 0) { break; }
                 } else {
                     long l_FONT_ATLAS_512 = jr_str("/font_512.png");
@@ -98,7 +98,7 @@ fn long TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(long this, long p_gl, long 
                     if (jexc != 0) { break; }
                     jm_setName_1__hS(l_image, jgetf_FONT_ATLAS(l_canvasStrings));
                     if (jexc != 0) { break; }
-                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+                    TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
                     if (jexc != 0) { break; }
                 }
                 return TrueTypeFontUtil__uget_fontImage(this);

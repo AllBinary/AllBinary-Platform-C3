@@ -73,7 +73,7 @@ fn long ImageScaleUtil__m_createImage2_7__pOODDDDZ(long this, long p_imageCache,
     long l_scaleNominatorY = p_scaleNominatorY;
     long l_scaleDenominatorY = p_scaleDenominatorY;
     long l_cached = p_cached;
-        return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
+        return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
 }
 fn long ImageScaleUtil__m_createImage3_8__pOODDDDZZ(long this, long p_imageCache, long p_originalImage, long p_scaleNominatorX, long p_scaleDenominatorX, long p_scaleNominatorY, long p_scaleDenominatorY, long p_cached, long p_mutable) {
     long l_imageCache = p_imageCache;
@@ -95,7 +95,7 @@ fn long ImageScaleUtil__m_createImage3_8__pOODDDDZZ(long this, long p_imageCache
         if (jexc != 0) { return 0; }
         long l_scaleX = jd2f(jd(jf(l_scaleNominatorX) / jf(l_scaleDenominatorX)));
         long l_scaleY = jd2f(jd(jf(l_scaleNominatorY) / jf(l_scaleDenominatorY)));
-        long l_scaledImage = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jd(jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))), jr_d2i((jd2f(jd(jf(l_scaleY) * jf(jd2f(jl2d(l_height))))))), l_mutable);
+        long l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jd(jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))), jr_d2i((jd2f(jd(jf(l_scaleY) * jf(jd2f(jl2d(l_height))))))), l_mutable);
         if (jexc != 0) { return 0; }
         return l_scaledImage;
 }
@@ -126,7 +126,7 @@ fn long ImageScaleUtil__m_scale_9__pOAAIDDDDZ(long this, long p_originalImage, l
         if (jexc != 0) { return 0; }
         long l_height = jm_getHeight_0(l_originalImage);
         if (jexc != 0) { return 0; }
-        long l_scaledImage = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jd(jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))), jr_d2i((jd2f(jd(jf(l_scaleY) * jf(jd2f(jl2d(l_height))))))), l_mutable);
+        long l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jd(jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))), jr_d2i((jd2f(jd(jf(l_scaleY) * jf(jd2f(jl2d(l_height))))))), l_mutable);
         if (jexc != 0) { return 0; }
         jr_aset(l_originalImageArray, 0, l_scaledImage);
         if (jexc != 0) { return 0; }

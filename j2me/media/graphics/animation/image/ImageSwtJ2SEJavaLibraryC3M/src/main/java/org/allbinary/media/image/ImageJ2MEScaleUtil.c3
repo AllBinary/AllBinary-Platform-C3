@@ -75,7 +75,7 @@ fn long ImageJ2MEScaleUtil__m_scale_3__pOII(long this, long p_image, long p_widt
     long l_image = p_image;
     long l_width = p_width;
     long l_height = p_height;
-        long l_scaledImage = jm_createImageWH_4__hOIIZ(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1);
+        long l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1);
         if (jexc != 0) { return 0; }
         return l_scaledImage;
 }

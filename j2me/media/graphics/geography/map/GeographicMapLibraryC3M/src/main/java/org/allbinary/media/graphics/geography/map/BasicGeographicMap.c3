@@ -137,7 +137,7 @@ fn long BasicGeographicMap__m_isOfFourDirections_2__pOO(long this, long p_oldGeo
                 }
                 jfirst_N70866 = false;
                 if (!jt(jb(l_index < 4))) { break; }
-            if (jt(jb(l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO(this, l_index, l_oldGeographicMapCellPosition)))) {
+            if (jt(jb(l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition)))) {
                 return 1;
             }
             }
@@ -294,7 +294,7 @@ fn long BasicGeographicMap__m_getCellTypeAtXY_2__pII(long this, long p_x, long p
     long l_y = p_y;
         long l_cellPosition = jm_getCellPositionAtXY_2__hII(this, l_x, l_y);
         if (jexc != 0) { return 0; }
-        return jm_getCellTypeAt_1__hO(this, l_cellPosition);
+        return jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition);
 }
 fn long BasicGeographicMap__m_getGeographicMapCellPositionFactory_0(long this) {
         return BasicGeographicMap__uget_geographicMapCellPositionFactory(this);
@@ -325,7 +325,7 @@ fn long BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(long this, lon
 }
 fn long BasicGeographicMap__m_getCellTypeAt_1__pO(long this, long p_cellPosition) {
     long l_cellPosition = p_cellPosition;
-        return SimpleGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition);
+        return SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition);
 }
 fn long BasicGeographicMap__m_getForegroundBasicColor_0(long this) {
         return SimpleGeographicMap__m_getForegroundBasicColor_0(this);

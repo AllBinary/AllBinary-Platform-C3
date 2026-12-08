@@ -83,7 +83,7 @@ fn long OpenGLESGL11VBOImage__m_initVertices_0(long this) {
 fn long OpenGLESGL11VBOImage__m_set_1__pO(long this, long p_gl) {
     long l_gl = p_gl;
         long l_gl10 = l_gl;
-        if (jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl10))) {
+        if (jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10))) {
             jm_load_6__hOIIOIZ(OpenGLESGL11VBOImage__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1);
             if (jexc != 0) { return 0; }
             jm_glDisable_1__hI(l_gl10, GL10__sget_GL_TEXTURE_2D());

@@ -73,7 +73,7 @@ fn long OpenGLESGL10Image__m_initVertices_0(long this) {
 fn long OpenGLESGL10Image__m_set_1__pO(long this, long p_gl) {
     long l_gl = p_gl;
         long l_gl10 = l_gl;
-        if (jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl10))) {
+        if (jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10))) {
             jm_load_6__hOIIOIZ(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1);
             if (jexc != 0) { return 0; }
             jm_glDisable_1__hI(l_gl10, GL10__sget_GL_TEXTURE_2D());
@@ -94,7 +94,7 @@ fn long OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(long this, long p_gl, long
     long l_x = p_x;
     long l_y = p_y;
     long l_z = p_z;
-        jm_drawRegion_9__hOIDDDDIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z);
+        jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -103,7 +103,7 @@ fn long OpenGLESGL10Image__m_draw_4__pOIII(long this, long p_gl, long p_x, long 
     long l_x = p_x;
     long l_y = p_y;
     long l_z = p_z;
-        jm_draw_4__hOIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z);
+        jm_draw_4__hOIII__xGL10_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z);
         if (jexc != 0) { return 0; }
     return 0;
 }

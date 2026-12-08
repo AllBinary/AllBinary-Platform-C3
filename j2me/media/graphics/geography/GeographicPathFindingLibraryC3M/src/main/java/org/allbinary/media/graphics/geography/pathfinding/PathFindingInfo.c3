@@ -68,13 +68,13 @@ fn long PathFindingInfo__m_getPathFinder_0(long this) {
 }
 fn long PathFindingInfo__m_addStartPathFindingNode_1__pO(long this, long p_startPathFindingNode) {
     long l_startPathFindingNode = p_startPathFindingNode;
-        jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode);
+        jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long PathFindingInfo__m_addEndPathFindingNode_1__pO(long this, long p_endPathFindingNode) {
     long l_endPathFindingNode = p_endPathFindingNode;
-        jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode);
+        jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode);
         if (jexc != 0) { return 0; }
     return 0;
 }

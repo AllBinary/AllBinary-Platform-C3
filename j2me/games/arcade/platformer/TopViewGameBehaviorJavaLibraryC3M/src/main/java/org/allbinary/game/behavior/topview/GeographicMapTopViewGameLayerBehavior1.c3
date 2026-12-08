@@ -62,7 +62,7 @@ fn long GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO(long this, lo
             long l_hasSolidBlock = jm_hasSolidBlock_2__hAA(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray);
             if (jexc != 0) { return 0; }
             if (jt(jnot(l_hasSolidBlock))) {
-                jm_process_2__hOI(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this)));
+                jm_process_2__hOI__xVelocityProperties_int(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this)));
                 if (jexc != 0) { return 0; }
                 jm_limitXYToForwardAndReverseMaxVelocity_0(l_velocityProperties);
                 if (jexc != 0) { return 0; }

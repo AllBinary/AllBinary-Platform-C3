@@ -53,7 +53,7 @@ fn long MidletExitProcessorFactory__s_getInstance_0() {
 }
 fn long MidletExitProcessorFactory__m_getExitInstance_1__pO(long this, long p_midlet) {
     long l_midlet = p_midlet;
-        if (jt(jb(jt(AppletUtil__s_isAppletLoader_1__hO(l_midlet)) || jt(J2MEUtil__s_isJ2ME_0())))) {
+        if (jt(jb(jt(AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet)) || jt(J2MEUtil__s_isJ2ME_0())))) {
             return Processor__s_getInstance_0();
         } else {
             return MidletExitProcessor__new_1(l_midlet);

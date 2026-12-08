@@ -70,7 +70,7 @@ fn long OpenGLESGL11ExtImage__m_set_1__pO(long this, long p_gl) {
         jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()));
         if (jexc != 0) { return 0; }
         long l_gl11 = l_gl;
-        if (jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl11))) {
+        if (jt(OpenGLESImage__m_initTexture_1__hO__xGL11(this, l_gl11))) {
             jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1);
             if (jexc != 0) { return 0; }
             jm_glTexParameteriv_4__hIIAI(l_gl11, GL10__sget_GL_TEXTURE_2D(), GL11Ext__sget_GL_TEXTURE_CROP_RECT_OES(), OpenGLESGL11ExtImage__uget_rectangle(this), 0);

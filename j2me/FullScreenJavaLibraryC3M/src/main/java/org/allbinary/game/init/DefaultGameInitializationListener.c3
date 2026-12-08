@@ -39,7 +39,7 @@ fn long DefaultGameInitializationListener__init_0(long this) {
         if (jexc != 0) { return 0; }
         jm_removeAllListeners_0(l_gameInitializedEventHandler);
         if (jexc != 0) { return 0; }
-        jm_addListenerInterface_1__hO(l_gameInitializedEventHandler, this);
+        jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(l_gameInitializedEventHandler, this);
         if (jexc != 0) { return 0; }
     return 0;
 }

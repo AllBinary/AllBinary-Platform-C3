@@ -46,7 +46,7 @@ fn long PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(long this, lon
     long l_y = p_y;
     long l_geographicMapInterfaceArray = p_geographicMapInterfaceArray;
     long l_geographicMapCellPosition = p_geographicMapCellPosition;
-        jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer));
+        jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO__xAllBinaryLayer(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer));
         if (jexc != 0) { return 0; }
     return 0;
 }

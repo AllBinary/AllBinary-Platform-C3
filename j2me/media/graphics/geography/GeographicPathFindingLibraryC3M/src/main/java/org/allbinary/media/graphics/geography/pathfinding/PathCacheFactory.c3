@@ -63,13 +63,13 @@ fn long PathCacheFactory__m_getSize_0(long this) {
 fn long PathCacheFactory__m_add_2__pOO(long this, long p_pathId, long p_list) {
     long l_pathId = p_pathId;
     long l_list = p_list;
-        jm_put_2__hOO(PathCacheFactory__uget_hashtable(this), l_pathId, l_list);
+        jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(this), l_pathId, l_list);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long PathCacheFactory__m_remove_1__pO(long this, long p_pathId) {
     long l_pathId = p_pathId;
-        jm_remove_1__hO(PathCacheFactory__uget_hashtable(this), l_pathId);
+        jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathId);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -84,7 +84,7 @@ fn long PathCacheFactory__m_removeAll_0(long this) {
 }
 fn long PathCacheFactory__m_getOrCreate_1__pO(long this, long p_pathIdInteger) {
     long l_pathIdInteger = p_pathIdInteger;
-        long l_listCanBeNull = jm_get_1__hO(PathCacheFactory__uget_hashtable(this), l_pathIdInteger);
+        long l_listCanBeNull = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathIdInteger);
         if (jexc != 0) { return 0; }
         if (jt(jb(l_listCanBeNull == 0))) {
             l_listCanBeNull = jm_getImmutableInstance_0(PathCacheFactory__uget_basicArrayListUtil(this));

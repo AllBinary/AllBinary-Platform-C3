@@ -55,7 +55,7 @@ fn long AboutCommandProcessor__m_process_3__pOOO(long this, long p_midletCommand
     long l_midletCommandListener = p_midletCommandListener;
     long l_command = p_command;
     long l_canvas = p_canvas;
-        jm_commandAction_2__hOO(l_midletCommandListener, l_command, l_canvas);
+        jm_commandAction_2__hOO__xCommand_Canvas(l_midletCommandListener, l_command, l_canvas);
         if (jexc != 0) { return 0; }
     return 0;
 }

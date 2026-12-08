@@ -1,53 +1,57 @@
+// 
+// AllBinary Open License Version 1 
+// Copyright (c) 2002 AllBinary 
+//  
+// By agreeing to this license you and any business entity you represent are 
+// legally bound to the AllBinary Open License Version 1 legal agreement. 
+//  
+// You may obtain the AllBinary Open License Version 1 legal agreement from 
+// AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+//  
+// Created By: Travis Berthelot 
+//   
+// Generated Code Do Not Modify
 // jpackage org.allbinary.game.layer.geological.resources
+
 // jclass GeologicalGeographicMapCellPositionFactory extends Object implements GeographicMapCellPositionFactoryInterface
 // jfield GeologicalGeographicMapCellPositionFactory resourcePerMapCellType
 long GeologicalGeographicMapCellPositionFactory__sinit = 0;
 fn long GeologicalGeographicMapCellPositionFactory__clinit() {
-	if ((GeologicalGeographicMapCellPositionFactory__sinit != 0)) {
-		return 0;
-	}
-	GeologicalGeographicMapCellPositionFactory__sinit = 1;
-	Object__clinit();
-	return 0;
+    if (GeologicalGeographicMapCellPositionFactory__sinit != 0) { return 0; }
+    GeologicalGeographicMapCellPositionFactory__sinit = 1;
+    Object__clinit();
+    return 0;
 }
 fn long GeologicalGeographicMapCellPositionFactory__initFields(long this) {
-	return 0;
+    return 0;
 }
 fn long GeologicalGeographicMapCellPositionFactory__init_1(long this, long p_resourcePerMapCellType) {
-	long l_resourcePerMapCellType = p_resourcePerMapCellType;
-	Object__init_0(this);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	GeologicalGeographicMapCellPositionFactory__initFields(this);
-	GeologicalGeographicMapCellPositionFactory__uset_resourcePerMapCellType(this, l_resourcePerMapCellType);
-	return 0;
+    long l_resourcePerMapCellType = p_resourcePerMapCellType;
+    Object__init_0(this);
+    if (jexc != 0) { return 0; }
+    GeologicalGeographicMapCellPositionFactory__initFields(this);
+        GeologicalGeographicMapCellPositionFactory__uset_resourcePerMapCellType(this, l_resourcePerMapCellType);
+    return 0;
 }
 fn long GeologicalGeographicMapCellPositionFactory__new_1(long p_resourcePerMapCellType) {
-	GeologicalGeographicMapCellPositionFactory__clinit();
-	long this = jnew(jcid_GeologicalGeographicMapCellPositionFactory, jsize_GeologicalGeographicMapCellPositionFactory);
-	GeologicalGeographicMapCellPositionFactory__init_1(this, p_resourcePerMapCellType);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return this;
+    GeologicalGeographicMapCellPositionFactory__clinit();
+    long this = jnew(jcid_GeologicalGeographicMapCellPositionFactory, jsize_GeologicalGeographicMapCellPositionFactory);
+    GeologicalGeographicMapCellPositionFactory__init_1(this, p_resourcePerMapCellType);
+    if (jexc != 0) { return 0; }
+    return this;
 }
 fn long GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII(long this, long p_geographicMapInterface, long p_i_column, long p_i_row, long p_columns, long p_rows, long p_width, long p_height) {
-	long l_geographicMapInterface = p_geographicMapInterface;
-	long l_i_column = p_i_column;
-	long l_i_row = p_i_row;
-	long l_columns = p_columns;
-	long l_rows = p_rows;
-	long l_width = p_width;
-	long l_height = p_height;
-	long l_tiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface);
-	if ((jexc != 0)) {
-		return 0;
-	}
-	long l_resources = ji((jr_aget(GeologicalGeographicMapCellPositionFactory__uget_resourcePerMapCellType(this), jm_getCell_2__hII(l_tiledLayer, l_i_column, l_i_row)) + jm_getAbsoluteNextInt_1__hI(MyRandomFactory__s_getInstance_0(), 1000)));
-	if ((jexc != 0)) {
-		return 0;
-	}
-	return GeologicalGeographicMapCellPosition__new_7(l_i_column, l_i_row, l_columns, l_rows, l_width, l_height, GeologicalResource__new_1(l_resources));
+    long l_geographicMapInterface = p_geographicMapInterface;
+    long l_i_column = p_i_column;
+    long l_i_row = p_i_row;
+    long l_columns = p_columns;
+    long l_rows = p_rows;
+    long l_width = p_width;
+    long l_height = p_height;
+        long l_tiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface);
+        if (jexc != 0) { return 0; }
+        long l_resources = ji(jr_aget(GeologicalGeographicMapCellPositionFactory__uget_resourcePerMapCellType(this), jm_getCell_2__hII(l_tiledLayer, l_i_column, l_i_row)) + jm_getAbsoluteNextInt_1__hI(MyRandomFactory__s_getInstance_0(), 1000));
+        if (jexc != 0) { return 0; }
+        return GeologicalGeographicMapCellPosition__new_7(l_i_column, l_i_row, l_columns, l_rows, l_width, l_height, GeologicalResource__new_1(l_resources));
 }
 

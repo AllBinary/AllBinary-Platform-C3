@@ -29,13 +29,13 @@ fn long SwtOpenGLESImageBridge__s_addImage_2__pOO(long p_util, long p_image) {
     SwtOpenGLESImageBridge__clinit();
     long l_util = p_util;
     long l_image = p_image;
-        return jm_addImage_1__hO(l_util, l_image);
+        return jm_addImage_1__hO__xImage(l_util, l_image);
 }
 fn long SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO(long p_util, long p_image) {
     SwtOpenGLESImageBridge__clinit();
     long l_util = p_util;
     long l_image = p_image;
-        return jm_isCustomScaling_1__hO(l_util, l_image);
+        return jm_isCustomScaling_1__hO__xImage(l_util, l_image);
 }
 fn long SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO(long p_image) {
     SwtOpenGLESImageBridge__clinit();

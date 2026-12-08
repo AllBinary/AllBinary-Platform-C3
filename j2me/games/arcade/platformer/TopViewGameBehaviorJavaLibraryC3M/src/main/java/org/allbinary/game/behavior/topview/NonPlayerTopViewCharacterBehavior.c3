@@ -69,7 +69,7 @@ fn long NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(long this,
             if (jt(jnot(l_hasSolidBlock))) {
                 long l_terrainEvent = jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), NonPlayerTopViewCharacterBehavior__uget_CLIFF(this));
                 if (jexc != 0) { return 0; }
-                jm_fireEvent_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_layer), l_terrainEvent);
+                jm_fireEvent_1__hO__xTerrainEvent(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_layer), l_terrainEvent);
                 if (jexc != 0) { return 0; }
             }
         }

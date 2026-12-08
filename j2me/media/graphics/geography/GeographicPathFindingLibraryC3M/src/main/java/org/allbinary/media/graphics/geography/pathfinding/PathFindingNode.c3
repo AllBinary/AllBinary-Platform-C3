@@ -36,7 +36,7 @@ fn long PathFindingNode__init_2(long this, long p_parent, long p_geographicMapCe
     if (jexc != 0) { return 0; }
     PathFindingNode__initFields(this);
         PathFindingNode__uset_parent(this, l_parent);
-        jm_setGeographicMapCellPositionP_1__hO(this, l_geographicMapCellPosition);
+        jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition);
         if (jexc != 0) { return 0; }
         if (jt(jb(PathFindingNode__uget_geographicMapCellPosition(this) == SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) {
             jthrow(Exception__new_1(jr_str("No GeographicMapCellPosition")));

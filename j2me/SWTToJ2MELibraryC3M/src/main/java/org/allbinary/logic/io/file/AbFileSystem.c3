@@ -108,7 +108,7 @@ fn long AbFileSystem__m_readAsString_2__pSA(long this, long p_fileName, long p_b
         {
             long jsave_N70261 = jexc;
             jexc = 0;
-            jm_close_1__hO(this, l_closeable);
+            jm_close_1__hO__xAny(this, l_closeable);
             if (jexc != 0) { return 0; }
             if (jexc == 0) { jexc = jsave_N70261; }
         }

@@ -64,7 +64,7 @@ fn long FullScreenPaintable__m_updateMeasurement_1__pO(long this, long p_graphic
 }
 fn long FullScreenPaintable__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_process_1__hO(FullScreenPaintable__uget_myFontProcessor(this), l_graphics);
+        jm_process_1__hO__xGraphics(FullScreenPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         long l_halfWidth = jm_getLastHalfWidth_0(FullScreenPaintable__uget_displayInfo(this));
         if (jexc != 0) { return 0; }

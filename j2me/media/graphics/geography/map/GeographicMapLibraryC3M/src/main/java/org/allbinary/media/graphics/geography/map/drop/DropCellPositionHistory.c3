@@ -61,9 +61,9 @@ fn long DropCellPositionHistory__s_getInstance_0() {
 fn long DropCellPositionHistory__m_add_2__pOO(long this, long p_cellPosition, long p_layerInterface) {
     long l_cellPosition = p_cellPosition;
     long l_layerInterface = p_layerInterface;
-        jm_add_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
+        jm_add_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
         if (jexc != 0) { return 0; }
-        jm_add_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface);
+        jm_add_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -79,7 +79,7 @@ fn long DropCellPositionHistory__m_addAll_2__pOO(long this, long p_list, long p_
                 }
                 jfirst_N69148 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
-            jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface);
+            jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface);
             if (jexc != 0) { break; }
             }
         }
@@ -88,7 +88,7 @@ fn long DropCellPositionHistory__m_addAll_2__pOO(long this, long p_list, long p_
 }
 fn long DropCellPositionHistory__m_remove_1__pO(long this, long p_cellPosition) {
     long l_cellPosition = p_cellPosition;
-        long l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
+        long l_index = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
         if (jexc != 0) { return 0; }
         if (jt(jb(l_index >= 0))) {
             jm_removeAt_1__hI(DropCellPositionHistory__uget_positionList(this), l_index);
@@ -102,7 +102,7 @@ fn long DropCellPositionHistory__m_removeAll_1__pO(long this, long p_layerInterf
     long l_layerInterface = p_layerInterface;
         long l_index = 0;
         while (jt(jb(l_index != (-1)))) {
-            l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface);
+            l_index = jm_indexOf_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface);
             if (jexc != 0) { break; }
             if (jt(jb(l_index >= 0))) {
                 jm_removeAt_1__hI(DropCellPositionHistory__uget_positionList(this), l_index);
@@ -123,7 +123,7 @@ fn long DropCellPositionHistory__m_clear_0(long this) {
 }
 fn long DropCellPositionHistory__m_isCellPositionWithDrop_1__pO(long this, long p_cellPosition) {
     long l_cellPosition = p_cellPosition;
-        return jm_contains_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
+        return jm_contains_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
 }
 fn long DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO(long this, long p_list) {
     long l_list = p_list;
@@ -136,7 +136,7 @@ fn long DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO(long this, long
                 }
                 jfirst_N69994 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
-            if (jt(jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index)))) {
+            if (jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index)))) {
                 return 1;
             }
             }
@@ -158,7 +158,7 @@ fn long DropCellPositionHistory__m_getCellPositionWithDrop_1__pO(long this, long
                 if (!jt(jb(l_index >= 0))) { break; }
             l_cellPosition = jm_get_1__hI(l_list, l_index);
             if (jexc != 0) { break; }
-            if (jt(jm_isCellPositionWithDrop_1__hO(this, l_cellPosition))) {
+            if (jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, l_cellPosition))) {
                 return l_cellPosition;
             }
             }
@@ -168,7 +168,7 @@ fn long DropCellPositionHistory__m_getCellPositionWithDrop_1__pO(long this, long
 }
 fn long DropCellPositionHistory__m_getLayerInterface_1__pO(long this, long p_cellPosition) {
     long l_cellPosition = p_cellPosition;
-        long l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
+        long l_index = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
         if (jexc != 0) { return 0; }
         if (jt(jb(l_index >= 0))) {
             return jm_get_1__hI(DropCellPositionHistory__uget_layerList(this), l_index);

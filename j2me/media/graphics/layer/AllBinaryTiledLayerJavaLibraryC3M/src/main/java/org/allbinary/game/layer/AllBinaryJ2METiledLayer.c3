@@ -50,7 +50,7 @@ fn long AllBinaryJ2METiledLayer__new_4(long p_dataId, long p_tiledLayer, long p_
 }
 fn long AllBinaryJ2METiledLayer__m_paint_1__pO(long this, long p_graphics) {
     long l_graphics = p_graphics;
-        jm_paint_1__hO(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics);
+        jm_paint_1__hO__xGraphics(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -123,7 +123,7 @@ fn long AllBinaryJ2METiledLayer__m_paintDebug_1__pO(long this, long p_graphics) 
             }
         }
         if (jexc != 0) { return 0; }
-        jm_setFont_1__hO(l_graphics, l_font);
+        jm_setFont_1__hO__xFont(l_graphics, l_font);
         if (jexc != 0) { return 0; }
     return 0;
 }

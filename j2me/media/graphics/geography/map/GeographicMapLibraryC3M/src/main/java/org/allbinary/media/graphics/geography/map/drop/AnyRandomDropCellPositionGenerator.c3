@@ -68,8 +68,8 @@ fn long AnyRandomDropCellPositionGenerator__m_update_2__pOO(long this, long p_al
             if (jexc != 0) { break; }
             l_geographicMapCellPosition = jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_randomColumn, l_randomRow);
             if (jexc != 0) { break; }
-            if (jt(jm_isDropAllowedAt_1__hO(this, l_geographicMapCellPosition))) {
-                jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
+            if (jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition))) {
+                jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
                 if (jexc != 0) { break; }
             }
             }

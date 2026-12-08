@@ -44,21 +44,21 @@ fn long BasePathFindingInfoFactory__m_init_3__pOOA(long this, long p_geographicM
     long l_pathFindingInfo = p_pathFindingInfo;
     long l_mapArray = p_mapArray;
         // local class RaceTrackGeographicMapCellPositionFactoryInitVisitor
-        jm_visit_1__hO(jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface), RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray));
+        jm_visit_1__hO__xRaceTrackGeographicMapCellPositionFactoryInitVisitor(jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface), RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray));
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO(long this, long p_pathFindingInfo, long p_startGeographicMapCellPosition) {
     long l_pathFindingInfo = p_pathFindingInfo;
     long l_startGeographicMapCellPosition = p_startGeographicMapCellPosition;
-        jm_addStartPathFindingNode_1__hO(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_startGeographicMapCellPosition));
+        jm_addStartPathFindingNode_1__hO__xPathFindingNode(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_startGeographicMapCellPosition));
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO(long this, long p_pathFindingInfo, long p_endGeographicMapCellPosition) {
     long l_pathFindingInfo = p_pathFindingInfo;
     long l_endGeographicMapCellPosition = p_endGeographicMapCellPosition;
-        jm_addEndPathFindingNode_1__hO(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_endGeographicMapCellPosition));
+        jm_addEndPathFindingNode_1__hO__xPathFindingNode(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_endGeographicMapCellPosition));
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -140,7 +140,7 @@ fn long RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(lon
                     long l_geographicMapCellTypeFactory = GeographicMapCellTypeFactory__s_getInstance_0();
                     if (jexc != 0) { break; }
                     if (jt(jm_isPath_1__hU(l_raceTrackGeographicMapCellTypeFactory, jm_get_1__hI(l_geographicMapCellTypeFactory, l_geographicCellType)))) {
-                        jm_track_1__hO(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_cellPosition);
+                        jm_track_1__hO__xGeographicMapCellPosition(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_cellPosition);
                         if (jexc != 0) { break; }
                     } else {
                     }

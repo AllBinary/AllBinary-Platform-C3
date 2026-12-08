@@ -64,7 +64,7 @@ fn long ImageRotationUtil__m_rotateImage_3__pOOI(long this, long p_originalImage
         long l_originalImage2 = l_originalImage;
         if (jt(jm_isFeature_1__hU(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) {
             if (jt(jb(jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()))) {
-                long l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+                long l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
                 if (jexc != 0) { return 0; }
                 jsetf_angle(jgetf_openGLESImageProperties(l_openGLESImage), l_totalAngle);
                 return 0;
@@ -83,7 +83,7 @@ fn long ImageRotationUtil__m_rotateImage_3__pOOI(long this, long p_originalImage
             if (jexc != 0) { return 0; }
             l_gc = jm_getGc_0(l_swtImage);
             if (jexc != 0) { return 0; }
-            jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
+            jm_rotateImage_4__hOOOI__xImage_Image_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
             if (jexc != 0) { return 0; }
         } else {
             PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("No rotation for: "), jm_toString_0(l_image)), this, jr_str("rotateImage"));

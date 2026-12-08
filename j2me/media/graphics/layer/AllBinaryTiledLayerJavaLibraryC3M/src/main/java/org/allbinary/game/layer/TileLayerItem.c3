@@ -75,7 +75,7 @@ fn long TileLayerItem__m_paintXY_3__pOII(long this, long p_graphics, long p_x, l
     long l_y = p_y;
         jm_setPosition_3__hIII(TileLayerItem__uget_tiledLayer(this), l_x, l_y, jm_getZP_0(TileLayerItem__uget_tiledLayer(this)));
         if (jexc != 0) { return 0; }
-        jm_paint_1__hO(TileLayerItem__uget_tiledLayer(this), l_graphics);
+        jm_paint_1__hO__xGraphics(TileLayerItem__uget_tiledLayer(this), l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }

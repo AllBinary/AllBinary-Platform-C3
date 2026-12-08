@@ -38,11 +38,11 @@ fn long Aggression__init_3(long this, long p_ram, long p_projectile, long p_drop
     Object__init_0(this);
     if (jexc != 0) { return 0; }
     Aggression__initFields(this);
-        jm_setRam_1__hO(this, l_ram);
+        jm_setRam_1__hO__xInteger(this, l_ram);
         if (jexc != 0) { return 0; }
-        jm_setProjectile_1__hO(this, l_projectile);
+        jm_setProjectile_1__hO__xInteger(this, l_projectile);
         if (jexc != 0) { return 0; }
-        jm_setDrops_1__hO(this, l_drops);
+        jm_setDrops_1__hO__xInteger(this, l_drops);
         if (jexc != 0) { return 0; }
     return 0;
 }

@@ -121,7 +121,7 @@ fn long BasicGeographicMapCellPositionFactory__m_visit_1__pO(long this, long p_g
                         if (!jt(jb(l_row < l_rows))) { break; }
                     l_cellPosition = jm_getAt_2__hII(this, l_column, l_row);
                     if (jexc != 0) { break; }
-                    jm_visit_2__hOO(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition);
+                    jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition);
                     if (jexc != 0) { break; }
                     }
                 }

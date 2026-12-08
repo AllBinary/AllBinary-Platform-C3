@@ -140,7 +140,7 @@ fn long ImageModifierUtil__m_changeColor_4__pOOIO(long this, long p_unusedOrigin
     long l_basicColor = p_basicColor;
         if (jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) {
             if (jt(jb(jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()))) {
-                long l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+                long l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
                 if (jexc != 0) { return 0; }
                 jsetf_imageProcessor(l_openGLESImage, ModifierOpenGLESImageProcessor__s_getInstance_0());
                 if (jexc != 0) { return 0; }
@@ -211,7 +211,7 @@ fn long ImageModifierUtil__m_setAlpha_4__pOOII(long this, long p_unusedOriginalI
     long l_alphaInt = p_alphaInt;
         if (jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) {
             if (jt(jb(jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()))) {
-                long l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+                long l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
                 if (jexc != 0) { return 0; }
                 jsetf_imageProcessor(l_openGLESImage, ModifierOpenGLESImageProcessor__s_getInstance_0());
                 if (jexc != 0) { return 0; }
@@ -219,7 +219,7 @@ fn long ImageModifierUtil__m_setAlpha_4__pOOII(long this, long p_unusedOriginalI
                 return 0;
             }
         }
-        jm_setAlphaSWT_2__hOI(this, l_image, l_alphaInt);
+        jm_setAlphaSWT_2__hOI__xImage_int(this, l_image, l_alphaInt);
         if (jexc != 0) { return 0; }
     return 0;
 }
@@ -259,7 +259,7 @@ fn long ImageModifierUtil__m_getImageArray_1__pA(long this, long p_originalImage
                     if (!jt(jb(l_index < l_size))) { break; }
                 l_originalImage = jr_aget(l_originalImageArray, l_index);
                 if (jexc != 0) { break; }
-                long l_image = jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage);
+                long l_image = jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage);
                 if (jexc != 0) { break; }
                 jr_aset(l_newImageArray, l_index, l_image);
                 if (jexc != 0) { break; }

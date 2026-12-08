@@ -73,7 +73,7 @@ fn long RaceTracksPathPrinter__m_printPaths_1__pO(long this, long p_list) {
                 if (!jt(jb(l_index < l_size))) { break; }
             jr_println(jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(" Path ")), l_index), jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))));
             if (jexc != 0) { break; }
-            jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index));
+            jm_printPath_1__hO__xBasicArrayList(this, jm_get_1__hI(l_list, l_index));
             if (jexc != 0) { break; }
             }
         }

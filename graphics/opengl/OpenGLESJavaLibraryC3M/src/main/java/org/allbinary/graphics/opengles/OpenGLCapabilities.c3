@@ -214,7 +214,7 @@ fn long OpenGLCapabilities__m_initCapabilities_1__pO(long this, long p_gl) {
             if (jexc != 0) { break; }
             if (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)))) {
                 if (jt(OpenGLCapabilities__uget_vertexBufferObjectSupport(this))) {
-                    jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0());
+                    jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0());
                     if (jexc != 0) { break; }
                 } else {
                     jm_append_1__hS(l_stringBuffer, jr_str("OpenGL is on but "));
@@ -225,7 +225,7 @@ fn long OpenGLCapabilities__m_initCapabilities_1__pO(long this, long p_gl) {
                     if (jexc != 0) { break; }
                     PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME);
                     if (jexc != 0) { break; }
-                    jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
+                    jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
                     if (jexc != 0) { break; }
                 }
             } else {
@@ -235,7 +235,7 @@ fn long OpenGLCapabilities__m_initCapabilities_1__pO(long this, long p_gl) {
                 if (jexc != 0) { break; }
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME);
                 if (jexc != 0) { break; }
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
+                jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
                 if (jexc != 0) { break; }
             }
             long l_maxTextureSizeArray = jr_newArray(1);
@@ -367,7 +367,7 @@ fn long OpenGLCapabilities__m_toString_0(long this) {
         while (true) {
             long l_tokenizer = Tokenizer__new_1(jgetf_SPACE(l_commonSeps));
             if (jexc != 0) { break; }
-            long l_list = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0());
+            long l_list = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0());
             if (jexc != 0) { break; }
             long l_size = jm_size_0(l_list);
             if (jexc != 0) { break; }

@@ -71,7 +71,7 @@ fn long OpenGLImageCache__m_update_1__pO(long this, long p_gl) {
                 long l_openGLESImage = (jr_aget(jgetf_objectArray(OpenGLImageCache__uget_list(this)), l_index));
                 if (jexc != 0) { break; }
                 if (jt(jb(l_openGLESImage != OpenGLESImage__sget_NULL_OPENGL_IMAGE()))) {
-                    jm_set_1__hO(l_openGLESImage, l_gl);
+                    jm_set_1__hO__xGL10(l_openGLESImage, l_gl);
                     if (jexc != 0) { break; }
                 }
                 }
@@ -95,11 +95,11 @@ fn long OpenGLImageCache__m_createImage_3__pSII(long this, long p_caller, long p
         l_height = l_textureSize;
         long l_image2 = jm_get_3__hSII(OpenGLImageCache__uget_imageCache(this), l_caller, l_width, l_height);
         if (jexc != 0) { return 0; }
-        long l_image = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2);
+        long l_image = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2);
         if (jexc != 0) { return 0; }
         {
             if (jt(jb(l_image != NullImage__sget_NULL_IMAGE()))) {
-                jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image);
+                jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image);
                 if (jexc != 0) { return 0; }
             }
         }
@@ -108,13 +108,13 @@ fn long OpenGLImageCache__m_createImage_3__pSII(long this, long p_caller, long p
 fn long OpenGLImageCache__m_createImageFromInputStream_2__pOO(long this, long p_key, long p_inputStream) {
     long l_key = p_key;
     long l_inputStream = p_inputStream;
-        long l_cachedImage = jm_getWithKey_1__hO(OpenGLImageCache__uget_imageCache(this), l_key);
+        long l_cachedImage = jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this), l_key);
         if (jexc != 0) { return 0; }
-        long l_image = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage);
+        long l_image = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage);
         if (jexc != 0) { return 0; }
         {
             if (jt(jb(l_image != NullImage__sget_NULL_IMAGE()))) {
-                jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image);
+                jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image);
                 if (jexc != 0) { return 0; }
             }
         }
@@ -127,14 +127,14 @@ fn long OpenGLImageCache__m_init_1__pO(long this, long p_image) {
     long l_image = p_image;
         while (true) {
             {
-                if (jt(jm_contains_1__hO(OpenGLImageCache__uget_list(this), l_image))) {
+                if (jt(jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image))) {
                     jthrow(RuntimeException__new_0());
                     if (jexc != 0) { break; }
                 }
-                jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image);
+                jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image);
                 if (jexc != 0) { break; }
             }
-            jm_add_1__hO(OpenGLImageCache__uget_renderer(this), l_image);
+            jm_add_1__hO__xImage(OpenGLImageCache__uget_renderer(this), l_image);
             if (jexc != 0) { break; }
             break;
         }

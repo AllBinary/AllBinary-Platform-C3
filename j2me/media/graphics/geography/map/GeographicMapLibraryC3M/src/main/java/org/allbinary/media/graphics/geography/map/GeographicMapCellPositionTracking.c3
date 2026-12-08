@@ -50,7 +50,7 @@ fn long GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(long t
     long l_geographicMap = p_geographicMap;
         long l_geographicMapCellPosition = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this);
         if (jt(jb(l_geographicMapCellPosition != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this)))) {
-            GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO(l_geographicMap, l_geographicMapCellPosition));
+            GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMap, l_geographicMapCellPosition));
             if (jexc != 0) { return 0; }
         }
         return GeographicMapCellPositionTracking__uget_currentCellType(this);

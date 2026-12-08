@@ -47,9 +47,9 @@ fn long Driver__init_3(long this, long p_turnSpeed, long p_trackPathSelectionSki
     Object__init_0(this);
     if (jexc != 0) { return 0; }
     Driver__initFields(this);
-        jm_setTurnSpeed_1__hO(this, l_turnSpeed);
+        jm_setTurnSpeed_1__hO__xInteger(this, l_turnSpeed);
         if (jexc != 0) { return 0; }
-        jm_setTrackPathSelectionSkill_1__hO(this, l_trackPathSelectionSkill);
+        jm_setTrackPathSelectionSkill_1__hO__xInteger(this, l_trackPathSelectionSkill);
         if (jexc != 0) { return 0; }
         Driver__uset_aggression(this, l_aggression);
     return 0;

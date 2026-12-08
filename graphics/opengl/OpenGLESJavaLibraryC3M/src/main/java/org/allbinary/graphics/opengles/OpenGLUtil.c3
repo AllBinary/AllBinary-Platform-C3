@@ -87,9 +87,9 @@ fn long OpenGLUtil__m_onSurfaceCreated_2__pOO(long this, long p_gl, long p_loadT
     long l_gl = p_gl;
     long l_loadTextures = p_loadTextures;
         while (true) {
-            jm_load_1__hO(l_loadTextures, l_gl);
+            jm_load_1__hO__xGL10(l_loadTextures, l_gl);
             if (jexc != 0) { break; }
-            jm_logError_1__hO(OpenGLLogUtil__s_getInstance_0(), l_gl);
+            jm_logError_1__hO__xGL10(OpenGLLogUtil__s_getInstance_0(), l_gl);
             if (jexc != 0) { break; }
             break;
         }
@@ -114,23 +114,23 @@ fn long OpenGLUtil__m_onSurfaceChanged_2__pOO(long this, long p_gl, long p_graph
         if (jexc != 0) { return 0; }
         long l_progressCanvas = ProgressCanvasFactory__s_getInstance_0();
         if (jexc != 0) { return 0; }
-        jm_update_1__hO(l_progressCanvas, l_graphics);
+        jm_update_1__hO__xOpenGLESGraphics(l_progressCanvas, l_graphics);
         if (jexc != 0) { return 0; }
-        jm_update_1__hO((OpenGLImageCacheFactory__s_getInstance_0()), l_gl);
+        jm_update_1__hO__xGL10((OpenGLImageCacheFactory__s_getInstance_0()), l_gl);
         if (jexc != 0) { return 0; }
         jm_processRunnables_0(this);
         if (jexc != 0) { return 0; }
-        jm_set_1__hO(this, l_gl);
+        jm_set_1__hO__xGL10(this, l_gl);
         if (jexc != 0) { return 0; }
     return 0;
 }
 fn long OpenGLUtil__m_addImage_1__pO(long this, long p_image) {
     long l_image = p_image;
-        long l_encapsulateImage = jm_encapsulate_1__hO(OpenGLUtil__uget_preResourceImageUtil(this), l_image);
+        long l_encapsulateImage = jm_encapsulate_1__hO__xImage(OpenGLUtil__uget_preResourceImageUtil(this), l_image);
         if (jexc != 0) { return 0; }
         if (jt(jb(l_encapsulateImage != l_image))) {
             {
-                jm_add_1__hO(OpenGLUtil__uget_list(this), l_encapsulateImage);
+                jm_add_1__hO__xImage(OpenGLUtil__uget_list(this), l_encapsulateImage);
                 if (jexc != 0) { return 0; }
             }
             return l_encapsulateImage;
@@ -147,8 +147,8 @@ fn long OpenGLUtil__m_clear_0(long this) {
 fn long OpenGLUtil__m_addRunnable_1__pO(long this, long p_runnable) {
     long l_runnable = p_runnable;
         {
-            if (jt(jnot(jm_contains_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable)))) {
-                jm_add_1__hO(OpenGLUtil__uget_runnableList(this), l_runnable);
+            if (jt(jnot(jm_contains_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable)))) {
+                jm_add_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable);
                 if (jexc != 0) { return 0; }
                 jm_add_1__hS(OpenGLUtil__uget_displayInfoSingleton(this), jgetf_SCALED_IMAGES(OpenGLUtil__uget_canvasStrings(this)));
                 if (jexc != 0) { return 0; }
@@ -198,7 +198,7 @@ fn long OpenGLUtil__m_set_1__pO(long this, long p_gl) {
                 if (!jt(jb(l_index2 < l_size))) { break; }
             l_image = jm_get_1__hI(OpenGLUtil__uget_list(this), l_index2);
             if (jexc != 0) { break; }
-            jm_set_1__hO(l_image, l_gl);
+            jm_set_1__hO__xGL10(l_image, l_gl);
             if (jexc != 0) { break; }
             }
         }

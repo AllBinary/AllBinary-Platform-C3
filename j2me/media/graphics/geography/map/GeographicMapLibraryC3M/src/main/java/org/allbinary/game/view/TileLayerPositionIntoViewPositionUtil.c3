@@ -46,7 +46,7 @@ fn long TileLayerPositionIntoViewPositionUtil__s_init_2__pOO(long p_gameCanvasIn
         if (jexc != 0) { return 0; }
         long l_tiledLayer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface);
         if (jexc != 0) { return 0; }
-        jm_setTiledLayer_1__hO(l_viewPosition, l_tiledLayer);
+        jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition, l_tiledLayer);
         if (jexc != 0) { return 0; }
     return 0;
 }

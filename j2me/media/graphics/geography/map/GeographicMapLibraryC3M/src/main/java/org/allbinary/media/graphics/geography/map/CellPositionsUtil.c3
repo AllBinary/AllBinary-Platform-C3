@@ -93,7 +93,7 @@ fn long CellPositionsUtil__m_getAll_5__pOOIIO(long this, long p_geographicMapInt
                     if (!jt(jb(l_columnIndex < l_columns))) { break; }
                 long l_geographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, ji(jm_getColumn_0(l_topRightGeographicMapCellPosition) + l_columnIndex), ji(jm_getRow_0(l_topRightGeographicMapCellPosition) + l_rowIndex));
                 if (jexc != 0) { break; }
-                jm_add_1__hO(l_reusableList, l_geographicMapCellPosition);
+                jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition);
                 if (jexc != 0) { break; }
                 }
             }
@@ -133,8 +133,8 @@ fn long CellPositionsUtil__m_getAllSurrounding_3__pOOO(long this, long p_geograp
                     if (!jt(jb(l_index2 >= 0))) { break; }
                 long l_geographicMapCellPosition = jm_get_1__hI(l_surroundingGeographicMapCellPositionList, l_index2);
                 if (jexc != 0) { break; }
-                if (jt(jb(jt(jnot(jm_contains_1__hO(l_reusableList, l_geographicMapCellPosition))) && jt(jnot(jm_contains_1__hO(l_occupyList, l_geographicMapCellPosition)))))) {
-                    jm_add_1__hO(l_reusableList, l_geographicMapCellPosition);
+                if (jt(jb(jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition))) && jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_occupyList, l_geographicMapCellPosition)))))) {
+                    jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition);
                     if (jexc != 0) { break; }
                 }
                 }
@@ -173,7 +173,7 @@ fn long CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(long this, long p_geogr
             if (jt(jm_isOnTileLayer_2__hII(l_tiledLayer, l_column, l_row))) {
                 long l_geographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row);
                 if (jexc != 0) { break; }
-                jm_add_1__hO(l_reusableSurroundingList, l_geographicMapCellPosition);
+                jm_add_1__hO__xGeographicMapCellPosition(l_reusableSurroundingList, l_geographicMapCellPosition);
                 if (jexc != 0) { break; }
             }
             }

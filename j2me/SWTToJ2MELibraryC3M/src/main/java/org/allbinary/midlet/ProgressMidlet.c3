@@ -57,7 +57,7 @@ fn long ProgressMidlet__m_exitProgress_1__pZ(long this, long p_isProgress) {
             if (jexc != 0) { break; }
             long l_runnable = ExitRunnable__new_3(this, l_processor, l_isProgress);
             if (jexc != 0) { break; }
-            jm_runTask_1__hO(l_primaryThreadPool, l_runnable);
+            jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_runnable);
             if (jexc != 0) { break; }
             break;
         }

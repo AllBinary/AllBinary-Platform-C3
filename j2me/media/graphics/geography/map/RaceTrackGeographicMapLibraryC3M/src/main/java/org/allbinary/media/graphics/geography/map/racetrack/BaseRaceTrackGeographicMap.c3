@@ -115,7 +115,7 @@ fn long BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(long t
 }
 fn long BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(long this, long p_cellPosition) {
     long l_cellPosition = p_cellPosition;
-        return BasicGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition);
+        return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition);
 }
 fn long BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0(long this) {
         return BasicGeographicMap__m_getForegroundBasicColor_0(this);

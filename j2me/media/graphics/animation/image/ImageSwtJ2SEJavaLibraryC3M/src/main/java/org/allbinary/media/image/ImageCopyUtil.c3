@@ -83,7 +83,7 @@ fn long ImageCopyUtil__m_createImageForRotation_1__pO(long this, long p_original
             if (jexc != 0) { return 0; }
             return l_image;
         } else {
-            return jm_createImage_1__hO(this, l_originalImage);
+            return jm_createImage_1__hO__xImage(this, l_originalImage);
         }
     return 0;
 }
@@ -97,9 +97,9 @@ fn long ImageCopyUtil__m_createImage_1__pO(long this, long p_originalImage) {
         long l_originalImage2 = l_originalImage;
         if (jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))))) {
             if (jt(jb(jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()))) {
-                long l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage);
+                long l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage);
                 if (jexc != 0) { return 0; }
-                l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage);
+                l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage);
                 if (jexc != 0) { return 0; }
             }
         }
@@ -130,12 +130,12 @@ fn long ImageCopyUtil__m_createImageWH_4__pOIIZ(long this, long p_originalImage,
         }
         if (jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))))) {
             if (jt(SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(ImageCopyUtil__uget_openGLESImageExclusionUtil(this), l_originalImage))) {
-                return jm_createImage2_4__hOIIZ(this, l_originalImage, l_width, l_height, l_mutable);
+                return jm_createImage2_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_width, l_height, l_mutable);
             }
             if (jt(jb(jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()))) {
-                long l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage);
+                long l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage);
                 if (jexc != 0) { return 0; }
-                l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage);
+                l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage);
                 if (jexc != 0) { return 0; }
             }
         }
@@ -147,7 +147,7 @@ fn long ImageCopyUtil__m_createImageWH_4__pOIIZ(long this, long p_originalImage,
                 if (jexc != 0) { return 0; }
                 long l_imageData = jm_scaledTo_2__hII(l_imageData2, l_width, l_height);
                 if (jexc != 0) { return 0; }
-                l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+                l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData));
                 if (jexc != 0) { return 0; }
             } else {
                 l_image = SwtMutableImage__new_2(jm_getName_0(l_originalMutableImage), PostLoadSwtMutableImageProcessor__new_1(l_originalMutableImage));
@@ -161,7 +161,7 @@ fn long ImageCopyUtil__m_createImageWH_4__pOIIZ(long this, long p_originalImage,
                 if (jt(jb(jt(jb(l_width > 0)) && jt(jb(l_height > 0))))) {
                     long l_imageData = jm_scaledTo_2__hII(l_imageData2, l_width, l_height);
                     if (jexc != 0) { return 0; }
-                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData));
                     if (jexc != 0) { return 0; }
                 } else {
                     jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_UNABLE(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)));
@@ -194,7 +194,7 @@ fn long ImageCopyUtil__m_createImage2_4__pOIIZ(long this, long p_originalImage, 
             long l_displayInfoSingleton = DisplayInfoSingleton__s_getInstance_0();
             if (jexc != 0) { return 0; }
             if (jt(jb(jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()))) {
-                long l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage);
+                long l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage);
                 if (jexc != 0) { return 0; }
                 long l_openGLESImageProperties = jgetf_openGLESImageProperties(l_openGLESImage);
                 long l_openGLWidth = jm_getWidth_0(jgetf_openGLBitmap(l_openGLESImage));
@@ -211,7 +211,7 @@ fn long ImageCopyUtil__m_createImage2_4__pOIIZ(long this, long p_originalImage, 
                     jsetf_scaleX2(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleX2(l_openGLESImageProperties)) + jf(jd2f(jd(jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLWidth)))))))));
                     jsetf_scaleY2(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleY2(l_openGLESImageProperties)) + jf(jd2f(jd(jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLHeight)))))))));
                 }
-                l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage);
+                l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage);
                 if (jexc != 0) { return 0; }
             } else {
                 l_image = l_originalImage;
@@ -250,7 +250,7 @@ fn long ImageCopyUtil__m_createImage2_4__pOIIZ(long this, long p_originalImage, 
                         jsetf_scaleY(l_openGLESImageProperties, jd(1.0));
                     }
                 }
-                l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage);
+                l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage);
                 if (jexc != 0) { return 0; }
             }
         } else {
@@ -261,7 +261,7 @@ fn long ImageCopyUtil__m_createImage2_4__pOIIZ(long this, long p_originalImage, 
                     if (jexc != 0) { return 0; }
                     long l_imageData = jm_scaledTo_2__hII(l_imageData2, l_width, l_height);
                     if (jexc != 0) { return 0; }
-                    l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+                    l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData));
                     if (jexc != 0) { return 0; }
                 } else {
                     l_image = SwtMutableImage__new_2(jm_getName_0(l_originalMutableImage), PostLoadSwtMutableImageProcessor__new_1(l_originalMutableImage));
@@ -274,7 +274,7 @@ fn long ImageCopyUtil__m_createImage2_4__pOIIZ(long this, long p_originalImage, 
                     if (jexc != 0) { return 0; }
                     long l_imageData = jm_scaledTo_2__hII(l_imageData2, l_width, l_height);
                     if (jexc != 0) { return 0; }
-                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData));
+                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData));
                     if (jexc != 0) { return 0; }
                 } else {
                     l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImmutableImage), PostLoadSwtImmutableImageProcessor__new_1(l_originalImmutableImage));
@@ -307,7 +307,7 @@ fn long ImageCopyUtil__m_createImageScale_3__pODZ(long this, long p_originalImag
                 l_newHeight = l_newWidth;
             }
         }
-        long l_image = jm_createImageWH_4__hOIIZ(this, l_originalImage, l_newWidth, l_newHeight, 1);
+        long l_image = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_newWidth, l_newHeight, 1);
         if (jexc != 0) { return 0; }
         if (jt(jm_isMutable_0(l_image))) {
             long l_originalImageData = jm_getImageData_0((jm_getImage_0(l_originalImage)));
