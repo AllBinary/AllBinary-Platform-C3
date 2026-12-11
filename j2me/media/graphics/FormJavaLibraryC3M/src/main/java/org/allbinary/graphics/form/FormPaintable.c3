@@ -40,7 +40,7 @@ fn long FormPaintable__new_1(long p_form) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long FormPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long FormPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_paint_1__hO__xGraphics(FormPaintable__uget_form(this), l_graphics);
         if (jexc != 0) { return 0; }

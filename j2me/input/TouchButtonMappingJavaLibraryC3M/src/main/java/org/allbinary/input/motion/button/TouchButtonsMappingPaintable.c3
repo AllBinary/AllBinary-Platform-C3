@@ -79,21 +79,21 @@ fn long TouchButtonsMappingPaintable__m_createPaintableTable_0(long this) {
         if (jexc != 0) { return 0; }
         {
             long l_index = ji(l_totalColumns - 1);
-            bool jfirst_N70377 = true;
+            bool jfirst_N69175 = true;
             while (true) {
-                if (!jfirst_N70377) {
+                if (!jfirst_N69175) {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N70377 = false;
+                jfirst_N69175 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
             {
                 long l_rowIndex = ji(l_totalRows - 1);
-                bool jfirst_N70385 = true;
+                bool jfirst_N69183 = true;
                 while (true) {
-                    if (!jfirst_N70385) {
+                    if (!jfirst_N69183) {
                         l_rowIndex = ji(l_rowIndex - 1);
                     }
-                    jfirst_N70385 = false;
+                    jfirst_N69183 = false;
                     if (!jt(jb(l_rowIndex >= 0))) { break; }
                 jr_aset(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex, TouchButton__s_createButton_6__hUUUUII(jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonBlankResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jm_getInstanceColRow_2__hII(l_cellPositionFactory, l_index, l_rowIndex), jm_getColumnsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this)), jm_getRowsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))));
                 if (jexc != 0) { break; }
@@ -105,7 +105,7 @@ fn long TouchButtonsMappingPaintable__m_createPaintableTable_0(long this) {
         if (jexc != 0) { return 0; }
         return l_paintableTable;
 }
-fn long TouchButtonsMappingPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_totalColumns = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this));
         if (jexc != 0) { return 0; }
@@ -113,21 +113,21 @@ fn long TouchButtonsMappingPaintable__m_paint_1__pO(long this, long p_graphics) 
         if (jexc != 0) { return 0; }
         {
             long l_index = ji(l_totalColumns - 1);
-            bool jfirst_N70882 = true;
+            bool jfirst_N69680 = true;
             while (true) {
-                if (!jfirst_N70882) {
+                if (!jfirst_N69680) {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N70882 = false;
+                jfirst_N69680 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
             {
                 long l_rowIndex = ji(l_totalRows - 1);
-                bool jfirst_N70890 = true;
+                bool jfirst_N69688 = true;
                 while (true) {
-                    if (!jfirst_N70890) {
+                    if (!jfirst_N69688) {
                         l_rowIndex = ji(l_rowIndex - 1);
                     }
-                    jfirst_N70890 = false;
+                    jfirst_N69688 = false;
                     if (!jt(jb(l_rowIndex >= 0))) { break; }
                 jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics);
                 if (jexc != 0) { break; }

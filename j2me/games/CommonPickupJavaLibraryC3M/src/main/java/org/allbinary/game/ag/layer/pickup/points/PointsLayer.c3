@@ -40,11 +40,11 @@ fn long PointsLayer__new_1(long p_points) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long PointsLayer__m_paint_1__pO(long this, long p_graphics) {
+fn long PointsLayer__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }
-fn long PointsLayer__m_visit_1__pO(long this, long p_scoreableInterface) {
+fn long PointsLayer__m_visit_1__pO__xScoreableInterface(long this, long p_scoreableInterface) {
     long l_scoreableInterface = p_scoreableInterface;
         jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(this));
         if (jexc != 0) { return 0; }

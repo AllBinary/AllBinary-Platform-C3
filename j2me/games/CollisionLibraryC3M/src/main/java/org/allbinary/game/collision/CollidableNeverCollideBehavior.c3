@@ -38,22 +38,22 @@ fn long CollidableNeverCollideBehavior__new_1(long p_isCollidable) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long CollidableNeverCollideBehavior__m_isCollision_2__pOO(long this, long p_ownerLayer, long p_allbinaryCollidableLayer) {
+fn long CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(long this, long p_ownerLayer, long p_allbinaryCollidableLayer) {
     long l_ownerLayer = p_ownerLayer;
     long l_allbinaryCollidableLayer = p_allbinaryCollidableLayer;
         return 0;
 }
-fn long CollidableNeverCollideBehavior__m_collide_2__pOO(long this, long p_ownerLayer, long p_allbinaryCollidableLayer) {
+fn long CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(long this, long p_ownerLayer, long p_allbinaryCollidableLayer) {
     long l_ownerLayer = p_ownerLayer;
     long l_allbinaryCollidableLayer = p_allbinaryCollidableLayer;
     return 0;
 }
-fn long CollidableNeverCollideBehavior__m_collideInterface_2__pOO(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
+fn long CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
     long l_ownerLayer = p_ownerLayer;
     long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
     return 0;
 }
-fn long CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
+fn long CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
     long l_ownerLayer = p_ownerLayer;
     long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
         return 0;

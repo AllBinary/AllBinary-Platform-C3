@@ -72,7 +72,7 @@ fn long BasicAI__new_2(long p_ownerLayerInterface, long p_gameInput) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long BasicAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long BasicAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this))));
         if (jexc != 0) { return 0; }
@@ -101,7 +101,7 @@ fn long BasicAI__m_getGameInput_0(long this) {
         return BasicAI__uget_gameInput(this);
 }
 fn long BasicAI__m_getName_0(long this) {
-        return jr_classNameOf(this);
+        return Class__m_getName_0(Object__m_getClass_0(this));
 }
 fn long BasicAI__m_toString_0(long this) {
         long l_stringBuffer = StringMaker__new_0();

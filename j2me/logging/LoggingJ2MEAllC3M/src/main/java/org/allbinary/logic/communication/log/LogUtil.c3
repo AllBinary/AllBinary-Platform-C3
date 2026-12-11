@@ -57,7 +57,7 @@ fn long LogUtil__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long LogUtil__m_putL_1__pO(long this, long p_log) {
+fn long LogUtil__m_putL_1__pO__xLog(long this, long p_log) {
     long l_log = p_log;
         long l_specialMessage = jm_getSpecialMessage_0(l_log);
         if (jexc != 0) { return 0; }
@@ -71,14 +71,14 @@ fn long LogUtil__m_putL_1__pO(long this, long p_log) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long LogUtil__m_putF_3__pSOS(long this, long p_specialMessage, long p_anyType, long p_functionName) {
+fn long LogUtil__m_putF_3__pSOS__xString_Any_String(long this, long p_specialMessage, long p_anyType, long p_functionName) {
     long l_specialMessage = p_specialMessage;
     long l_anyType = p_anyType;
     long l_functionName = p_functionName;
         long l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0());
         if (jexc != 0) { return 0; }
-        if (jt(jb(jr_classNameOf(l_anyType) != 0))) {
-            l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))));
+        if (jt(jb(Class__m_getName_0(Object__m_getClass_0(l_anyType)) != 0))) {
+            l_className = jr_newString1(jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), Class__m_getName_0(Object__m_getClass_0(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))));
             if (jexc != 0) { return 0; }
         }
         long l_message = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage);
@@ -101,19 +101,19 @@ fn long LogUtil__m_putFS_3__pSSS(long this, long p_specialMessage, long p_classN
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long LogUtil__m_put_4__pSOSO(long this, long p_specialMessage, long p_anyType, long p_functionName, long p_exception) {
+fn long LogUtil__m_put_4__pSOSO__xString_Any_String_Any(long this, long p_specialMessage, long p_anyType, long p_functionName, long p_exception) {
     long l_specialMessage = p_specialMessage;
     long l_anyType = p_anyType;
     long l_functionName = p_functionName;
     long l_exception = p_exception;
         long l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0());
         if (jexc != 0) { return 0; }
-        if (jt(jb(jr_classNameOf(l_anyType) != 0))) {
+        if (jt(jb(Class__m_getName_0(Object__m_getClass_0(l_anyType)) != 0))) {
             long l_hashCodeValue = jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType);
             if (jexc != 0) { return 0; }
             long l_hexString = Integer__s_toHexString_1__hI(l_hashCodeValue);
             if (jexc != 0) { return 0; }
-            l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)));
+            l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), Class__m_getName_0(Object__m_getClass_0(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), l_hexString)));
             if (jexc != 0) { return 0; }
         }
         long l_message = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception);

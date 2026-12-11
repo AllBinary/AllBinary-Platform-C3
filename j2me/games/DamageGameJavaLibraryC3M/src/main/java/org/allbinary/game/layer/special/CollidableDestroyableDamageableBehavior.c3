@@ -41,7 +41,7 @@ fn long CollidableDestroyableDamageableBehavior__new_1(long p_collidable) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(long this, long p_ownerLayer, long p_collisionLayer) {
+fn long CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(long this, long p_ownerLayer, long p_collisionLayer) {
     long l_ownerLayer = p_ownerLayer;
     long l_collisionLayer = p_collisionLayer;
         if (jt(jb(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)))) {
@@ -49,7 +49,7 @@ fn long CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(long this,
         }
         return 0;
 }
-fn long CollidableDestroyableDamageableBehavior__m_collide_2__pOO(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
+fn long CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
     long l_ownerLayer = p_ownerLayer;
     long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
         long l_ownerCollidableDestroyableDamageableLayer = l_ownerLayer;
@@ -58,14 +58,14 @@ fn long CollidableDestroyableDamageableBehavior__m_collide_2__pOO(long this, lon
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
+fn long CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
     long l_ownerLayer = p_ownerLayer;
     long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
         ForcedLogUtil__s_log_2__hSO(jr_str("No Longer Used"), this);
         if (jexc != 0) { return 0; }
         return 0;
 }
-fn long CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
+fn long CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
     long l_ownerLayer = p_ownerLayer;
     long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
         ForcedLogUtil__s_log_2__hSO(jr_str("No Longer Used"), this);

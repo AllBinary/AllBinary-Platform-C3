@@ -62,7 +62,7 @@ fn long AboutPaintable__new_2(long p_info, long p_developers) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long AboutPaintable__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long AboutPaintable__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
@@ -73,12 +73,12 @@ fn long AboutPaintable__m_updateMeasurement_1__pO(long this, long p_graphics) {
         long l_infoSize = jr_alen(AboutPaintable__uget_info(this));
         {
             long l_index = 0;
-            bool jfirst_N70383 = true;
+            bool jfirst_N69600 = true;
             while (true) {
-                if (!jfirst_N70383) {
+                if (!jfirst_N69600) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70383 = false;
+                jfirst_N69600 = false;
                 if (!jt(jb(l_index < l_infoSize))) { break; }
             jr_aset(AboutPaintable__uget_infoBeginWidth(this), l_index, (jishr(jm_stringWidth_1__hS(l_font, jr_aget(AboutPaintable__uget_info(this), l_index)), 1)));
             if (jexc != 0) { break; }
@@ -88,12 +88,12 @@ fn long AboutPaintable__m_updateMeasurement_1__pO(long this, long p_graphics) {
         long l_size = jr_alen(AboutPaintable__uget_developers(this));
         {
             long l_index = 0;
-            bool jfirst_N70593 = true;
+            bool jfirst_N69810 = true;
             while (true) {
-                if (!jfirst_N70593) {
+                if (!jfirst_N69810) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70593 = false;
+                jfirst_N69810 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
             jr_aset(AboutPaintable__uget_developersBeginWidth(this), l_index, (jishr(jm_stringWidth_1__hS(l_font, jr_aget(AboutPaintable__uget_developers(this), l_index)), 1)));
             if (jexc != 0) { break; }
@@ -107,7 +107,7 @@ fn long AboutPaintable__m_updateMeasurement_1__pO(long this, long p_graphics) {
 fn long AboutPaintable__m_getPaintableArrayInstance_0(long this) {
         return AboutPaintable__uget_paintableArray(this);
 }
-fn long AboutPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long AboutPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
@@ -118,12 +118,12 @@ fn long AboutPaintable__m_paint_1__pO(long this, long p_graphics) {
         long l_infoSize = jr_alen(AboutPaintable__uget_info(this));
         {
             long l_index = 0;
-            bool jfirst_N71124 = true;
+            bool jfirst_N70341 = true;
             while (true) {
-                if (!jfirst_N71124) {
+                if (!jfirst_N70341) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71124 = false;
+                jfirst_N70341 = false;
                 if (!jt(jb(l_index < l_infoSize))) { break; }
             jm_drawString_4__hSIII(l_graphics, jr_aget(AboutPaintable__uget_info(this), l_index), ji(l_halfWidth - jr_aget(AboutPaintable__uget_infoBeginWidth(this), l_index)), ji((ji(4 + l_index)) * AboutPaintable__uget_charHeight(this)), AboutPaintable__uget_anchor(this));
             if (jexc != 0) { break; }
@@ -133,12 +133,12 @@ fn long AboutPaintable__m_paint_1__pO(long this, long p_graphics) {
         long l_size = jr_alen(AboutPaintable__uget_developers(this));
         {
             long l_index = 0;
-            bool jfirst_N71377 = true;
+            bool jfirst_N70594 = true;
             while (true) {
-                if (!jfirst_N71377) {
+                if (!jfirst_N70594) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71377 = false;
+                jfirst_N70594 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
             jm_drawString_4__hSIII(l_graphics, jr_aget(AboutPaintable__uget_developers(this), l_index), ji(l_halfWidth - jr_aget(AboutPaintable__uget_developersBeginWidth(this), l_index)), ji((ji(ji(5 + l_infoSize) + l_index)) * AboutPaintable__uget_charHeight(this)), AboutPaintable__uget_anchor(this));
             if (jexc != 0) { break; }

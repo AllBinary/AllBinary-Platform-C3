@@ -38,14 +38,14 @@ fn long AnimationDamageFloaters__init_4(long this, long p_layerInterface, long p
         AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray);
         {
             long l_index = ji(jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1);
-            bool jfirst_N71420 = true;
+            bool jfirst_N72797 = true;
             while (true) {
-                if (!jfirst_N71420) {
+                if (!jfirst_N72797) {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N71420 = false;
+                jfirst_N72797 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
-            jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji(jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1));
+            jm_setFrame_1__hU(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji(jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1));
             if (jexc != 0) { break; }
             }
         }
@@ -74,7 +74,7 @@ fn long AnimationDamageFloaters__m_add_1__pI(long this, long p_damage) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long AnimationDamageFloaters__m_paint_1__pO(long this, long p_graphics) {
+fn long AnimationDamageFloaters__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         while (true) {
             long l_viewPosition = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this));
@@ -85,12 +85,12 @@ fn long AnimationDamageFloaters__m_paint_1__pO(long this, long p_graphics) {
             if (jexc != 0) { break; }
             {
                 long l_index = 0;
-                bool jfirst_N72148 = true;
+                bool jfirst_N73525 = true;
                 while (true) {
-                    if (!jfirst_N72148) {
+                    if (!jfirst_N73525) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N72148 = false;
+                    jfirst_N73525 = false;
                     if (!jt(jb(l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this))))) { break; }
                 long l_animationInterface = jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index);
                 if (jexc != 0) { break; }

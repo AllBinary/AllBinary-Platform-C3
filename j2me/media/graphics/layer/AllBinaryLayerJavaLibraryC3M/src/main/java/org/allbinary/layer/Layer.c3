@@ -112,7 +112,7 @@ fn long Layer__m_setVisible_1__pZ(long this, long p_visible) {
 fn long Layer__m_isVisible_0(long this) {
         return Layer__uget_visible(this);
 }
-fn long Layer__m_paint_1__pO(long this, long p_graphics) {
+fn long Layer__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_commonStrings = CommonStrings__s_getInstance_0();
         if (jexc != 0) { return 0; }
@@ -140,7 +140,7 @@ fn long Layer__m_setLayerHeight_1__pI(long this, long p_height) {
         Layer__uset_height(this, l_height);
     return 0;
 }
-fn long Layer__m_toStringAppend_1__pO(long this, long p_stringBuffer) {
+fn long Layer__m_toStringAppend_1__pO__xStringMaker(long this, long p_stringBuffer) {
     long l_stringBuffer = p_stringBuffer;
     return 0;
 }

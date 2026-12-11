@@ -64,7 +64,7 @@ fn long LayerCollisionUtil__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long LayerCollisionUtil__m_isCollision_2__pOO(long this, long p_myLayer, long p_myLayer2) {
+fn long LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(long this, long p_myLayer, long p_myLayer2) {
     long l_myLayer = p_myLayer;
     long l_myLayer2 = p_myLayer2;
         return jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2);

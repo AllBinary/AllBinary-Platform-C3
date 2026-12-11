@@ -42,7 +42,7 @@ fn long SpinnerAI__new_3(long p_direction, long p_ownerLayerInterface, long p_ga
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long SpinnerAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
         if (jt(SpinnerAI__uget_isEven(this))) {
             BasicAI__m_processKeyAI_1__hI(this, jr_aget(SpinnerAI__uget_direction(this), 0));

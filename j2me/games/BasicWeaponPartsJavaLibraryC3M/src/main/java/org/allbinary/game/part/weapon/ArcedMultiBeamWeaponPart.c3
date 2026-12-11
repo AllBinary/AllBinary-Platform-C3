@@ -49,7 +49,7 @@ fn long ArcedMultiBeamWeaponPart__new_7(long p_animationInterface, long p_source
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(long this, long p_allbinaryLayerManager, long p_angle, long p_otherAngle, long p_weaponProperties, long p_scoreableInterface) {
+fn long ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(long this, long p_allbinaryLayerManager, long p_angle, long p_otherAngle, long p_weaponProperties, long p_scoreableInterface) {
     long l_allbinaryLayerManager = p_allbinaryLayerManager;
     long l_angle = p_angle;
     long l_otherAngle = p_otherAngle;
@@ -61,16 +61,16 @@ fn long ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(long this, long p_all
         long l_weaponLayer = 0;
         {
             long l_index = 0;
-            bool jfirst_N73847 = true;
+            bool jfirst_N75347 = true;
             while (true) {
-                if (!jfirst_N73847) {
+                if (!jfirst_N75347) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73847 = false;
+                jfirst_N75347 = false;
                 if (!jt(jb(l_index < ArcedMultiBeamWeaponPart__uget_total(this)))) { break; }
             l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji(l_minAngle + l_increment)), l_otherAngle, l_weaponProperties, l_scoreableInterface);
             if (jexc != 0) { break; }
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
             if (jexc != 0) { break; }
             l_next = ji(l_next + l_increment);
             }

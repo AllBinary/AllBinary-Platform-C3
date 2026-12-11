@@ -51,11 +51,11 @@ fn long AnimationFrameToImageUtil__s_getInstance_0() {
     AnimationFrameToImageUtil__clinit();
         return AnimationFrameToImageUtil__sget_instance();
 }
-fn long AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(long this, long p_width, long p_height, long p_animationInterface) {
+fn long AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(long this, long p_width, long p_height, long p_animationInterface) {
     long l_width = p_width;
     long l_height = p_height;
     long l_animationInterface = p_animationInterface;
-        long l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), (jishr((ji(l_width * 3)), 1)), (jishr((ji(l_height * 3)), 1)));
+        long l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), Class__m_getName_0(Object__m_getClass_0(AnimationFrameToImageUtil__sget_instance())), (jishr((ji(l_width * 3)), 1)), (jishr((ji(l_height * 3)), 1)));
         if (jexc != 0) { return 0; }
         long l_graphics = jm_getGraphics_0(l_image);
         if (jexc != 0) { return 0; }
@@ -69,11 +69,11 @@ fn long AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(long this, lon
         if (jexc != 0) { return 0; }
         return l_image;
 }
-fn long AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(long this, long p_width, long p_height, long p_animationInterface) {
+fn long AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(long this, long p_width, long p_height, long p_animationInterface) {
     long l_width = p_width;
     long l_height = p_height;
     long l_animationInterface = p_animationInterface;
-        long l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), l_width, l_height);
+        long l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), Class__m_getName_0(Object__m_getClass_0(AnimationFrameToImageUtil__sget_instance())), l_width, l_height);
         if (jexc != 0) { return 0; }
         long l_graphics = jm_getGraphics_0(l_image);
         if (jexc != 0) { return 0; }

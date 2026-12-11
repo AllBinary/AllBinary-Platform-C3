@@ -38,7 +38,7 @@ fn long CollidableCharacterNoDamageBehavior__new_1(long p_collidable) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long CollidableCharacterNoDamageBehavior__m_collide_2__pOO(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
+fn long CollidableCharacterNoDamageBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
     long l_ownerLayer = p_ownerLayer;
     long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
         long l_collisionTypeFactory = CollisionTypeFactory__s_getInstance_0();
@@ -53,7 +53,7 @@ fn long CollidableCharacterNoDamageBehavior__m_collide_2__pOO(long this, long p_
         }
     return 0;
 }
-fn long CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
+fn long CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
     long l_ownerLayer = p_ownerLayer;
     long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCharacterNoDamageBehavior__uget_commonStrings(this)), this);

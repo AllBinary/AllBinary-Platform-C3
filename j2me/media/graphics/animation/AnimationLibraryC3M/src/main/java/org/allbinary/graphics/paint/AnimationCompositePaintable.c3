@@ -40,13 +40,13 @@ fn long AnimationCompositePaintable__new_1(long p_animationInterface) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long AnimationCompositePaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long AnimationCompositePaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_paintXY_3__hOII__xGraphics_int_int(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0);
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long AnimationCompositePaintable__m_paintThreed_1__pO(long this, long p_graphics) {
+fn long AnimationCompositePaintable__m_paintThreed_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0, 0);
         if (jexc != 0) { return 0; }

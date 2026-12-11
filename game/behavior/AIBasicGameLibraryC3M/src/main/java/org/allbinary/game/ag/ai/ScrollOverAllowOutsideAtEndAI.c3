@@ -39,7 +39,7 @@ fn long ScrollOverAllowOutsideAtEndAI__new_2(long p_ownerLayerInterface, long p_
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long ScrollOverAllowOutsideAtEndAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long ScrollOverAllowOutsideAtEndAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
         long l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this);
         if (jexc != 0) { return 0; }

@@ -43,7 +43,7 @@ fn long GameCanvasPaintHelper__new_1(long p_gameCanvas) {
 fn long GameCanvasPaintHelper__m_process_0(long this) {
     return 0;
 }
-fn long GameCanvasPaintHelper__m_paint_1__pO(long this, long p_graphics) {
+fn long GameCanvasPaintHelper__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_draw_1__hO__xGraphics(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics);
         if (jexc != 0) { return 0; }

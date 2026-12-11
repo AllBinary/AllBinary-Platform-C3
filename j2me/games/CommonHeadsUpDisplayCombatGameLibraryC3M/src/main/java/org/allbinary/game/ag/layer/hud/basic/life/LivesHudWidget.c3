@@ -51,7 +51,7 @@ fn long LivesHudWidget__new_4(long p_animationInterface, long p_lifeInterface, l
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long LivesHudWidget__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long LivesHudWidget__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
         if (jexc != 0) { return 0; }
@@ -59,12 +59,12 @@ fn long LivesHudWidget__m_updateMeasurement_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
         {
             long l_index = 0;
-            bool jfirst_N69809 = true;
+            bool jfirst_N69220 = true;
             while (true) {
-                if (!jfirst_N69809) {
+                if (!jfirst_N69220) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69809 = false;
+                jfirst_N69220 = false;
                 if (!jt(jb(l_index < l_maxLives))) { break; }
             jr_aset(LivesHudWidget__uget_xArray(this), l_index, ji(jm_getX_0(this) + (ji(l_index * 16))));
             if (jexc != 0) { break; }
@@ -73,7 +73,7 @@ fn long LivesHudWidget__m_updateMeasurement_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long LivesHudWidget__m_onDisplayChangeEvent_1__pO(long this, long p_displayChangeEvent) {
+fn long LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(long this, long p_displayChangeEvent) {
     long l_displayChangeEvent = p_displayChangeEvent;
         BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this, l_displayChangeEvent);
         if (jexc != 0) { return 0; }
@@ -87,15 +87,15 @@ fn long LivesHudWidget__m_setX_1__pI(long this, long p_x) {
         LivesHudWidget__uset_myFontProcessor(this, LivesHudWidget__uget_updateMyFontProcessor(this));
     return 0;
 }
-fn long LivesHudWidget__m_paint_1__pO(long this, long p_graphics) {
+fn long LivesHudWidget__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         {
             long l_index = jm_get_0(jm_getLifeInterface_0(this));
-            bool jfirst_N70275 = true;
+            bool jfirst_N69686 = true;
             while (true) {
-                jfirst_N70275 = false;
+                jfirst_N69686 = false;
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
             jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
             if (jexc != 0) { break; }
@@ -104,7 +104,7 @@ fn long LivesHudWidget__m_paint_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long LivesHudWidget__m_paintThreed_1__pO(long this, long p_graphics) {
+fn long LivesHudWidget__m_paintThreed_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }

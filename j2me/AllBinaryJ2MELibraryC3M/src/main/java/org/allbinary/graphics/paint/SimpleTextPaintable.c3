@@ -54,7 +54,7 @@ fn long SimpleTextPaintable__new_2(long p_text, long p_basicColor) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long SimpleTextPaintable__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
@@ -66,7 +66,7 @@ fn long SimpleTextPaintable__m_updateMeasurement_1__pO(long this, long p_graphic
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long SimpleTextPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long SimpleTextPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
@@ -78,7 +78,7 @@ fn long SimpleTextPaintable__m_paint_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long SimpleTextPaintable__m_setBasicColorP_1__pO(long this, long p_basicColor) {
+fn long SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor(long this, long p_basicColor) {
     long l_basicColor = p_basicColor;
         SimpleTextPaintable__uset_basicColor(this, l_basicColor);
     return 0;

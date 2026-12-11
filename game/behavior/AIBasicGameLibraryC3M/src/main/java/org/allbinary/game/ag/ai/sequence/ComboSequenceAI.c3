@@ -40,19 +40,19 @@ fn long ComboSequenceAI__new_3(long p_artificialIntelligenceInterface, long p_ow
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long ComboSequenceAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
         long l_artificialIntelligenceInterfaceArray = jm_getArtificialIntelligenceInterface_0(this);
         if (jexc != 0) { return 0; }
         long l_size = jr_alen(l_artificialIntelligenceInterfaceArray);
         {
             long l_index = 0;
-            bool jfirst_N70244 = true;
+            bool jfirst_N72200 = true;
             while (true) {
-                if (!jfirst_N70244) {
+                if (!jfirst_N72200) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70244 = false;
+                jfirst_N72200 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
             jm_setIndex_1__hI(this, l_index);
             if (jexc != 0) { break; }

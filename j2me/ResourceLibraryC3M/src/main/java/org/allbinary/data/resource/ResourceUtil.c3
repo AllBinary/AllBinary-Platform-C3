@@ -73,9 +73,9 @@ fn long ResourceUtil__m_setLoadingPaths_2__pSS(long this, long p_path, long p_ex
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long ResourceUtil__m_setClassLoader_1__pO(long this, long p_classLoader) {
+fn long ResourceUtil__m_setClassLoader_1__pO__xClassLoader(long this, long p_classLoader) {
     long l_classLoader = p_classLoader;
-        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), jr_classNameOf(l_classLoader))), this, jr_str("setClassLoader"));
+        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), Class__m_getName_0(Object__m_getClass_0(l_classLoader)))), this, jr_str("setClassLoader"));
         if (jexc != 0) { return 0; }
         ResourceUtil__sset_classLoader(l_classLoader);
     return 0;
@@ -103,7 +103,7 @@ fn long ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(long this, long p_reso
         if (jexc != 0) { return 0; }
         long l_resourcePath = jm_substring_1__hI(l_resource, ji(l_index + l_startIndex));
         if (jexc != 0) { return 0; }
-        long l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
+        long l_inputStream = jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath);
         if (jexc != 0) { return 0; }
         if (jt(jb(l_inputStream != 0))) {
             return l_inputStream;
@@ -121,7 +121,7 @@ fn long ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(long this, long p_reso
         }
         return l_inputStream;
 }
-fn long ResourceUtil__m_addResource_2__pSO(long this, long p_resource, long p_value) {
+fn long ResourceUtil__m_addResource_2__pSO__xString_Integer(long this, long p_resource, long p_value) {
     long l_resource = p_resource;
     long l_value = p_value;
     return 0;

@@ -74,7 +74,7 @@ fn long BufferedGameCanvasPaintHelper__m_process_0(long this) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long BufferedGameCanvasPaintHelper__m_paint_1__pO(long this, long p_graphics) {
+fn long BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         BufferedGameCanvasPaintHelper__uset_previousImage(this, jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this))));
         if (jexc != 0) { return 0; }

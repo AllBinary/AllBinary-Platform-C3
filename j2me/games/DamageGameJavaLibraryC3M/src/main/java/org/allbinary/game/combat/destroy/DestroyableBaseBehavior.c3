@@ -52,7 +52,7 @@ fn long DestroyableBaseBehavior__s_getInstance_0() {
         return DestroyableBaseBehavior__sget_instance();
 }
 fn long DestroyableBaseBehavior__m_getName_0(long this) {
-        return jr_classNameOf(this);
+        return Class__m_getName_0(Object__m_getClass_0(this));
 }
 fn long DestroyableBaseBehavior__m_isDestroyed_0(long this) {
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())));

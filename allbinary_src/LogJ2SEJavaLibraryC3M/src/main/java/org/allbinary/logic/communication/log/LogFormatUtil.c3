@@ -79,14 +79,14 @@ fn long LogFormatUtil__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long LogFormatUtil__m_get_4__pSSSO(long this, long p_className, long p_functionName, long p_specialMessage, long p_exception) {
+fn long LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(long this, long p_className, long p_functionName, long p_specialMessage, long p_exception) {
     long l_className = p_className;
     long l_functionName = p_functionName;
     long l_specialMessage = p_specialMessage;
     long l_exception = p_exception;
         long l_stringBuffer = jm_getF_2__hSS(this, l_className, l_functionName);
         if (jexc != 0) { return 0; }
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)));
+        jm_append_1__hO(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception));
         if (jexc != 0) { return 0; }
         jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this));
         if (jexc != 0) { return 0; }
@@ -129,7 +129,7 @@ fn long LogFormatUtil__m_getF_2__pSS(long this, long p_className, long p_functio
         if (jexc != 0) { return 0; }
         return l_stringBuffer;
 }
-fn long LogFormatUtil__m_getO_1__pO(long this, long p_exception) {
+fn long LogFormatUtil__m_getO_1__pO__xAny(long this, long p_exception) {
     long l_exception = p_exception;
         if (jt(jb(l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))))) {
             long l_stringBuffer = StringMaker__new_0();

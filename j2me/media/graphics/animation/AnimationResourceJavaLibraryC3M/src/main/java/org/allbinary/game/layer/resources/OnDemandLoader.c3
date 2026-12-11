@@ -44,7 +44,7 @@ fn long OnDemandLoader__new_3(long p_onDemandResourcesFactory, long p_gameLayerP
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long OnDemandLoader__m_init_3__pOIS(long this, long p_imageCache, long p_level, long p_loadingString) {
+fn long OnDemandLoader__m_init_3__pOIS__xImageCache_int_String(long this, long p_imageCache, long p_level, long p_loadingString) {
     long l_imageCache = p_imageCache;
     long l_level = p_level;
     long l_loadingString = p_loadingString;
@@ -64,7 +64,7 @@ fn long OnDemandLoader__m_init_3__pOIS(long this, long p_imageCache, long p_leve
         }
     return 0;
 }
-fn long OnDemandLoader__m_initAll_2__pOS(long this, long p_imageCache, long p_loadingString) {
+fn long OnDemandLoader__m_initAll_2__pOS__xImageCache_String(long this, long p_imageCache, long p_loadingString) {
     long l_imageCache = p_imageCache;
     long l_loadingString = p_loadingString;
         long l_index = 0;
@@ -72,11 +72,11 @@ fn long OnDemandLoader__m_initAll_2__pOS(long this, long p_imageCache, long p_lo
         long l_onDemandResources = 0;
         {
             long l_onDemandIndex = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-            bool jfirst_N70714 = true;
+            bool jfirst_N69194 = true;
             while (true) {
-                jfirst_N70714 = false;
+                jfirst_N69194 = false;
                 if (!jt(jb(jr_predec(&l_onDemandIndex) >= 0))) { break; }
-            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex);
+            l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex);
             if (jexc != 0) { break; }
             if (jt(jb(l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES()))) {
                 l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index);
@@ -87,7 +87,7 @@ fn long OnDemandLoader__m_initAll_2__pOS(long this, long p_imageCache, long p_lo
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long OnDemandLoader__m_initLevel_4__pOOIS(long this, long p_layerPlacementInterfaceBasicArrayListFactoryInterface, long p_imageCache, long p_level, long p_loadingString) {
+fn long OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(long this, long p_layerPlacementInterfaceBasicArrayListFactoryInterface, long p_imageCache, long p_level, long p_loadingString) {
     long l_layerPlacementInterfaceBasicArrayListFactoryInterface = p_layerPlacementInterfaceBasicArrayListFactoryInterface;
     long l_imageCache = p_imageCache;
     long l_level = p_level;
@@ -103,11 +103,11 @@ fn long OnDemandLoader__m_initLevel_4__pOOIS(long this, long p_layerPlacementInt
         long l_onDemandResources = 0;
         {
             long l_onDemandIndex = jr_alen(l_onDemandArray);
-            bool jfirst_N71338 = true;
+            bool jfirst_N69818 = true;
             while (true) {
-                jfirst_N71338 = false;
+                jfirst_N69818 = false;
                 if (!jt(jb(jr_predec(&l_onDemandIndex) >= 0))) { break; }
-            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex));
+            l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex));
             if (jexc != 0) { break; }
             if (jt(jb(l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES()))) {
                 l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index);

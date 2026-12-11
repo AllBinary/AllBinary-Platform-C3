@@ -60,7 +60,7 @@ fn long LevelHudWidget__new_3(long p_maxlevel, long p_location, long p_direction
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long LevelHudWidget__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long LevelHudWidget__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
@@ -109,13 +109,13 @@ fn long LevelHudWidget__m_isComplete_0(long this) {
         }
     return 0;
 }
-fn long LevelHudWidget__m_paint_1__pO(long this, long p_graphics) {
+fn long LevelHudWidget__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this)), LevelHudWidget__uget_levelNumberCharArray(this), 0, LevelHudWidget__uget_levelNumberTotalDigits(this), LevelHudWidget__uget_offset(this));
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long LevelHudWidget__m_paintThreed_1__pO(long this, long p_graphics) {
+fn long LevelHudWidget__m_paintThreed_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }

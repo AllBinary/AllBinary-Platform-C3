@@ -47,7 +47,7 @@ fn long HackRotationSpriteIndexedAnimation__new_4(long p_sprite, long p_image, l
 fn long HackRotationSpriteIndexedAnimation__m_getAnimationSize_0(long this) {
         return jm_getSize_0(this);
 }
-fn long HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(long this, long p_g, long p_frame, long p_x, long p_y) {
+fn long HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(long this, long p_g, long p_frame, long p_x, long p_y) {
     long l_g = p_g;
     long l_frame = p_frame;
     long l_x = p_x;
@@ -58,7 +58,7 @@ fn long HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(long this, lon
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(long this, long p_g, long p_x, long p_y) {
+fn long HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(long this, long p_g, long p_x, long p_y) {
     long l_g = p_g;
     long l_x = p_x;
     long l_y = p_y;
@@ -68,7 +68,7 @@ fn long HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(long this, long p_
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long HackRotationSpriteIndexedAnimation__m_paint_1__pO(long this, long p_g) {
+fn long HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics(long this, long p_g) {
     long l_g = p_g;
         jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g);
         if (jexc != 0) { return 0; }
@@ -96,7 +96,7 @@ fn long HackRotationSpriteIndexedAnimation__m_setFrame_1__pI(long this, long p_f
 fn long HackRotationSpriteIndexedAnimation__m_getFrame_0(long this) {
         return jm_getFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this));
 }
-fn long HackRotationSpriteIndexedAnimation__m_setSequence_1__pA(long this, long p_sequence) {
+fn long HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA(long this, long p_sequence) {
     long l_sequence = p_sequence;
     return 0;
 }

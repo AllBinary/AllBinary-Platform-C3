@@ -55,7 +55,7 @@ fn long OverlayPaintable__m_update_0(long this) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long OverlayPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long OverlayPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }

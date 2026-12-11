@@ -63,7 +63,7 @@ fn long Log__m_getThrowable_0(long this) {
 fn long Log__m_toString_0(long this) {
         long l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0());
         if (jexc != 0) { return 0; }
-        long l_clazz = jr_classNameOf(Log__uget_anyType(this));
+        long l_clazz = Object__m_getClass_0(Log__uget_anyType(this));
         if (jexc != 0) { return 0; }
         if (jt(jb(jm_getName_0(l_clazz) != 0))) {
             l_className = jm_getName_0(l_clazz);

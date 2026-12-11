@@ -76,7 +76,7 @@ fn long DiveAndDirectionalTrackingAI__new_4(long p_ownerLayerInterface, long p_a
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long DiveAndDirectionalTrackingAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
         if (jt(jm_isBeyondTarget_0(this))) {
             jm_init_0(this);
@@ -105,7 +105,7 @@ fn long DiveAndDirectionalTrackingAI__m_init_0(long this) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long DiveAndDirectionalTrackingAI__m_target_1__pO(long this, long p_allBinaryLayerManager) {
+fn long DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
         if (jt(jb(jm_size_0(DiveAndDirectionalTrackingAI__uget_list(this)) == 0))) {
             return 0;
@@ -295,19 +295,19 @@ fn long DiveAndDirectionalTrackingAI__m_isBeyondTarget_0(long this) {
         }
     return 0;
 }
-fn long DiveAndDirectionalTrackingAI__m_onEvent_1__pO(long this, long p_eventObject) {
+fn long DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject(long this, long p_eventObject) {
     long l_eventObject = p_eventObject;
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long DiveAndDirectionalTrackingAI__m_onMovement_1__pO(long this, long p_trackingEvent) {
+fn long DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent(long this, long p_trackingEvent) {
     long l_trackingEvent = p_trackingEvent;
         jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent);
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(long this, long p_destroyedEvent) {
+fn long DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent(long this, long p_destroyedEvent) {
     long l_destroyedEvent = p_destroyedEvent;
         if (jt(jb(jm_getOwnerLayerInterface_0(this) == jm_getLayerInterface_0(l_destroyedEvent)))) {
             jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this);
@@ -317,7 +317,7 @@ fn long DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(long this, long p_dest
         }
     return 0;
 }
-fn long DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO(long this, long p_lastDirection) {
+fn long DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection(long this, long p_lastDirection) {
     long l_lastDirection = p_lastDirection;
         DiveAndDirectionalTrackingAI__uset_lastDirection(this, l_lastDirection);
         long l_value = jm_getValue_0(jm_getLastDirection_0(this));

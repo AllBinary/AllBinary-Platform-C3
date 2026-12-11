@@ -49,7 +49,7 @@ fn long HighScoresCanvasLevelChangeInputProcessor__new_1(long p_highScoresCanvas
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
@@ -76,12 +76,12 @@ fn long HighScoresCanvasLevelChangeInputProcessor__m_update_0(long this) {
         if (jexc != 0) { return 0; }
         {
             long l_index = 0;
-            bool jfirst_N79925 = true;
+            bool jfirst_N86045 = true;
             while (true) {
-                if (!jfirst_N79925) {
+                if (!jfirst_N86045) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N79925 = false;
+                jfirst_N86045 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
             long l_anyType = jr_aget(jgetf_objectArray(l_list), l_index);
             if (jexc != 0) { break; }
@@ -103,7 +103,7 @@ fn long HighScoresCanvasLevelChangeInputProcessor__m_update_0(long this) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(long this, long p_graphics) {
+fn long HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }

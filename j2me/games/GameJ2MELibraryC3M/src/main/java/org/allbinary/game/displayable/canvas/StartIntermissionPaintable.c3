@@ -73,7 +73,7 @@ fn long StartIntermissionPaintable__new_4(long p_gameCanvas, long p_stringArray,
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long StartIntermissionPaintable__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
@@ -83,7 +83,7 @@ fn long StartIntermissionPaintable__m_updateMeasurement_1__pO(long this, long p_
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long StartIntermissionPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long StartIntermissionPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
@@ -98,12 +98,12 @@ fn long StartIntermissionPaintable__m_paint_1__pO(long this, long p_graphics) {
         long l_beginWidth = 0;
         {
             long l_index = ji(jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1);
-            bool jfirst_N83722 = true;
+            bool jfirst_N89828 = true;
             while (true) {
-                if (!jfirst_N83722) {
+                if (!jfirst_N89828) {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N83722 = false;
+                jfirst_N89828 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
             if (jt(StartIntermissionPaintable__uget_hasChanged(this))) {
                 jr_aset(StartIntermissionPaintable__uget_lastWidth(this), l_index, (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), jr_aget(StartIntermissionPaintable__uget_stringArray(this), l_index)), 1)));
@@ -128,12 +128,12 @@ fn long StartIntermissionPaintable__m_update_0(long this) {
         if (jexc != 0) { return 0; }
         {
             long l_index = ji(jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1);
-            bool jfirst_N84468 = true;
+            bool jfirst_N90574 = true;
             while (true) {
-                if (!jfirst_N84468) {
+                if (!jfirst_N90574) {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N84468 = false;
+                jfirst_N90574 = false;
                 if (!jt(jb(l_index >= 1))) { break; }
             jr_aset(StartIntermissionPaintable__uget_stringArray(this), l_index, StartIntermissionPaintable__uget_EMPTY_STRING(this));
             if (jexc != 0) { break; }
@@ -142,7 +142,7 @@ fn long StartIntermissionPaintable__m_update_0(long this) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long StartIntermissionPaintable__m_setBasicColorP_1__pO(long this, long p_basicColor) {
+fn long StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor(long this, long p_basicColor) {
     long l_basicColor = p_basicColor;
         StartIntermissionPaintable__uset_basicColor(this, l_basicColor);
     return 0;

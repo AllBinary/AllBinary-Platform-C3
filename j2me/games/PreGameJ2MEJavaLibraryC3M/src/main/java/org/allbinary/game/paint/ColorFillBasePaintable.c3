@@ -43,7 +43,7 @@ fn long ColorFillBasePaintable__new_1(long p_basicColor) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long ColorFillBasePaintable__m_setBasicColorP_1__pO(long this, long p_basicColor) {
+fn long ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor(long this, long p_basicColor) {
     long l_basicColor = p_basicColor;
         ColorFillBasePaintable__uset_basicColor(this, l_basicColor);
         jm_setColor_1__hI(this, jm_intValue_0(jm_getBasicColorP_0(this)));
@@ -61,7 +61,7 @@ fn long ColorFillBasePaintable__m_setColor_1__pI(long this, long p_color) {
         ColorFillBasePaintable__uset_colorP(this, l_color);
     return 0;
 }
-fn long ColorFillBasePaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long ColorFillBasePaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }

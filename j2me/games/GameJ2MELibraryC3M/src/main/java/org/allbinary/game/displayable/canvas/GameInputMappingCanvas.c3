@@ -108,7 +108,7 @@ fn long GameInputMappingCanvas__m_close_0(long this) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long GameInputMappingCanvas__m_initCommands_1__pO(long this, long p_cmdListener) {
+fn long GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener(long this, long p_cmdListener) {
     long l_cmdListener = p_cmdListener;
         jm_removeAllCommands_0(this);
         if (jexc != 0) { return 0; }
@@ -153,7 +153,7 @@ fn long GameInputMappingCanvas__m_addGameKey_2__pIZ(long this, long p_keyCode, l
     long l_keyCode = p_keyCode;
     long l_repeated = p_repeated;
         while (true) {
-            jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Raw Device Key Code: ")), Integer__s_toHexString_1__hI(l_keyCode))), this, jgetf_ADD_KEY_EVENT(GameInputMappingCanvas__uget_gameInputStrings(this)));
+            jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hU(jm_append_1__hS(StringMaker__new_0(), jr_str("Raw Device Key Code: ")), Integer__s_toHexString_1__hI(l_keyCode))), this, jgetf_ADD_KEY_EVENT(GameInputMappingCanvas__uget_gameInputStrings(this)));
             if (jexc != 0) { break; }
             long l_gameKey = jm_getInstanceForCanvas_2__hOI(GameInputMappingCanvas__uget_inputToGameKeyMapping(this), this, l_keyCode);
             if (jexc != 0) { break; }
@@ -172,7 +172,7 @@ fn long GameInputMappingCanvas__m_addGameKey_2__pIZ(long this, long p_keyCode, l
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long GameInputMappingCanvas__m_processInputMapping_2__pOO(long this, long p_gameKey, long p_input) {
+fn long GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input(long this, long p_gameKey, long p_input) {
     long l_gameKey = p_gameKey;
     long l_input = p_input;
         long l_stringBuffer = StringMaker__new_0();
@@ -196,7 +196,7 @@ fn long GameInputMappingCanvas__m_processInputMapping_2__pOO(long this, long p_g
         }
     return 0;
 }
-fn long GameInputMappingCanvas__m_setSelectedAction_1__pO(long this, long p_gameKey) {
+fn long GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey(long this, long p_gameKey) {
     long l_gameKey = p_gameKey;
         jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Selected GameKey: ")), jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))), this, jr_str("setSelectedAction"));
         if (jexc != 0) { return 0; }
@@ -208,7 +208,7 @@ fn long GameInputMappingCanvas__m_setSelectedAction_1__pO(long this, long p_game
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long GameInputMappingCanvas__m_gameActionCrud_2__pOO(long this, long p_gameKey, long p_input) {
+fn long GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input(long this, long p_gameKey, long p_input) {
     long l_gameKey = p_gameKey;
     long l_input = p_input;
         long l_stringBuffer = StringMaker__new_0();
@@ -249,7 +249,7 @@ fn long GameInputMappingCanvas__m_gameActionCrud_2__pOO(long this, long p_gameKe
         }
     return 0;
 }
-fn long GameInputMappingCanvas__m_addNewMapping_2__pOO(long this, long p_gameKey, long p_input) {
+fn long GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input(long this, long p_gameKey, long p_input) {
     long l_gameKey = p_gameKey;
     long l_input = p_input;
         long l_METHOD_NAME = jr_str("addNewMapping");
@@ -331,7 +331,7 @@ fn long GameInputMappingCanvas__m_update_0(long this) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long GameInputMappingCanvas__m_paint_1__pO(long this, long p_graphics) {
+fn long GameInputMappingCanvas__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_colorFillPaintable(this), l_graphics);
         if (jexc != 0) { return 0; }

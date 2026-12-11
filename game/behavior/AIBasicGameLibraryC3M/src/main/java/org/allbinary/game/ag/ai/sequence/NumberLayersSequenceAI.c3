@@ -43,7 +43,7 @@ fn long NumberLayersSequenceAI__new_4(long p_numberOfEnemiesLeft, long p_artific
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long NumberLayersSequenceAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
         if (jt(jb(jm_getIndex_0(this) == 0))) {
             if (jt(jb(jm_getSize_0(l_allBinaryLayerManager) < NumberLayersSequenceAI__uget_numberOfLayersLeft(this)))) {

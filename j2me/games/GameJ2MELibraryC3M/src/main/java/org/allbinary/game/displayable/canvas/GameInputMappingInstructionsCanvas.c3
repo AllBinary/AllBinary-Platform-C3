@@ -85,7 +85,7 @@ fn long GameInputMappingInstructionsCanvas__new_2(long p_commandListener, long p
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long GameInputMappingInstructionsCanvas__m_initCommands_1__pO(long this, long p_cmdListener) {
+fn long GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener(long this, long p_cmdListener) {
     long l_cmdListener = p_cmdListener;
         jm_removeAllCommands_0(this);
         if (jexc != 0) { return 0; }
@@ -95,7 +95,7 @@ fn long GameInputMappingInstructionsCanvas__m_initCommands_1__pO(long this, long
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long GameInputMappingInstructionsCanvas__m_paint_1__pO(long this, long p_graphics) {
+fn long GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }

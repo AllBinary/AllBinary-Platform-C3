@@ -57,11 +57,11 @@ fn long TestInputExample__m_strafeLeft_0(long this) {
 fn long TestInputExample__m_strafeRight_0(long this) {
     return 0;
 }
-fn long TestInputExample__m_paint_1__pO(long this, long p_graphics) {
+fn long TestInputExample__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }
-fn long TestInputExample__m_paintThreed_1__pO(long this, long p_graphics) {
+fn long TestInputExample__m_paintThreed_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }

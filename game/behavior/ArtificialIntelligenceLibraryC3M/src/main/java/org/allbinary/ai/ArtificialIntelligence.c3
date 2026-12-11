@@ -63,7 +63,7 @@ fn long ArtificialIntelligence__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long ArtificialIntelligence__m_processAI_1__pO(long this, long p_layerManager) {
+fn long ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_layerManager) {
     long l_layerManager = p_layerManager;
     return 0;
 }

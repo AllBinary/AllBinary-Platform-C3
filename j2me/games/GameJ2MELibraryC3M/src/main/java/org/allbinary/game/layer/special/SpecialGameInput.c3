@@ -54,41 +54,41 @@ fn long SpecialGameInput__m_strafeLeft_0(long this) {
 fn long SpecialGameInput__m_strafeRight_0(long this) {
     return 0;
 }
-fn long SpecialGameInput__m_fire_2__pOO(long this, long p_layerManager, long p_gameKeyEvent) {
+fn long SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(long this, long p_layerManager, long p_gameKeyEvent) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     return 0;
 }
-fn long SpecialGameInput__m_special1_2__pOO(long this, long p_layerManager, long p_gameKeyEvent) {
+fn long SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(long this, long p_layerManager, long p_gameKeyEvent) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     return 0;
 }
-fn long SpecialGameInput__m_special2_2__pOO(long this, long p_layerManager, long p_gameKeyEvent) {
+fn long SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(long this, long p_layerManager, long p_gameKeyEvent) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     return 0;
 }
-fn long SpecialGameInput__m_special3_2__pOO(long this, long p_layerManager, long p_gameKeyEvent) {
+fn long SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(long this, long p_layerManager, long p_gameKeyEvent) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     return 0;
 }
-fn long SpecialGameInput__m_special4_2__pOO(long this, long p_layerManager, long p_gameKeyEvent) {
+fn long SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(long this, long p_layerManager, long p_gameKeyEvent) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     return 0;
 }
-fn long SpecialGameInput__m_special5_2__pOO(long this, long p_layerManager, long p_gameKeyEvent) {
+fn long SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(long this, long p_layerManager, long p_gameKeyEvent) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     return 0;
 }
-fn long SpecialGameInput__m_paint_1__pO(long this, long p_graphics) {
+fn long SpecialGameInput__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }
-fn long SpecialGameInput__m_paintThreed_1__pO(long this, long p_graphics) {
+fn long SpecialGameInput__m_paintThreed_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }

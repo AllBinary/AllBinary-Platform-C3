@@ -43,7 +43,7 @@ fn long NullDisplayable__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long NullDisplayable__m_paint_1__pO(long this, long p_graphics) {
+fn long NullDisplayable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_nextRefresh_0(NullDisplayable__uget_baseGameStatistics(this));
         if (jexc != 0) { return 0; }

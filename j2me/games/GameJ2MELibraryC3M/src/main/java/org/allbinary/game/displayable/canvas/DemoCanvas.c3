@@ -172,13 +172,13 @@ fn long DemoCanvas__new_7(long p_abeClientInformation, long p_commandListener, l
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long DemoCanvas__m_onEvent_1__pO(long this, long p_eventObject) {
+fn long DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject(long this, long p_eventObject) {
     long l_eventObject = p_eventObject;
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long DemoCanvas__m_onDisplayChangeEvent_1__pO(long this, long p_displayChangeEvent) {
+fn long DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(long this, long p_displayChangeEvent) {
     long l_displayChangeEvent = p_displayChangeEvent;
         while (true) {
             jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(DemoCanvas__uget_commonLabels(this))), jm_toString_0(DemoCanvas__uget_displayInfo(this)))), this, jgetf_ON_DISPLAY_CHANGE_EVENT(DemoCanvas__uget_canvasStrings(this)));
@@ -259,7 +259,7 @@ fn long DemoCanvas__m_getCustomCommands_0(long this) {
         }
     return 0;
 }
-fn long DemoCanvas__m_initCommands_1__pO(long this, long p_cmdListener) {
+fn long DemoCanvas__m_initCommands_1__pO__xCommandListener(long this, long p_cmdListener) {
     long l_cmdListener = p_cmdListener;
         jm_removeAllCommands_0(this);
         if (jexc != 0) { return 0; }
@@ -268,12 +268,12 @@ fn long DemoCanvas__m_initCommands_1__pO(long this, long p_cmdListener) {
         long l_size = jr_alen(l_commandArray);
         {
             long l_index = 0;
-            bool jfirst_N106595 = true;
+            bool jfirst_N107163 = true;
             while (true) {
-                if (!jfirst_N106595) {
+                if (!jfirst_N107163) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N106595 = false;
+                jfirst_N107163 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
             jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index));
             if (jexc != 0) { break; }
@@ -290,11 +290,11 @@ fn long DemoCanvas__m_initPostPaint_0(long this) {
     return 0;
 }
 fn long DemoCanvas__m_mediaInit_0(long this) {
-        AllBinaryMediaManager__s_init_1__hU(EarlySoundsFactory__s_getInstance_0());
+        AllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory(EarlySoundsFactory__s_getInstance_0());
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long DemoCanvas__m_itemStateChanged_1__pO(long this, long p_item) {
+fn long DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem(long this, long p_item) {
     long l_item = p_item;
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this)), this);
         if (jexc != 0) { return 0; }
@@ -478,7 +478,7 @@ fn long DemoCanvas__m_isGameOver_0(long this) {
         if (jexc != 0) { return 0; }
         return 0;
 }
-fn long DemoCanvas__m_setLoadStateHashtable_1__pO(long this, long p_hashtable) {
+fn long DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(long this, long p_hashtable) {
     long l_hashtable = p_hashtable;
         jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jr_str("Trying to continue a demo lol - only continue a game canvas not the demo"), this, jr_str("setLoadStateHashtable"));
         if (jexc != 0) { return 0; }
@@ -498,7 +498,7 @@ fn long DemoCanvas__m_setHighScoreSubmitted_1__pZ(long this, long p_isNotUsed) {
     long l_isNotUsed = p_isNotUsed;
     return 0;
 }
-fn long DemoCanvas__m_paint_1__pO(long this, long p_graphics) {
+fn long DemoCanvas__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_paint_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics);
         if (jexc != 0) { return 0; }
@@ -516,7 +516,7 @@ fn long DemoCanvas__m_paint_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long DemoCanvas__m_paintThreed_1__pO(long this, long p_graphics) {
+fn long DemoCanvas__m_paintThreed_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_paintThreed_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics);
         if (jexc != 0) { return 0; }
@@ -896,7 +896,7 @@ fn long DemoCanvas__m_end_0(long this) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long DemoCanvas__m_setGameState_1__pO(long this, long p_gameState) {
+fn long DemoCanvas__m_setGameState_1__pO__xGameState(long this, long p_gameState) {
     long l_gameState = p_gameState;
     return 0;
 }
@@ -931,7 +931,7 @@ fn long DemoCanvas__m_isHighScoreSubmitted_0(long this) {
 fn long DemoCanvas__m_getRealHighScoresPaintable_0(long this) {
         return DemoCanvas__uget_realHighScoresPaintable(this);
 }
-fn long DemoCanvas__m_setSpecialAnimationInterface_1__pO(long this, long p_specialAnimationInterface) {
+fn long DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation(long this, long p_specialAnimationInterface) {
     long l_specialAnimationInterface = p_specialAnimationInterface;
         jm_setFrame_1__hI(l_specialAnimationInterface, 0);
         if (jexc != 0) { return 0; }
@@ -941,7 +941,7 @@ fn long DemoCanvas__m_setSpecialAnimationInterface_1__pO(long this, long p_speci
 fn long DemoCanvas__m_getSpecialAnimationInterface_0(long this) {
         return DemoCanvas__uget_specialAnimationInterface(this);
 }
-fn long DemoCanvas__m_setPaintableInterface_1__pO(long this, long p_paintableInterface) {
+fn long DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface(long this, long p_paintableInterface) {
     long l_paintableInterface = p_paintableInterface;
         DemoCanvas__uset_paintableInterface(this, l_paintableInterface);
     return 0;
@@ -949,7 +949,7 @@ fn long DemoCanvas__m_setPaintableInterface_1__pO(long this, long p_paintableInt
 fn long DemoCanvas__m_getPaintableInterface_0(long this) {
         return DemoCanvas__uget_paintableInterface(this);
 }
-fn long DemoCanvas__m_setDefaultPaintableInterface_1__pO(long this, long p_defaultPaintableInterface) {
+fn long DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable(long this, long p_defaultPaintableInterface) {
     long l_defaultPaintableInterface = p_defaultPaintableInterface;
         DemoCanvas__uset_defaultPaintableInterface(this, l_defaultPaintableInterface);
     return 0;
@@ -960,7 +960,7 @@ fn long DemoCanvas__m_getDefaultPaintableInterface_0(long this) {
 fn long DemoCanvas__m_getHighScoresFactoryInterface_0(long this) {
         return DemoCanvas__uget_highScoresFactoryInterface(this);
 }
-fn long DemoCanvas__m_setMenuInputProcessor_1__pO(long this, long p_menuInputProcessor) {
+fn long DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(long this, long p_menuInputProcessor) {
     long l_menuInputProcessor = p_menuInputProcessor;
         DemoCanvas__uset_menuInputProcessor(this, l_menuInputProcessor);
     return 0;
@@ -971,7 +971,7 @@ fn long DemoCanvas__m_getMenuInputProcessor_0(long this) {
 fn long DemoCanvas__m_getMenuForm_0(long this) {
         return DemoCanvas__uget_menuForm(this);
 }
-fn long DemoCanvas__m_setMenuForm_1__pO(long this, long p_menuForm) {
+fn long DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(long this, long p_menuForm) {
     long l_menuForm = p_menuForm;
         DemoCanvas__uset_menuForm(this, l_menuForm);
     return 0;
@@ -982,7 +982,7 @@ fn long DemoCanvas__m_isInitialized_0(long this) {
 fn long DemoCanvas__m_getOverlayPaintable_0(long this) {
         return DemoCanvas__uget_overlayPaintable(this);
 }
-fn long DemoCanvas__m_setBasicGameDemoPaintable_1__pO(long this, long p_basicGameDemoPaintable) {
+fn long DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable(long this, long p_basicGameDemoPaintable) {
     long l_basicGameDemoPaintable = p_basicGameDemoPaintable;
         DemoCanvas__uset_basicGameDemoPaintable(this, l_basicGameDemoPaintable);
     return 0;

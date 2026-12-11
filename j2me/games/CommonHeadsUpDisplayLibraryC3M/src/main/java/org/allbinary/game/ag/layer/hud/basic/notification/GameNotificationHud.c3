@@ -57,13 +57,13 @@ fn long GameNotificationHud__new_4(long p_location, long p_direction, long p_buf
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long GameNotificationHud__m_onEvent_1__pO(long this, long p_eventObject) {
+fn long GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject(long this, long p_eventObject) {
     long l_eventObject = p_eventObject;
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long GameNotificationHud__m_onGameNotificationEvent_1__pO(long this, long p_gameNotificationEvent) {
+fn long GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent(long this, long p_gameNotificationEvent) {
     long l_gameNotificationEvent = p_gameNotificationEvent;
         if (jt(jb(GameNotificationHud__uget_lastGameNotificationEvent(this) != l_gameNotificationEvent))) {
             GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent);
@@ -74,7 +74,7 @@ fn long GameNotificationHud__m_onGameNotificationEvent_1__pO(long this, long p_g
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long GameNotificationHud__m_add_4__pSOOO(long this, long p_string, long p_seconds, long p_basicColor, long p_permanent) {
+fn long GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(long this, long p_string, long p_seconds, long p_basicColor, long p_permanent) {
     long l_string = p_string;
     long l_seconds = p_seconds;
     long l_basicColor = p_basicColor;
@@ -84,7 +84,7 @@ fn long GameNotificationHud__m_add_4__pSOOO(long this, long p_string, long p_sec
 fn long GameNotificationHud__m_processTick_0(long this) {
     return 0;
 }
-fn long GameNotificationHud__m_paint_1__pO(long this, long p_graphics) {
+fn long GameNotificationHud__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }

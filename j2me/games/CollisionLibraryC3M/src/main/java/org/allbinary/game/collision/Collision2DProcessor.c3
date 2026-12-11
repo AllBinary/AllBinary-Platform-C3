@@ -24,7 +24,7 @@ fn long Collision2DProcessor__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long Collision2DProcessor__m_isCollision_2__pOO(long this, long p_myLayer, long p_myLayer2) {
+fn long Collision2DProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(long this, long p_myLayer, long p_myLayer2) {
     long l_myLayer = p_myLayer;
     long l_myLayer2 = p_myLayer2;
         if (jt(jb(jt(jb(jt(jb(jt(jb(jm_getXP_0(l_myLayer2) >= jm_getX2_0(l_myLayer))) || jt(jb(jm_getYP_0(l_myLayer2) >= jm_getY2_0(l_myLayer))))) || jt(jb(jm_getX2_0(l_myLayer2) <= jm_getXP_0(l_myLayer))))) || jt(jb(jm_getY2_0(l_myLayer2) <= jm_getYP_0(l_myLayer)))))) {

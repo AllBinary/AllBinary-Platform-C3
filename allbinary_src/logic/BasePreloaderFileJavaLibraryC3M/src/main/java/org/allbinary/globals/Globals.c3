@@ -55,7 +55,7 @@ fn long Globals__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long Globals__m_init_2__pOS(long this, long p_classLoader, long p_pathString) {
+fn long Globals__m_init_2__pOS__xClassLoader_String(long this, long p_classLoader, long p_pathString) {
     long l_classLoader = p_classLoader;
     long l_pathString = p_pathString;
         long l_commonStrings = CommonStrings__s_getInstance_0();
@@ -76,7 +76,7 @@ fn long Globals__m_init_2__pOS(long this, long p_classLoader, long p_pathString)
         if (jexc != 0) { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str(" ClassLoader: "));
         if (jexc != 0) { return 0; }
-        jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader));
+        jm_append_1__hS(l_stringBuffer, Class__m_getName_0(Object__m_getClass_0(l_classLoader)));
         if (jexc != 0) { return 0; }
         jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
         if (jexc != 0) { return 0; }

@@ -43,7 +43,7 @@ fn long NumberOnOwnGroupSequenceAI__new_4(long p_numberOnSameTeam, long p_artifi
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long NumberOnOwnGroupSequenceAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
         long l_layerInterface = jm_getOwnerLayerInterface_0(this);
         if (jexc != 0) { return 0; }

@@ -93,7 +93,7 @@ fn long HighScoresCanvas__new_6(long p_commandListener, long p_allBinaryGameLaye
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long HighScoresCanvas__m_initCommands_1__pO(long this, long p_cmdListener) {
+fn long HighScoresCanvas__m_initCommands_1__pO__xCommandListener(long this, long p_cmdListener) {
     long l_cmdListener = p_cmdListener;
         jm_removeAllCommands_0(this);
         if (jexc != 0) { return 0; }
@@ -117,7 +117,7 @@ fn long HighScoresCanvas__m_close_0(long this) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long HighScoresCanvas__m_paint_1__pO(long this, long p_graphics) {
+fn long HighScoresCanvas__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_colorFillPaintable(this), l_graphics);
         if (jexc != 0) { return 0; }
@@ -150,7 +150,7 @@ fn long HighScoresCanvas__m_executeUpdate_0(long this) {
 fn long HighScoresCanvas__m_getHighScoresPaintable_0(long this) {
         return HighScoresCanvas__uget_highScoresPaintable(this);
 }
-fn long HighScoresCanvas__m_setHighScoresArray_1__pA(long this, long p_highScoresArray) {
+fn long HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA(long this, long p_highScoresArray) {
     long l_highScoresArray = p_highScoresArray;
         while (true) {
             if (jt(jb(l_highScoresArray != 0))) {
@@ -160,7 +160,7 @@ fn long HighScoresCanvas__m_setHighScoresArray_1__pA(long this, long p_highScore
                 jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jgetf_START(HighScoresCanvas__uget_commonStrings(this)), this, jr_str("setHighScoresArray"));
                 if (jexc != 0) { break; }
             }
-            jm_setHighScoresArray_1__hA(HighScoresCanvas__uget_highScoresHelper(this), l_highScoresArray);
+            jm_setHighScoresArray_1__hA__xHighScoresA(HighScoresCanvas__uget_highScoresHelper(this), l_highScoresArray);
             if (jexc != 0) { break; }
             jm_updateCommand_1__hO(this, HighScoresCanvas__uget_currentCommand(this));
             if (jexc != 0) { break; }
@@ -177,7 +177,7 @@ fn long HighScoresCanvas__m_setHighScoresArray_1__pA(long this, long p_highScore
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long HighScoresCanvas__m_updateCommand_1__pO(long this, long p_command) {
+fn long HighScoresCanvas__m_updateCommand_1__pO__xCommand(long this, long p_command) {
     long l_command = p_command;
         jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this))), jm_toString_1__hO__xCommand(HighScoresCanvas__uget_stringUtil(this), l_command))), this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this)));
         if (jexc != 0) { return 0; }
@@ -196,7 +196,7 @@ fn long HighScoresCanvas__m_updateCommand_1__pO(long this, long p_command) {
                 jm_setHighScores_1__hO(jm_getHighScoresPaintable_0(this), jr_aget(l_highScoresArray, l_index));
                 if (jexc != 0) { return 0; }
             } else {
-                jm_setHighScores_1__hU(jm_getHighScoresPaintable_0(this), NullHighScoresSingletonFactory__s_getInstance_0());
+                jm_setHighScores_1__hU__xHighScores(jm_getHighScoresPaintable_0(this), NullHighScoresSingletonFactory__s_getInstance_0());
                 if (jexc != 0) { return 0; }
             }
             if (jt(jb(l_index != l_nextIndex))) {
@@ -222,7 +222,7 @@ fn long HighScoresCanvas__m_updateCommand_1__pO(long this, long p_command) {
 fn long HighScoresCanvas__m_getGameInfo_0(long this) {
         return HighScoresCanvas__uget_gameInfo(this);
 }
-fn long HighScoresCanvas__m_setPaintable_1__pO(long this, long p_paintable) {
+fn long HighScoresCanvas__m_setPaintable_1__pO__xPaintable(long this, long p_paintable) {
     long l_paintable = p_paintable;
         HighScoresCanvas__uset_paintable(this, l_paintable);
         jm_onChangeRepaint_1__hO(HighScoresCanvas__uget_repaintBehavior(this), this);

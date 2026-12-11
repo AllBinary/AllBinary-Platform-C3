@@ -107,7 +107,7 @@ fn long GameCommandCanvas__new_4(long p_cmdListener, long p_name, long p_backgro
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long GameCommandCanvas__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         while (true) {
             long l_font = jm_getFont_0(l_graphics);
@@ -135,20 +135,20 @@ fn long GameCommandCanvas__m_updateMeasurement_1__pO(long this, long p_graphics)
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long GameCommandCanvas__m_onEvent_1__pO(long this, long p_eventObject) {
+fn long GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject(long this, long p_eventObject) {
     long l_eventObject = p_eventObject;
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long GameCommandCanvas__m_onDisplayChangeEvent_1__pO(long this, long p_displayChangeEvent) {
+fn long GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(long this, long p_displayChangeEvent) {
     long l_displayChangeEvent = p_displayChangeEvent;
         jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jm_toString_0(DisplayInfoSingleton__s_getInstance_0()))), this, jgetf_ON_DISPLAY_CHANGE_EVENT(GameCommandCanvas__uget_canvasStrings(this)));
         if (jexc != 0) { return 0; }
         GameCommandCanvas__uset_myFontProcessor(this, GameCommandCanvas__uget_updateMyFontProcessor(this));
     return 0;
 }
-fn long GameCommandCanvas__m_initCommands_1__pO(long this, long p_cmdListener) {
+fn long GameCommandCanvas__m_initCommands_1__pO__xCommandListener(long this, long p_cmdListener) {
     long l_cmdListener = p_cmdListener;
         jm_removeAllCommands_0(this);
         if (jexc != 0) { return 0; }
@@ -321,7 +321,7 @@ fn long GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(long this, long p_keyCod
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long GameCommandCanvas__m_paint_1__pO(long this, long p_graphics) {
+fn long GameCommandCanvas__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_process_1__hO__xGraphics(GameCommandCanvas__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
@@ -331,7 +331,7 @@ fn long GameCommandCanvas__m_paint_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long GameCommandCanvas__m_setMenuInputProcessor_1__pO(long this, long p_menuInputProcessor) {
+fn long GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(long this, long p_menuInputProcessor) {
     long l_menuInputProcessor = p_menuInputProcessor;
         GameCommandCanvas__uset_menuInputProcessor(this, l_menuInputProcessor);
     return 0;

@@ -40,7 +40,7 @@ fn long ProgressPaintable__new_1(long p_progressCanvas) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long ProgressPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long ProgressPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_paint2_1__hO__xGraphics(ProgressPaintable__uget_progressCanvas(this), l_graphics);
         if (jexc != 0) { return 0; }

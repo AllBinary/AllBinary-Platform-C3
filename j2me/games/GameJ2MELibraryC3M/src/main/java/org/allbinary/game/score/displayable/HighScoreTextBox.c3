@@ -65,7 +65,7 @@ fn long HighScoreTextBox__new_9(long p_highScoresFactoryInterface, long p_highSc
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long HighScoreTextBox__m_initCommands_1__pO(long this, long p_cmdListener) {
+fn long HighScoreTextBox__m_initCommands_1__pO__xCommandListener(long this, long p_cmdListener) {
     long l_cmdListener = p_cmdListener;
         jm_removeAllCommands_0(this);
         if (jexc != 0) { return 0; }
@@ -118,7 +118,7 @@ fn long HighScoreTextBox__m_update_0(long this) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long HighScoreTextBox__m_paint_1__pO(long this, long p_graphics) {
+fn long HighScoreTextBox__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics);
         if (jexc != 0) { return 0; }

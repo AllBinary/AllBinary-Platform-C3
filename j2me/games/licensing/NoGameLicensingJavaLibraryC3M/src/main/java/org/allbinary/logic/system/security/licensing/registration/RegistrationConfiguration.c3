@@ -64,7 +64,7 @@ fn long RegistrationConfiguration__m_write_0(long this) {
     return 0;
 }
 fn long RegistrationConfiguration__m_toString_0(long this) {
-        return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str("Registration Code: ")), jr_strOf(jm_getRegistrationCode_0(this))));
+        return jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_str("Registration Code: ")), jm_getRegistrationCode_0(this)));
 }
 fn long RegistrationConfiguration__m_setRegistrationCode_1__pS(long this, long p_registrationCode) {
     long l_registrationCode = p_registrationCode;

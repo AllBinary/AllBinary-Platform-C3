@@ -76,7 +76,7 @@ fn long PlayerGameNotificationHud__new_4(long p_location, long p_direction, long
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long PlayerGameNotificationHud__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         while (true) {
             GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
@@ -115,7 +115,7 @@ fn long PlayerGameNotificationHud__m_getPoint_2__pII(long this, long p_x, long p
         if (jexc != 0) { return 0; }
         return PlayerGameNotificationHud__uget_point(this);
 }
-fn long PlayerGameNotificationHud__m_add_4__pSOOO(long this, long p_string, long p_seconds, long p_basicColor, long p_permanent) {
+fn long PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(long this, long p_string, long p_seconds, long p_basicColor, long p_permanent) {
     long l_string = p_string;
     long l_seconds = p_seconds;
     long l_basicColor = p_basicColor;
@@ -216,7 +216,7 @@ fn long PlayerGameNotificationHud__m_clear_0(long this) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long PlayerGameNotificationHud__m_paint_1__pO(long this, long p_graphics) {
+fn long PlayerGameNotificationHud__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }

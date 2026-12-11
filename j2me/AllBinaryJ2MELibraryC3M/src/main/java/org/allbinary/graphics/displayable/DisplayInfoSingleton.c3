@@ -111,12 +111,12 @@ fn long DisplayInfoSingleton__init_0(long this) {
         long l_size = jr_alen(DisplayInfoSingleton__uget_last(this));
         {
             long l_index = 0;
-            bool jfirst_N78942 = true;
+            bool jfirst_N73271 = true;
             while (true) {
-                if (!jfirst_N78942) {
+                if (!jfirst_N73271) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N78942 = false;
+                jfirst_N73271 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
             jr_aset(DisplayInfoSingleton__uget_last(this), l_index, 0);
             if (jexc != 0) { break; }
@@ -324,7 +324,7 @@ fn long DisplayInfoSingleton__m_processForced_0(long this) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long DisplayInfoSingleton__m_update_2__pOS(long this, long p_displayable, long p_reason) {
+fn long DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(long this, long p_displayable, long p_reason) {
     long l_displayable = p_displayable;
     long l_reason = p_reason;
         long l_aLastWidth = jm_getWidth_0(l_displayable);
@@ -427,7 +427,7 @@ fn long DisplayInfoSingleton__m_toString_0(long this) {
         if (jexc != 0) { return 0; }
         return jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
 }
-fn long DisplayInfoSingleton__m_toStringAppend_1__pO(long this, long p_stringBuffer) {
+fn long DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(long this, long p_stringBuffer) {
     long l_stringBuffer = p_stringBuffer;
         jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this));
         if (jexc != 0) { return 0; }
@@ -479,7 +479,7 @@ fn long DisplayInfoSingleton__m_toStringAppend_1__pO(long this, long p_stringBuf
         if (jexc != 0) { return 0; }
         jm_append_1__hS(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this)));
         if (jexc != 0) { return 0; }
-        jm_append_1(l_stringBuffer, jr_strOf((jt(jm_isPortrait_0(this)) ? (long)(DisplayInfoSingleton__uget_PORTRAIT(this)) : (long)(DisplayInfoSingleton__uget_LANDSCAPE(this)))));
+        jm_append_1__hO(l_stringBuffer, (jt(jm_isPortrait_0(this)) ? (long)(DisplayInfoSingleton__uget_PORTRAIT(this)) : (long)(DisplayInfoSingleton__uget_LANDSCAPE(this))));
         if (jexc != 0) { return 0; }
         return jm_toString_0(l_stringBuffer);
 }
@@ -526,7 +526,7 @@ fn long DisplayInfoSingleton__m_setCustom_2__pII(long this, long p_width, long p
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long DisplayInfoSingleton__m_setScalableListener_1__pO(long this, long p_scalableListener) {
+fn long DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable(long this, long p_scalableListener) {
     long l_scalableListener = p_scalableListener;
         DisplayInfoSingleton__uset_scalableListener(this, l_scalableListener);
     return 0;

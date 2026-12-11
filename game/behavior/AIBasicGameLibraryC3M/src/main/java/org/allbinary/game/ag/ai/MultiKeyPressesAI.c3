@@ -47,7 +47,7 @@ fn long MultiKeyPressesAI__new_3(long p_hashtable, long p_ownerLayerInterface, l
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long MultiKeyPressesAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
     return 0;
 }
@@ -59,12 +59,12 @@ fn long MultiKeyPressesAI__m_update_0(long this) {
         if (jt(jm_isOn_0(this))) {
             {
                 long l_index = 0;
-                bool jfirst_N71785 = true;
+                bool jfirst_N73026 = true;
                 while (true) {
-                    if (!jfirst_N71785) {
+                    if (!jfirst_N73026) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71785 = false;
+                    jfirst_N73026 = false;
                     if (!jt(jb(l_index < l_size))) { break; }
                 long l_key = jm_intValue_0(jr_aget(l_keys, l_index));
                 if (jexc != 0) { break; }
@@ -78,12 +78,12 @@ fn long MultiKeyPressesAI__m_update_0(long this) {
         } else {
             {
                 long l_index = 0;
-                bool jfirst_N71564 = true;
+                bool jfirst_N72805 = true;
                 while (true) {
-                    if (!jfirst_N71564) {
+                    if (!jfirst_N72805) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71564 = false;
+                    jfirst_N72805 = false;
                     if (!jt(jb(l_index < l_size))) { break; }
                 long l_key = jm_intValue_0(jr_aget(l_keys, l_index));
                 if (jexc != 0) { break; }

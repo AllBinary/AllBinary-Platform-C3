@@ -51,7 +51,7 @@ fn long BasicProjectileWeaponPart__new_6(long p_animationInterface, long p_sourc
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long BasicProjectileWeaponPart__m_processScore_5__pOIIOO(long this, long p_allbinaryLayerManager, long p_angle, long p_otherAngle, long p_weaponProperties, long p_scoreableInterface) {
+fn long BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(long this, long p_allbinaryLayerManager, long p_angle, long p_otherAngle, long p_weaponProperties, long p_scoreableInterface) {
     long l_allbinaryLayerManager = p_allbinaryLayerManager;
     long l_angle = p_angle;
     long l_otherAngle = p_otherAngle;
@@ -59,7 +59,7 @@ fn long BasicProjectileWeaponPart__m_processScore_5__pOIIOO(long this, long p_al
     long l_scoreableInterface = p_scoreableInterface;
         long l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getY_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getZ_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
         if (jexc != 0) { return 0; }
-        jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+        jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
         if (jexc != 0) { return 0; }
     return 0;
 }

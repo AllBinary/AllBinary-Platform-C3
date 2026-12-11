@@ -38,7 +38,7 @@ fn long SourceCollisionHelper__new_1(long p_layerInterface) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long SourceCollisionHelper__m_isCollidable_1__pO(long this, long p_layerInterface) {
+fn long SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(long this, long p_layerInterface) {
     long l_layerInterface = p_layerInterface;
         if (jt(jb(SourceCollisionHelper__uget_sourceLayerInterface(this) != l_layerInterface))) {
             return 1;

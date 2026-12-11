@@ -55,7 +55,7 @@ fn long ImageCreationUtil__new_0() {
 fn long ImageCreationUtil__m_createImageWH_2__pII(long this, long p_width, long p_height) {
     long l_width = p_width;
     long l_height = p_height;
-        long l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), l_width, l_height);
+        long l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), Class__m_getName_0(Object__m_getClass_0(this)), l_width, l_height);
         if (jexc != 0) { return 0; }
         return l_image;
 }
@@ -64,7 +64,7 @@ fn long ImageCreationUtil__m_createImage_4__pIIDD(long this, long p_width, long 
     long l_height = p_height;
     long l_maxScaleX = p_maxScaleX;
     long l_maxScaleY = p_maxScaleY;
-        long l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), ji(jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX))))) + 1), ji(jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY))))) + 1));
+        long l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), Class__m_getName_0(Object__m_getClass_0(this)), ji(jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX))))) + 1), ji(jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY))))) + 1));
         if (jexc != 0) { return 0; }
         return l_image;
 }

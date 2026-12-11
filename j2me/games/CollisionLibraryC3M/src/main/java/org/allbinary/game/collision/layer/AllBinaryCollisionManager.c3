@@ -52,7 +52,7 @@ fn long AllBinaryCollisionManager__s_getInstance_0() {
     AllBinaryCollisionManager__clinit();
         return AllBinaryCollisionManager__sget_allBinaryCollisionManager();
 }
-fn long AllBinaryCollisionManager__m_process_3__pOOI(long this, long p_layerManager, long p_collidableInterfaceCompositeInterface, long p_startIndex) {
+fn long AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int(long this, long p_layerManager, long p_collidableInterfaceCompositeInterface, long p_startIndex) {
     long l_layerManager = p_layerManager;
     long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
     long l_startIndex = p_startIndex;
@@ -60,12 +60,12 @@ fn long AllBinaryCollisionManager__m_process_3__pOOI(long this, long p_layerMana
         if (jexc != 0) { return 0; }
         {
             long l_index = ji(l_startIndex + 1);
-            bool jfirst_N69963 = true;
+            bool jfirst_N71909 = true;
             while (true) {
-                if (!jfirst_N69963) {
+                if (!jfirst_N71909) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69963 = false;
+                jfirst_N71909 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
             long l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(l_layerManager, l_index);
             if (jexc != 0) { break; }
@@ -76,7 +76,7 @@ fn long AllBinaryCollisionManager__m_process_3__pOOI(long this, long p_layerMana
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long AllBinaryCollisionManager__m_collide_3__pOOO(long this, long p_layerManager, long p_collidableInterfaceCompositeInterface, long p_collidableInterfaceCompositeInterface2) {
+fn long AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(long this, long p_layerManager, long p_collidableInterfaceCompositeInterface, long p_collidableInterfaceCompositeInterface2) {
     long l_layerManager = p_layerManager;
     long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
     long l_collidableInterfaceCompositeInterface2 = p_collidableInterfaceCompositeInterface2;

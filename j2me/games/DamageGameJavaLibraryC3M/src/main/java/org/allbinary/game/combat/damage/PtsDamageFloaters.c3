@@ -60,12 +60,12 @@ fn long PtsDamageFloaters__init_1(long this, long p_layerInterface) {
         if (jexc != 0) { return 0; }
         {
             long l_index = ji(jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1);
-            bool jfirst_N70656 = true;
+            bool jfirst_N72779 = true;
             while (true) {
-                if (!jfirst_N70656) {
+                if (!jfirst_N72779) {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N70656 = false;
+                jfirst_N72779 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
             jr_aset(PtsDamageFloaters__uget_lastDamageString(this), l_index, l_CHAR_ARRAY);
             if (jexc != 0) { break; }
@@ -95,7 +95,7 @@ fn long PtsDamageFloaters__m_add_1__pI(long this, long p_damage) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long PtsDamageFloaters__m_paint_1__pO(long this, long p_graphics) {
+fn long PtsDamageFloaters__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_viewPosition = jm_getViewPosition_0(PtsDamageFloaters__uget_layerInterface(this));
         if (jexc != 0) { return 0; }
@@ -105,12 +105,12 @@ fn long PtsDamageFloaters__m_paint_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
         {
             long l_index = ji(jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1);
-            bool jfirst_N71316 = true;
+            bool jfirst_N73439 = true;
             while (true) {
-                if (!jfirst_N71316) {
+                if (!jfirst_N73439) {
                     l_index = ji(l_index - 1);
                 }
-                jfirst_N71316 = false;
+                jfirst_N73439 = false;
                 if (!jt(jb(l_index >= 0))) { break; }
             if (jt(jb(jr_aget(PtsDamageFloaters__uget_lastDamage(this), l_index) != 0))) {
                 long l_delta = ji(10 * (ji(l_index + 2)));

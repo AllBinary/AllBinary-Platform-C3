@@ -63,7 +63,7 @@ fn long TimeHudWidget__new_5(long p_location, long p_direction, long p_bufferZon
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long TimeHudWidget__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long TimeHudWidget__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
@@ -92,7 +92,7 @@ fn long TimeHudWidget__m_set_0(long this) {
 fn long TimeHudWidget__m_getTimer_0(long this) {
         return TimeHudWidget__uget_timer(this);
 }
-fn long TimeHudWidget__m_paint_1__pO(long this, long p_graphics) {
+fn long TimeHudWidget__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(this), 0, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(this)), TimeHudWidget__uget_string(this), 0, TimeHudWidget__uget_totalDigits(this), TimeHudWidget__uget_offset(this));
         if (jexc != 0) { return 0; }

@@ -71,12 +71,12 @@ fn long HealthHudWidget__m_update_0(long this) {
         if (jt(jb(HealthHudWidget__uget_xArray(this) != 0))) {
             {
                 long l_index = 0;
-                bool jfirst_N70183 = true;
+                bool jfirst_N69620 = true;
                 while (true) {
-                    if (!jfirst_N70183) {
+                    if (!jfirst_N69620) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N70183 = false;
+                    jfirst_N69620 = false;
                     if (!jt(jb(l_index < jr_alen(HealthHudWidget__uget_xArray(this))))) { break; }
                 jr_aset(HealthHudWidget__uget_xArray(this), l_index, ji(jm_getX_0(this) + (ji(l_index * 16))));
                 if (jexc != 0) { break; }
@@ -110,18 +110,18 @@ fn long HealthHudWidget__m_onHealthChange_0(long this) {
         }
     return 0;
 }
-fn long HealthHudWidget__m_paint_1__pO(long this, long p_graphics) {
+fn long HealthHudWidget__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
         {
             long l_index = 0;
-            bool jfirst_N71174 = true;
+            bool jfirst_N70611 = true;
             while (true) {
-                if (!jfirst_N71174) {
+                if (!jfirst_N70611) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71174 = false;
+                jfirst_N70611 = false;
                 if (!jt(jb(l_index < HealthHudWidget__uget_max(this)))) { break; }
             if (jt(jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this))))) {
                 jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
@@ -132,7 +132,7 @@ fn long HealthHudWidget__m_paint_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long HealthHudWidget__m_paintThreed_1__pO(long this, long p_graphics) {
+fn long HealthHudWidget__m_paintThreed_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }

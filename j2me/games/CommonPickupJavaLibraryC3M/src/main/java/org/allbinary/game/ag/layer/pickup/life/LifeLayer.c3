@@ -37,11 +37,11 @@ fn long LifeLayer__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long LifeLayer__m_paint_1__pO(long this, long p_graphics) {
+fn long LifeLayer__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }
-fn long LifeLayer__m_visit_1__pO(long this, long p_lifeInterface) {
+fn long LifeLayer__m_visit_1__pO__xLife(long this, long p_lifeInterface) {
     long l_lifeInterface = p_lifeInterface;
         jm_add_1__hI(l_lifeInterface, jr_i16(1));
         if (jexc != 0) { return 0; }

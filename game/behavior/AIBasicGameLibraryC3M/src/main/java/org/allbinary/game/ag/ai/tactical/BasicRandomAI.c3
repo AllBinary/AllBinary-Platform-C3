@@ -50,7 +50,7 @@ fn long BasicRandomAI__new_4(long p_ownerLayerInterface, long p_gameInput, long 
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long BasicRandomAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
         if (jt(jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())))) {
             BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1__hI(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this))));
@@ -70,12 +70,12 @@ fn long BasicRandomAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager
                 long l_likelyhoodIntegerKeyArray = 0;
                 {
                     long l_index = 0;
-                    bool jfirst_N78216 = true;
+                    bool jfirst_N83451 = true;
                     while (true) {
-                        if (!jfirst_N78216) {
+                        if (!jfirst_N83451) {
                             l_index = ji(l_index + 1);
                         }
-                        jfirst_N78216 = false;
+                        jfirst_N83451 = false;
                         if (!jt(jb(l_index < l_size))) { break; }
                     long l_key = jr_aget(BasicRandomAI__uget_keyArray(this), l_index);
                     if (jexc != 0) { break; }

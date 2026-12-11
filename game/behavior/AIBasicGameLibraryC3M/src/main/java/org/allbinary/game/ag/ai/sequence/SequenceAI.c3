@@ -52,7 +52,7 @@ fn long SequenceAI__new_3(long p_artificialIntelligenceInterfaceArray, long p_ow
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long SequenceAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
         jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager);
         if (jexc != 0) { return 0; }

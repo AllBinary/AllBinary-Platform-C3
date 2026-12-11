@@ -40,7 +40,7 @@ fn long EndGamePaintable__new_1(long p_gameCanvas) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long EndGamePaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long EndGamePaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_paintGameOver_1__hO__xGraphics(EndGamePaintable__uget_gameCanvas(this), l_graphics);
         if (jexc != 0) { return 0; }

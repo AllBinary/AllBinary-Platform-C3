@@ -70,7 +70,7 @@ fn long BasicPopupMenuPaintable__new_3(long p_rectangle, long p_backgroundBasicC
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long BasicPopupMenuPaintable__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
@@ -111,7 +111,7 @@ fn long BasicPopupMenuPaintable__m_updateMeasurement_1__pO(long this, long p_gra
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long BasicPopupMenuPaintable__m_init_1__pO(long this, long p_rectangle) {
+fn long BasicPopupMenuPaintable__m_init_1__pO__xRectangle(long this, long p_rectangle) {
     long l_rectangle = p_rectangle;
         BasicPopupMenuPaintable__uset_rectangle(this, l_rectangle);
         long l_width = jm_getWidth_0(BasicPopupMenuPaintable__uget_rectangle(this));
@@ -128,7 +128,7 @@ fn long BasicPopupMenuPaintable__m_init_1__pO(long this, long p_rectangle) {
         }
     return 0;
 }
-fn long BasicPopupMenuPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long BasicPopupMenuPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }

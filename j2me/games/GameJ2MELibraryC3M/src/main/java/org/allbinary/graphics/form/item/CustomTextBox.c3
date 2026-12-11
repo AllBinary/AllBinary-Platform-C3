@@ -121,7 +121,7 @@ fn long CustomTextBox__m_keyReleasedByDevice_2__pII(long this, long p_keyCode, l
     long l_deviceId = p_deviceId;
     return 0;
 }
-fn long CustomTextBox__m_paint_1__pO(long this, long p_graphics) {
+fn long CustomTextBox__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_setColor_1__hU(l_graphics, CustomTextBox__uget_backgroundColor(this));
         if (jexc != 0) { return 0; }
@@ -139,7 +139,7 @@ fn long CustomTextBox__m_paint_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long CustomTextBox__m_paintXY_3__pOII(long this, long p_graphics, long p_x, long p_y) {
+fn long CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int(long this, long p_graphics, long p_x, long p_y) {
     long l_graphics = p_graphics;
     long l_x = p_x;
     long l_y = p_y;

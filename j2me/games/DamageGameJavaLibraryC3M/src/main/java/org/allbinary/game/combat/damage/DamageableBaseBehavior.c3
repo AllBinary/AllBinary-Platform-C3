@@ -52,7 +52,7 @@ fn long DamageableBaseBehavior__s_getInstance_0() {
         return DamageableBaseBehavior__sget_instance();
 }
 fn long DamageableBaseBehavior__m_getName_0(long this) {
-        return jr_classNameOf(this);
+        return Class__m_getName_0(Object__m_getClass_0(this));
 }
 fn long DamageableBaseBehavior__m_damage_2__pII(long this, long p_damage, long p_damageType) {
     long l_damage = p_damage;

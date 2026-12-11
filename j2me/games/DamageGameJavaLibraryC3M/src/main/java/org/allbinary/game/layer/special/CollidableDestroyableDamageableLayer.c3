@@ -103,7 +103,7 @@ fn long CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(long thi
         CollidableDestroyableDamageableLayer__uset_initZ(this, l_z);
     return 0;
 }
-fn long CollidableDestroyableDamageableLayer__m_paint_1__pO(long this, long p_graphics) {
+fn long CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics);
         if (jexc != 0) { return 0; }
@@ -130,12 +130,12 @@ fn long CollidableDestroyableDamageableLayer__m_isDestroyed_0(long this) {
 fn long CollidableDestroyableDamageableLayer__m_getGroupInterface_0(long this) {
         return CollidableDestroyableDamageableLayer__uget_groupInterface(this);
 }
-fn long CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA(long this, long p_teamInterface) {
+fn long CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA(long this, long p_teamInterface) {
     long l_teamInterface = p_teamInterface;
         CollidableDestroyableDamageableLayer__uset_groupInterface(this, l_teamInterface);
     return 0;
 }
-fn long CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO(long this, long p_allBinaryGameLayerManager) {
+fn long CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(long this, long p_allBinaryGameLayerManager) {
     long l_allBinaryGameLayerManager = p_allBinaryGameLayerManager;
         CollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager);
         if (jt(jb(CollidableDestroyableDamageableLayer__uget_allBinaryGameLayerManagerP(this) == 0))) {
@@ -182,32 +182,32 @@ fn long CollidableDestroyableDamageableLayer__m_strafeLeft_0(long this) {
 fn long CollidableDestroyableDamageableLayer__m_strafeRight_0(long this) {
     return 0;
 }
-fn long CollidableDestroyableDamageableLayer__m_fire_2__pOO(long this, long p_layerManager, long p_gameKeyEvent) {
+fn long CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(long this, long p_layerManager, long p_gameKeyEvent) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     return 0;
 }
-fn long CollidableDestroyableDamageableLayer__m_special1_2__pOO(long this, long p_layerManager, long p_gameKeyEvent) {
+fn long CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(long this, long p_layerManager, long p_gameKeyEvent) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     return 0;
 }
-fn long CollidableDestroyableDamageableLayer__m_special2_2__pOO(long this, long p_layerManager, long p_gameKeyEvent) {
+fn long CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(long this, long p_layerManager, long p_gameKeyEvent) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     return 0;
 }
-fn long CollidableDestroyableDamageableLayer__m_special3_2__pOO(long this, long p_layerManager, long p_gameKeyEvent) {
+fn long CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(long this, long p_layerManager, long p_gameKeyEvent) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     return 0;
 }
-fn long CollidableDestroyableDamageableLayer__m_special4_2__pOO(long this, long p_layerManager, long p_gameKeyEvent) {
+fn long CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(long this, long p_layerManager, long p_gameKeyEvent) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     return 0;
 }
-fn long CollidableDestroyableDamageableLayer__m_special5_2__pOO(long this, long p_layerManager, long p_gameKeyEvent) {
+fn long CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(long this, long p_layerManager, long p_gameKeyEvent) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     return 0;
@@ -228,35 +228,35 @@ fn long CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI(long this, long
     long l_xAnalogValue = p_xAnalogValue;
     return 0;
 }
-fn long CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI(long this, long p_layerManager, long p_gameKeyEvent, long p_xAnalogValue) {
+fn long CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(long this, long p_layerManager, long p_gameKeyEvent, long p_xAnalogValue) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     long l_xAnalogValue = p_xAnalogValue;
     return 0;
 }
-fn long CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI(long this, long p_layerManager, long p_gameKeyEvent, long p_xAnalogValue) {
+fn long CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(long this, long p_layerManager, long p_gameKeyEvent, long p_xAnalogValue) {
     long l_layerManager = p_layerManager;
     long l_gameKeyEvent = p_gameKeyEvent;
     long l_xAnalogValue = p_xAnalogValue;
     return 0;
 }
-fn long CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO(long this, long p_destroyedEvent) {
+fn long CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent(long this, long p_destroyedEvent) {
     long l_destroyedEvent = p_destroyedEvent;
     return 0;
 }
 fn long CollidableDestroyableDamageableLayer__m_getPickupBehavior_0(long this) {
         return CollidableDestroyableDamageableLayer__uget_pickupBehavior(this);
 }
-fn long CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO(long this, long p_pickupBehavior) {
+fn long CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior(long this, long p_pickupBehavior) {
     long l_pickupBehavior = p_pickupBehavior;
         CollidableDestroyableDamageableLayer__uset_pickupBehavior(this, l_pickupBehavior);
     return 0;
 }
-fn long CollidableDestroyableDamageableLayer__m_addPart_1__pO(long this, long p_pickedUpLayerInterfaceFactoryInterface) {
+fn long CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface(long this, long p_pickedUpLayerInterfaceFactoryInterface) {
     long l_pickedUpLayerInterfaceFactoryInterface = p_pickedUpLayerInterfaceFactoryInterface;
     return 0;
 }
-fn long CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(long this, long p_partInterfaceArray) {
+fn long CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA(long this, long p_partInterfaceArray) {
     long l_partInterfaceArray = p_partInterfaceArray;
         CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP(this, l_partInterfaceArray);
     return 0;
@@ -264,7 +264,7 @@ fn long CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(long
 fn long CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0(long this) {
         return CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP(this);
 }
-fn long CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(long this, long p_stringBuffer) {
+fn long CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker(long this, long p_stringBuffer) {
     long l_stringBuffer = p_stringBuffer;
         long l_commonSeps = CommonSeps__s_getInstance_0();
         if (jexc != 0) { return 0; }
@@ -279,12 +279,12 @@ fn long CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(long this, 
         long l_size = jr_alen(l_groupInterfaceArray);
         {
             long l_index = 0;
-            bool jfirst_N81261 = true;
+            bool jfirst_N90887 = true;
             while (true) {
-                if (!jfirst_N81261) {
+                if (!jfirst_N90887) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N81261 = false;
+                jfirst_N90887 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
             jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(l_groupInterfaceArray, l_index)));
             if (jexc != 0) { break; }

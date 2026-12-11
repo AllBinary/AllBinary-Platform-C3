@@ -45,7 +45,7 @@ fn long BasicInputMappingHelpPaintable__new_2(long p_gameInputMappingArray, long
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long BasicInputMappingHelpPaintable__m_update_2__pOO(long this, long p_selectedGameKey, long p_selectedInput) {
+fn long BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(long this, long p_selectedGameKey, long p_selectedInput) {
     long l_selectedGameKey = p_selectedGameKey;
     long l_selectedInput = p_selectedInput;
         long l_gameKeyMapping = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0());
@@ -61,12 +61,12 @@ fn long BasicInputMappingHelpPaintable__m_update_2__pOO(long this, long p_select
         long l_list = 0;
         {
             long l_index = 0;
-            bool jfirst_N69665 = true;
+            bool jfirst_N69295 = true;
             while (true) {
-                if (!jfirst_N69665) {
+                if (!jfirst_N69295) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N69665 = false;
+                jfirst_N69295 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
             l_gameInputMapping = jr_aget(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index);
             if (jexc != 0) { break; }
@@ -76,16 +76,16 @@ fn long BasicInputMappingHelpPaintable__m_update_2__pOO(long this, long p_select
             if (jexc != 0) { break; }
             jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
             if (jexc != 0) { break; }
-            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))));
+            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(this, l_list))));
             if (jexc != 0) { break; }
             }
         }
         if (jexc != 0) { return 0; }
-        HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo);
+        HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo);
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long BasicInputMappingHelpPaintable__m_get_1__pO(long this, long p_keyList) {
+fn long BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(long this, long p_keyList) {
     long l_keyList = p_keyList;
         long l_commonSeps = CommonSeps__s_getInstance_0();
         if (jexc != 0) { return 0; }
@@ -97,12 +97,12 @@ fn long BasicInputMappingHelpPaintable__m_get_1__pO(long this, long p_keyList) {
         if (jexc != 0) { return 0; }
         {
             long l_index = 0;
-            bool jfirst_N70340 = true;
+            bool jfirst_N69970 = true;
             while (true) {
-                if (!jfirst_N70340) {
+                if (!jfirst_N69970) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N70340 = false;
+                jfirst_N69970 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
             l_key = jr_aget(jgetf_objectArray(l_keyList), l_index);
             if (jexc != 0) { break; }

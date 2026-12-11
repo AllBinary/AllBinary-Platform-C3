@@ -37,7 +37,7 @@ fn long NullAI__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long NullAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long NullAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
     return 0;
 }

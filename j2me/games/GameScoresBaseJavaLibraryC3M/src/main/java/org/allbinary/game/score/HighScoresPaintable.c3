@@ -48,7 +48,7 @@ fn long HighScoresPaintable__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long HighScoresPaintable__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
@@ -58,14 +58,14 @@ fn long HighScoresPaintable__m_updateMeasurement_1__pO(long this, long p_graphic
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long HighScoresPaintable__m_onEvent_1__pO(long this, long p_eventObject) {
+fn long HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject(long this, long p_eventObject) {
     long l_eventObject = p_eventObject;
         long l_colorChangeEvent = l_eventObject;
         HighScoresPaintable__uset_basicColor(this, jm_getBasicColorP_0(l_colorChangeEvent));
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long HighScoresPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long HighScoresPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
@@ -123,7 +123,7 @@ fn long HighScoresPaintable__m_paint_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long HighScoresPaintable__m_setBasicColorP_1__pO(long this, long p_basicColor) {
+fn long HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor(long this, long p_basicColor) {
     long l_basicColor = p_basicColor;
         HighScoresPaintable__uset_basicColor(this, l_basicColor);
     return 0;
@@ -131,7 +131,7 @@ fn long HighScoresPaintable__m_setBasicColorP_1__pO(long this, long p_basicColor
 fn long HighScoresPaintable__m_getBasicColorP_0(long this) {
         return HighScoresPaintable__uget_basicColor(this);
 }
-fn long HighScoresPaintable__m_setHighScores_1__pO(long this, long p_highScores) {
+fn long HighScoresPaintable__m_setHighScores_1__pO__xHighScores(long this, long p_highScores) {
     long l_highScores = p_highScores;
         HighScoresPaintable__uset_highScores(this, l_highScores);
     return 0;

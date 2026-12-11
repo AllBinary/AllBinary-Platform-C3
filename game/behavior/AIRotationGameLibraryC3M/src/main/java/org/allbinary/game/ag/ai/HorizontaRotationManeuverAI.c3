@@ -72,7 +72,7 @@ fn long HorizontaRotationManeuverAI__m_transition_0(long this) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long HorizontaRotationManeuverAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
         long l_rotationAnimationInterface = (HorizontaRotationManeuverAI__uget_rotationAnimationInterface(this));
         long l_angleIncrementInfo = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface));

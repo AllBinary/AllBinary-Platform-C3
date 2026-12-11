@@ -46,6 +46,6 @@ fn long BaseTouchInput__m_getList_0(long this) {
         return jm_getImmutableInstance_0(BaseTouchInput__uget_basicArrayListUtil(this));
 }
 fn long BaseTouchInput__m_toString_0(long this) {
-        return jr_classNameOf(this);
+        return Class__m_getName_0(Object__m_getClass_0(this));
 }
 

@@ -38,7 +38,7 @@ fn long OverScanColorFillPaintable__new_1(long p_basicColor) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long OverScanColorFillPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long OverScanColorFillPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_setColor_1__hU(l_graphics, OverScanColorFillPaintable__uget_colorP(this));
         if (jexc != 0) { return 0; }

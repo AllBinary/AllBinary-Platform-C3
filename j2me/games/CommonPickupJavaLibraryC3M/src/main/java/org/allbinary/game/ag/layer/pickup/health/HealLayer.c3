@@ -37,11 +37,11 @@ fn long HealLayer__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long HealLayer__m_paint_1__pO(long this, long p_graphics) {
+fn long HealLayer__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }
-fn long HealLayer__m_visit_1__pO(long this, long p_healthInterface) {
+fn long HealLayer__m_visit_1__pO__xHealthInterface(long this, long p_healthInterface) {
     long l_healthInterface = p_healthInterface;
         if (jt(jm_isAlive_0(l_healthInterface))) {
             jm_healMax_0(l_healthInterface);

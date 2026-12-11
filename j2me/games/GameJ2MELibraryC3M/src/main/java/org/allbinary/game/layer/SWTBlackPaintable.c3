@@ -41,7 +41,7 @@ fn long SWTBlackPaintable__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long SWTBlackPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long SWTBlackPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this));
         if (jexc != 0) { return 0; }

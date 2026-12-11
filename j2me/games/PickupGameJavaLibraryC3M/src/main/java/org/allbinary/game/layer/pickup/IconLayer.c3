@@ -53,13 +53,13 @@ fn long IconLayer__new_3(long p_animationInterface, long p_width, long p_height)
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long IconLayer__m_paint_1__pO(long this, long p_graphics) {
+fn long IconLayer__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this));
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long IconLayer__m_paintThreed_1__pO(long this, long p_graphics) {
+fn long IconLayer__m_paintThreed_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this), IconLayer__uget_z(this));
         if (jexc != 0) { return 0; }

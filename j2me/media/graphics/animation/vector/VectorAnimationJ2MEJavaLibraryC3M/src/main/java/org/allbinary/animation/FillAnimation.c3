@@ -33,7 +33,7 @@ fn long FillAnimation__new_4(long p_pixelBuffer, long p_width, long p_height, lo
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long FillAnimation__m_setBasicColorP_1__pO(long this, long p_basicColor) {
+fn long FillAnimation__m_setBasicColorP_1__pO__xBasicColor(long this, long p_basicColor) {
     long l_basicColor = p_basicColor;
         long l_changed = 0;
         if (jt(jb(jt(jb(jm_getBasicColorP_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor)))))) {
@@ -47,7 +47,7 @@ fn long FillAnimation__m_setBasicColorP_1__pO(long this, long p_basicColor) {
         }
     return 0;
 }
-fn long FillAnimation__m_changeBasicColor_1__pO(long this, long p_basicColor) {
+fn long FillAnimation__m_changeBasicColor_1__pO__xBasicColor(long this, long p_basicColor) {
     long l_basicColor = p_basicColor;
         long l_changed = 0;
         if (jt(jb(jt(jb(jm_getChangeBasicColor_0(this) == 0)) || jt(jb(jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor)))))) {
@@ -88,9 +88,9 @@ fn long FillAnimation__m_setMaxScale_2__pDD(long this, long p_maxScaleX, long p_
 fn long FillAnimation__m_updateModifiers_0(long this) {
     return 0;
 }
-fn long FillAnimation__m_paint_1__pO(long this, long p_g) {
+fn long FillAnimation__m_paint_1__pO__xGraphics(long this, long p_g) {
     long l_g = p_g;
-        jm_drawRGB_8__hAIIIIIIZ(l_g, FillAnimation__uget_pixelBuffer(this), 0, FillAnimation__uget_width(this), 0, 0, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1);
+        jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean(l_g, FillAnimation__uget_pixelBuffer(this), 0, FillAnimation__uget_width(this), 0, 0, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1);
         if (jexc != 0) { return 0; }
     return 0;
 }

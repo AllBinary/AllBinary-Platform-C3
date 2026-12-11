@@ -52,16 +52,16 @@ fn long SpriteIndexedAnimation__new_4(long p_sprite, long p_image, long p_basicC
 fn long SpriteIndexedAnimation__m_getAnimationSize_0(long this) {
         return jm_getSize_0(this);
 }
-fn long SpriteIndexedAnimation__m_setBasicColorP_1__pO(long this, long p_basicColor) {
+fn long SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(long this, long p_basicColor) {
     long l_basicColor = p_basicColor;
         {
             long l_index = 0;
-            bool jfirst_N73762 = true;
+            bool jfirst_N71512 = true;
             while (true) {
-                if (!jfirst_N73762) {
+                if (!jfirst_N71512) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N73762 = false;
+                jfirst_N71512 = false;
                 if (!jt(jb(l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))))) { break; }
             if (jt(jb(l_basicColor == jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), l_index)))) {
                 jm_setFrame_1__hI(this, l_index);
@@ -81,7 +81,7 @@ fn long SpriteIndexedAnimation__m_getBasicColorP_0(long this) {
         }
     return 0;
 }
-fn long SpriteIndexedAnimation__m_paintFrame_4__pOIII(long this, long p_graphics, long p_frame, long p_x, long p_y) {
+fn long SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(long this, long p_graphics, long p_frame, long p_x, long p_y) {
     long l_graphics = p_graphics;
     long l_frame = p_frame;
     long l_x = p_x;
@@ -94,7 +94,7 @@ fn long SpriteIndexedAnimation__m_paintFrame_4__pOIII(long this, long p_graphics
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long SpriteIndexedAnimation__m_paintXY_3__pOII(long this, long p_graphics, long p_x, long p_y) {
+fn long SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(long this, long p_graphics, long p_x, long p_y) {
     long l_graphics = p_graphics;
     long l_x = p_x;
     long l_y = p_y;
@@ -104,7 +104,7 @@ fn long SpriteIndexedAnimation__m_paintXY_3__pOII(long this, long p_graphics, lo
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long SpriteIndexedAnimation__m_paint_1__pO(long this, long p_graphics) {
+fn long SpriteIndexedAnimation__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
         if (jexc != 0) { return 0; }
@@ -143,7 +143,7 @@ fn long SpriteIndexedAnimation__m_isLastFrame_0(long this) {
 fn long SpriteIndexedAnimation__m_getLastFrame_0(long this) {
         return jm_getSize_0(this);
 }
-fn long SpriteIndexedAnimation__m_setSequence_1__pA(long this, long p_sequence) {
+fn long SpriteIndexedAnimation__m_setSequence_1__pA__xintA(long this, long p_sequence) {
     long l_sequence = p_sequence;
     return 0;
 }

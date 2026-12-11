@@ -52,47 +52,47 @@ fn long CollidableBaseBehavior__m_update_0(long this) {
     return 0;
 }
 fn long CollidableBaseBehavior__m_getName_0(long this) {
-        return jr_classNameOf(this);
+        return Class__m_getName_0(Object__m_getClass_0(this));
 }
 fn long CollidableBaseBehavior__m_setCollidable_1__pZ(long this, long p_collidable) {
     long l_collidable = p_collidable;
         CollidableBaseBehavior__uset_collidable(this, l_collidable);
     return 0;
 }
-fn long CollidableBaseBehavior__m_isCollidable_1__pO(long this, long p_ownerLayer) {
+fn long CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer(long this, long p_ownerLayer) {
     long l_ownerLayer = p_ownerLayer;
         return CollidableBaseBehavior__uget_collidable(this);
 }
-fn long CollidableBaseBehavior__m_collide_2__pOO(long this, long p_ownerLayer, long p_allbinaryCollidableLayer) {
+fn long CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(long this, long p_ownerLayer, long p_allbinaryCollidableLayer) {
     long l_ownerLayer = p_ownerLayer;
     long l_allbinaryCollidableLayer = p_allbinaryCollidableLayer;
-        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this)))));
+        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), Class__m_getName_0(Object__m_getClass_0(this))))));
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long CollidableBaseBehavior__m_isCollision_2__pOO(long this, long p_ownerLayer, long p_collisionLayer) {
+fn long CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(long this, long p_ownerLayer, long p_collisionLayer) {
     long l_ownerLayer = p_ownerLayer;
     long l_collisionLayer = p_collisionLayer;
         return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
 }
-fn long CollidableBaseBehavior__m_isCollisionInterface_2__pOO(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
+fn long CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
     long l_ownerLayer = p_ownerLayer;
     long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
         return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
 }
-fn long CollidableBaseBehavior__m_collideInterface_2__pOO(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
+fn long CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(long this, long p_ownerLayer, long p_collidableInterfaceCompositeInterface) {
     long l_ownerLayer = p_ownerLayer;
     long l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))));
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long CollidableBaseBehavior__m_paint_2__pOO(long this, long p_ownerLayer, long p_graphics) {
+fn long CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics(long this, long p_ownerLayer, long p_graphics) {
     long l_ownerLayer = p_ownerLayer;
     long l_graphics = p_graphics;
     return 0;
 }
-fn long CollidableBaseBehavior__m_getCollisionTypeWith_1__pO(long this, long p_layerInterface) {
+fn long CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(long this, long p_layerInterface) {
     long l_layerInterface = p_layerInterface;
         return jgetf_NONE(CollisionTypeFactory__s_getInstance_0());
 }

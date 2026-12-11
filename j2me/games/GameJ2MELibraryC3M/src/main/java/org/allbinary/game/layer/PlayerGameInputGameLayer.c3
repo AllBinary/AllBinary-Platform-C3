@@ -51,11 +51,11 @@ fn long PlayerGameInputGameLayer__m_getPlayerGameInput_0(long this) {
 fn long PlayerGameInputGameLayer__m_initInputProcessors_0(long this) {
     return 0;
 }
-fn long PlayerGameInputGameLayer__m_processInput_1__pO(long this, long p_myManager) {
+fn long PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(long this, long p_myManager) {
     long l_myManager = p_myManager;
     return 0;
 }
-fn long PlayerGameInputGameLayer__m_paint_1__pO(long this, long p_graphics) {
+fn long PlayerGameInputGameLayer__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }

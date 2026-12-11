@@ -66,7 +66,7 @@ fn long ResourceUtil__m_setLoadingPaths_2__pSS(long this, long p_path, long p_ex
         ResourceUtil__uset_ext(this, l_ext);
     return 0;
 }
-fn long ResourceUtil__m_setClassLoader_1__pO(long this, long p_classLoader) {
+fn long ResourceUtil__m_setClassLoader_1__pO__xClassLoader(long this, long p_classLoader) {
     long l_classLoader = p_classLoader;
     return 0;
 }
@@ -92,13 +92,13 @@ fn long ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(long this, long p_reso
         if (jt(jb(l_inputStream != 0))) {
             long l_byteArray = jr_newArray(jm_available_0(l_inputStream));
             if (jexc != 0) { return 0; }
-            jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray);
+            jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray);
             if (jexc != 0) { return 0; }
             return ByteArrayInputStream__new_1(l_byteArray);
         }
         return l_inputStream;
 }
-fn long ResourceUtil__m_addResource_2__pSO(long this, long p_resource, long p_value) {
+fn long ResourceUtil__m_addResource_2__pSO__xString_Integer(long this, long p_resource, long p_value) {
     long l_resource = p_resource;
     long l_value = p_value;
     return 0;

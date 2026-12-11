@@ -55,7 +55,7 @@ fn long StraightMultiProjectileWeaponPart__new_7(long p_animationInterface, long
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(long this, long p_allbinaryLayerManager, long p_angle, long p_otherAngle, long p_weaponProperties, long p_scoreableInterface) {
+fn long StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(long this, long p_allbinaryLayerManager, long p_angle, long p_otherAngle, long p_weaponProperties, long p_scoreableInterface) {
     long l_allbinaryLayerManager = p_allbinaryLayerManager;
     long l_angle = p_angle;
     long l_otherAngle = p_otherAngle;
@@ -79,12 +79,12 @@ fn long StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(long this, l
         long l_next = ji(0 - l_halfWidth);
         {
             long l_index = 0;
-            bool jfirst_N74354 = true;
+            bool jfirst_N75854 = true;
             while (true) {
-                if (!jfirst_N74354) {
+                if (!jfirst_N75854) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N74354 = false;
+                jfirst_N75854 = false;
                 if (!jt(jb(l_index < StraightMultiProjectileWeaponPart__uget_total(this)))) { break; }
             l_sine = (jlmul(l_next, jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle)));
             if (jexc != 0) { break; }
@@ -94,7 +94,7 @@ fn long StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(long this, l
             l_beamY = ji(0 - ji((jldiv(l_cosine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this))))));
             l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji(l_x + l_beamX), ji(l_y + l_beamY), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
             if (jexc != 0) { break; }
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
             if (jexc != 0) { break; }
             l_next = ji(l_next + l_increment);
             }

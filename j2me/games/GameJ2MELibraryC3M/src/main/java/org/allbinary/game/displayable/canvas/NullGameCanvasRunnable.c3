@@ -78,7 +78,7 @@ fn long NullGameCanvasRunnable__m_processGameOver_0(long this) {
 fn long NullGameCanvasRunnable__m_isGameOver_0(long this) {
         return 0;
 }
-fn long NullGameCanvasRunnable__m_initCommands_1__pO(long this, long p_cmdListener) {
+fn long NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener(long this, long p_cmdListener) {
     long l_cmdListener = p_cmdListener;
     return 0;
 }
@@ -88,29 +88,29 @@ fn long NullGameCanvasRunnable__m_getCurrentStateHashtable_0(long this) {
 fn long NullGameCanvasRunnable__m_getLoadStateHashtable_0(long this) {
         return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
 }
-fn long NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(long this, long p_hashtable) {
+fn long NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable(long this, long p_hashtable) {
     long l_hashtable = p_hashtable;
     return 0;
 }
 fn long NullGameCanvasRunnable__m_getType_0(long this) {
         return (-1);
 }
-fn long NullGameCanvasRunnable__m_setGameState_1__pO(long this, long p_gameState) {
+fn long NullGameCanvasRunnable__m_setGameState_1__pO__xGameState(long this, long p_gameState) {
     long l_gameState = p_gameState;
     return 0;
 }
 fn long NullGameCanvasRunnable__m_getGameState_0(long this) {
         return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this));
 }
-fn long NullGameCanvasRunnable__m_itemStateChanged_1__pO(long this, long p_item) {
+fn long NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem(long this, long p_item) {
     long l_item = p_item;
     return 0;
 }
-fn long NullGameCanvasRunnable__m_paint_1__pO(long this, long p_graphics) {
+fn long NullGameCanvasRunnable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }
-fn long NullGameCanvasRunnable__m_paintThreed_1__pO(long this, long p_graphics) {
+fn long NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }
@@ -121,7 +121,7 @@ fn long NullGameCanvasRunnable__m_setRunning_1__pZ(long this, long p_isRunning) 
     long l_isRunning = p_isRunning;
     return 0;
 }
-fn long NullGameCanvasRunnable__m_setThread_1__pO(long this, long p_thread) {
+fn long NullGameCanvasRunnable__m_setThread_1__pO__xThread(long this, long p_thread) {
     long l_thread = p_thread;
     return 0;
 }

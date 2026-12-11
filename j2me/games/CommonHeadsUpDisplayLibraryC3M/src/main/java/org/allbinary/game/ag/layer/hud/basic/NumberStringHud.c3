@@ -57,7 +57,7 @@ fn long NumberStringHud__new_6(long p_prependString, long p_max, long p_location
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long NumberStringHud__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long NumberStringHud__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
@@ -94,13 +94,13 @@ fn long NumberStringHud__m_reduce_1__pI(long this, long p_value) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long NumberStringHud__m_paint_1__pO(long this, long p_graphics) {
+fn long NumberStringHud__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, NumberStringHud__uget_PREPEND_STRING(this), 0, jr_alen(NumberStringHud__uget_PREPEND_STRING(this)), NumberStringHud__uget_valueString(this), 0, NumberStringHud__uget_valueTotalDigits(this), NumberStringHud__uget_offset(this));
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long NumberStringHud__m_paintXY_3__pOII(long this, long p_graphics, long p_x, long p_y) {
+fn long NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int(long this, long p_graphics, long p_x, long p_y) {
     long l_graphics = p_graphics;
     long l_x = p_x;
     long l_y = p_y;
@@ -112,13 +112,13 @@ fn long NumberStringHud__m_paintXY_3__pOII(long this, long p_graphics, long p_x,
         long l_len2 = NumberStringHud__uget_valueTotalDigits(this);
         jm_setBasicColorP_2__hOU(NumberStringHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
         if (jexc != 0) { return 0; }
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0);
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0);
         if (jexc != 0) { return 0; }
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_len2, ji(l_x - NumberStringHud__uget_offset(this)), l_y, 0);
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0, l_len2, ji(l_x - NumberStringHud__uget_offset(this)), l_y, 0);
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long NumberStringHud__m_paintThreed_1__pO(long this, long p_graphics) {
+fn long NumberStringHud__m_paintThreed_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }

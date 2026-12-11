@@ -52,7 +52,7 @@ fn long NullLayer__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long NullLayer__m_paint_1__pO(long this, long p_graphics) {
+fn long NullLayer__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }

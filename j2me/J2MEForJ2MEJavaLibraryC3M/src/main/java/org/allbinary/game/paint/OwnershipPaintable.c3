@@ -56,7 +56,7 @@ fn long OwnershipPaintable__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long OwnershipPaintable__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
@@ -68,7 +68,7 @@ fn long OwnershipPaintable__m_updateMeasurement_1__pO(long this, long p_graphics
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long OwnershipPaintable__m_setBasicColorP_1__pO(long this, long p_basicColor) {
+fn long OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor(long this, long p_basicColor) {
     long l_basicColor = p_basicColor;
         OwnershipPaintable__uset_basicColor(this, l_basicColor);
         OwnershipPaintable__uset_color(this, jm_intValue_0(l_basicColor));
@@ -78,7 +78,7 @@ fn long OwnershipPaintable__m_setBasicColorP_1__pO(long this, long p_basicColor)
 fn long OwnershipPaintable__m_getBasicColorP_0(long this) {
         return OwnershipPaintable__uget_basicColor(this);
 }
-fn long OwnershipPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long OwnershipPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_process_1__hO__xGraphics(OwnershipPaintable__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }

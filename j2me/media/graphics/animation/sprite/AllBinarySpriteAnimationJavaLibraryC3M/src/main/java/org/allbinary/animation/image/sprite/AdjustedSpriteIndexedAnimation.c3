@@ -46,7 +46,7 @@ fn long AdjustedSpriteIndexedAnimation__new_6(long p_sprite, long p_image, long 
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(long this, long p_graphics, long p_frame, long p_x, long p_y) {
+fn long AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(long this, long p_graphics, long p_frame, long p_x, long p_y) {
     long l_graphics = p_graphics;
     long l_frame = p_frame;
     long l_x = p_x;
@@ -59,7 +59,7 @@ fn long AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(long this, long p_
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(long this, long p_g, long p_x, long p_y) {
+fn long AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(long this, long p_g, long p_x, long p_y) {
     long l_g = p_g;
     long l_x = p_x;
     long l_y = p_y;
@@ -69,7 +69,7 @@ fn long AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(long this, long p_g, l
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long AdjustedSpriteIndexedAnimation__m_paint_1__pO(long this, long p_g) {
+fn long AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics(long this, long p_g) {
     long l_g = p_g;
         jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), AdjustedSpriteIndexedAnimation__uget_dx(this), AdjustedSpriteIndexedAnimation__uget_dy(this));
         if (jexc != 0) { return 0; }

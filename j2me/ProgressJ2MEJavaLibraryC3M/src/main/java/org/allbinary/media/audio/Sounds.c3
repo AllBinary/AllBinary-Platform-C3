@@ -65,12 +65,12 @@ fn long Sounds__m_init_0(long this) {
         if (jexc != 0) { return 0; }
         {
             long l_i = 0;
-            bool jfirst_N82500 = true;
+            bool jfirst_N84904 = true;
             while (true) {
-                if (!jfirst_N82500) {
+                if (!jfirst_N84904) {
                     l_i = ji(l_i + 1);
                 }
-                jfirst_N82500 = false;
+                jfirst_N84904 = false;
                 if (!jt(jb(l_i < jr_alen(l_soundInterfaceArray)))) { break; }
             long l_soundInterface = jr_aget(l_soundInterfaceArray, l_i);
             if (jexc != 0) { break; }
@@ -87,7 +87,7 @@ fn long Sounds__m_init_0(long this) {
                 if (jexc != 0) { break; }
                 jm_append_1__hS(l_stringBuffer, jgetf_SOUND(Sounds__uget_soundStrings(this)));
                 if (jexc != 0) { break; }
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_soundInterface));
+                jm_append_1__hS(l_stringBuffer, Class__m_getName_0(Object__m_getClass_0(l_soundInterface)));
                 if (jexc != 0) { break; }
                 jm_putF_3__hSOS(Sounds__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(Sounds__uget_commonStrings(this)));
                 if (jexc != 0) { break; }
@@ -115,12 +115,12 @@ fn long Sounds__m_stopAll_0(long this) {
         long l_player = 0;
         {
             long l_index = 0;
-            bool jfirst_N83457 = true;
+            bool jfirst_N85861 = true;
             while (true) {
-                if (!jfirst_N83457) {
+                if (!jfirst_N85861) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N83457 = false;
+                jfirst_N85861 = false;
                 if (!jt(jb(l_index < jr_alen(l_soundInterfaceArray)))) { break; }
             if (jt(jb(jr_aget(l_soundInterfaceArray, l_index) != 0))) {
                 l_player = jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_index));
@@ -147,12 +147,12 @@ fn long Sounds__m_closeAll_0(long this) {
         long l_player = 0;
         {
             long l_index = 0;
-            bool jfirst_N83962 = true;
+            bool jfirst_N86366 = true;
             while (true) {
-                if (!jfirst_N83962) {
+                if (!jfirst_N86366) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N83962 = false;
+                jfirst_N86366 = false;
                 if (!jt(jb(l_index < jr_alen(l_soundInterfaceArray)))) { break; }
             if (jt(jb(jr_aget(l_soundInterfaceArray, l_index) != 0))) {
                 l_player = jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_index));

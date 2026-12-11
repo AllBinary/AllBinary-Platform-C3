@@ -47,7 +47,7 @@ fn long AllBinaryVisualDebugVibration__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
@@ -64,7 +64,7 @@ fn long AllBinaryVisualDebugVibration__m_vibrate_3__pIII(long this, long p_durat
         jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), l_duration);
     return 0;
 }
-fn long AllBinaryVisualDebugVibration__m_paint_1__pO(long this, long p_graphics) {
+fn long AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         if (jt(jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this)))) {
             jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE());

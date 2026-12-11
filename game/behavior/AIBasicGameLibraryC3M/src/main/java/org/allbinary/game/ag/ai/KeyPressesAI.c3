@@ -41,12 +41,12 @@ fn long KeyPressesAI__init_3(long this, long p_hashtable, long p_ownerLayerInter
         long l_size = jr_alen(l_objectArray);
         {
             long l_index = 0;
-            bool jfirst_N71134 = true;
+            bool jfirst_N72373 = true;
             while (true) {
-                if (!jfirst_N71134) {
+                if (!jfirst_N72373) {
                     l_index = ji(l_index + 1);
                 }
-                jfirst_N71134 = false;
+                jfirst_N72373 = false;
                 if (!jt(jb(l_index < l_size))) { break; }
             jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)));
             if (jexc != 0) { break; }
@@ -62,19 +62,19 @@ fn long KeyPressesAI__new_3(long p_hashtable, long p_ownerLayerInterface, long p
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long KeyPressesAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
         if (jt(KeyPressesAI__uget_on(this))) {
             {
                 long l_index = 0;
-                bool jfirst_N71417 = true;
+                bool jfirst_N72656 = true;
                 while (true) {
-                    if (!jfirst_N71417) {
+                    if (!jfirst_N72656) {
                         l_index = ji(l_index + 1);
                     }
-                    jfirst_N71417 = false;
+                    jfirst_N72656 = false;
                     if (!jt(jb(l_index < jr_alen(KeyPressesAI__uget_keys(this))))) { break; }
-                BasicAI__m_processKeyAI_1__hI(this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this), l_index)));
+                BasicAI__m_processKeyAI_1__hU(this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this), l_index)));
                 if (jexc != 0) { break; }
                 }
             }

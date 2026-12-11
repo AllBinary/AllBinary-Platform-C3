@@ -46,7 +46,7 @@ fn long TouchButtonsPaintable__new_1(long p_basicColor) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long TouchButtonsPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long TouchButtonsPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_list = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this));
         if (jexc != 0) { return 0; }
@@ -55,9 +55,9 @@ fn long TouchButtonsPaintable__m_paint_1__pO(long this, long p_graphics) {
         long l_touchButton = 0;
         {
             long l_index = jm_size_0(l_list);
-            bool jfirst_N68955 = true;
+            bool jfirst_N68541 = true;
             while (true) {
-                jfirst_N68955 = false;
+                jfirst_N68541 = false;
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
             if (jexc != 0) { break; }
@@ -68,9 +68,9 @@ fn long TouchButtonsPaintable__m_paint_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
         {
             long l_index = jm_size_0(l_list);
-            bool jfirst_N69114 = true;
+            bool jfirst_N68700 = true;
             while (true) {
-                jfirst_N69114 = false;
+                jfirst_N68700 = false;
                 if (!jt(jb(jr_predec(&l_index) >= 0))) { break; }
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
             if (jexc != 0) { break; }

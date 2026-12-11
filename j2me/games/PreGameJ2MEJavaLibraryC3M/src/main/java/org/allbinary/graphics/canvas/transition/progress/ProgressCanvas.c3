@@ -78,7 +78,7 @@ fn long ProgressCanvas__new_3(long p_title, long p_backgroundBasicColor, long p_
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long ProgressCanvas__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long ProgressCanvas__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
@@ -88,16 +88,16 @@ fn long ProgressCanvas__m_updateMeasurement_1__pO(long this, long p_graphics) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long ProgressCanvas__m_init_1__pO(long this, long p_gameMidlet) {
+fn long ProgressCanvas__m_init_1__pO__xAllBinaryMidlet(long this, long p_gameMidlet) {
     long l_gameMidlet = p_gameMidlet;
         ProgressCanvas__uset_allbinaryMidlet(this, l_gameMidlet);
     return 0;
 }
-fn long ProgressCanvas__m_update_1__pO(long this, long p_graphics) {
+fn long ProgressCanvas__m_update_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }
-fn long ProgressCanvas__m_initCommands_1__pO(long this, long p_cmdListener) {
+fn long ProgressCanvas__m_initCommands_1__pO__xCommandListener(long this, long p_cmdListener) {
     long l_cmdListener = p_cmdListener;
     return 0;
 }
@@ -225,13 +225,13 @@ fn long ProgressCanvas__m_setValue_1__pI(long this, long p_value) {
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long ProgressCanvas__m_paint_1__pO(long this, long p_graphics) {
+fn long ProgressCanvas__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics);
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long ProgressCanvas__m_paint2_1__pO(long this, long p_graphics) {
+fn long ProgressCanvas__m_paint2_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics);
         if (jexc != 0) { return 0; }
@@ -244,7 +244,7 @@ fn long ProgressCanvas__m_paint2_1__pO(long this, long p_graphics) {
         ProgressCanvas__uset_hasPainted(this, 1);
     return 0;
 }
-fn long ProgressCanvas__m_paintThreed_1__pO(long this, long p_graphics) {
+fn long ProgressCanvas__m_paintThreed_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
     return 0;
 }

@@ -48,7 +48,7 @@ fn long UpDownVectorAI__new_2(long p_ownerLayerInterface, long p_gameInput) {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long UpDownVectorAI__m_processAI_1__pO(long this, long p_allBinaryLayerManager) {
+fn long UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager(long this, long p_allBinaryLayerManager) {
     long l_allBinaryLayerManager = p_allBinaryLayerManager;
         long l_y = ji(jm_getHeight_0(jm_getOwnerLayerInterface_0(this)) * 270);
         if (jexc != 0) { return 0; }

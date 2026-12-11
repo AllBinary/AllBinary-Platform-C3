@@ -85,7 +85,7 @@ fn long Direction__m_toString_0(long this) {
         if (jexc != 0) { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str(" Or: "));
         if (jexc != 0) { return 0; }
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getOtherName_0(this)));
+        jm_append_1__hO(l_stringBuffer, jm_getOtherName_0(this));
         if (jexc != 0) { return 0; }
         jm_append_1__hS(l_stringBuffer, jr_str(" Value: "));
         if (jexc != 0) { return 0; }

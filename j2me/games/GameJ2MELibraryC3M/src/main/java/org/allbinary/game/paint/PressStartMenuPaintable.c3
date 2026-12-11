@@ -61,7 +61,7 @@ fn long PressStartMenuPaintable__new_0() {
     if (jexc != 0) { return 0; }
     return this;
 }
-fn long PressStartMenuPaintable__m_updateMeasurement_1__pO(long this, long p_graphics) {
+fn long PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         long l_font = jm_getFont_0(l_graphics);
         if (jexc != 0) { return 0; }
@@ -73,7 +73,7 @@ fn long PressStartMenuPaintable__m_updateMeasurement_1__pO(long this, long p_gra
         if (jexc != 0) { return 0; }
     return 0;
 }
-fn long PressStartMenuPaintable__m_paint_1__pO(long this, long p_graphics) {
+fn long PressStartMenuPaintable__m_paint_1__pO__xGraphics(long this, long p_graphics) {
     long l_graphics = p_graphics;
         if (jt(jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this)))) {
             if (jt(jm_isFlash_0(this))) {

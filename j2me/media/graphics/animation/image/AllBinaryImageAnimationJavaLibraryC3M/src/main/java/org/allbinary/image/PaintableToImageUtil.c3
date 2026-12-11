@@ -52,7 +52,7 @@ fn long PaintableToImageUtil__s_getImage_3__pOII(long p_paintableInterface, long
     long l_paintableInterface = p_paintableInterface;
     long l_width = p_width;
     long l_height = p_height;
-        long l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(PaintableToImageUtil__sget_instance()), l_width, l_height);
+        long l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), Class__m_getName_0(Object__m_getClass_0(PaintableToImageUtil__sget_instance())), l_width, l_height);
         if (jexc != 0) { return 0; }
         long l_graphics = jm_getGraphics_0(l_image);
         if (jexc != 0) { return 0; }
